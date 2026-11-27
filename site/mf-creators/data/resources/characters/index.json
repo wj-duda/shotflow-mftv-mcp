@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-27T17:42:31.319Z",
+  "generatedAt": "2026-11-27T17:45:00.079Z",
   "worldId": "mf-creators",
   "type": "characters",
   "label": "Postacie",
@@ -63,7 +63,7 @@
       "imageCount": 2,
       "thumbnailUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/mf-creators/assets/resources/characters/dziewczyna-admina/image-001-thumb.webp",
       "detailUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/mf-creators/data/resources/characters/dziewczyna-admina.json",
-      "updatedAt": "2026-11-27T17:42:28.327054+00:00"
+      "updatedAt": "2026-11-27T17:44:57.275143+00:00"
     },
     {
       "key": "character:laidy-pipa",
