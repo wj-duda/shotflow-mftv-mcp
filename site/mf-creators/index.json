@@ -6,7 +6,7 @@
     "generatedAt": "2026-10-29T11:52:07.127Z",
     "usage": "Wspólna migawka MF TV i MF Creators. To nie są dane na żywo. Odświeżana wyłącznie przez --live-data."
   },
-  "generatedAt": "2026-11-27T17:39:44.719Z",
+  "generatedAt": "2026-11-27T17:42:31.319Z",
   "universe": {
     "id": "mf-creators",
     "name": "MF Creators"
@@ -649,7 +649,7 @@
       }
     },
     "schemaVersion": 1,
-    "generatedAt": "2026-11-27T17:39:44.719Z",
+    "generatedAt": "2026-11-27T17:42:31.319Z",
     "worldId": "mf-creators",
     "detailUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/mf-creators/data/brand.json",
     "generationGuidance": {
