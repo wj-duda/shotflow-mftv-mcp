@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-20T20:15:29.171Z",
+  "generatedAt": "2026-11-27T17:39:44.719Z",
   "worldId": "mf-creators",
   "type": "characters",
   "label": "Postacie",
@@ -52,6 +52,18 @@
       "thumbnailUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/mf-creators/assets/resources/characters/darkvondagar/image-005-thumb.webp",
       "detailUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/mf-creators/data/resources/characters/darkvondagar.json",
       "updatedAt": "2026-09-30T09:27:11.234Z"
+    },
+    {
+      "key": "character:dziewczyna-admina",
+      "kind": "resource",
+      "type": "characters",
+      "id": "dziewczyna-admina",
+      "name": "Dziewczyna Admina (Andżela)",
+      "summary": "Andżela ma 36 lat, jest spod znaku Ryb. W świecie MF Creators i na karcie jest znana jako Dziewczyna Admina. Zawsze nosi w torebce talię tarota. Ma w sobie anielskie ciepło. Przy ludziach chłonie tyle emocji i bodźców, że często potrzebuje pobyć sama w ciszy. Szybko się nudzi. C…",
+      "imageCount": 2,
+      "thumbnailUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/mf-creators/assets/resources/characters/dziewczyna-admina/image-001-thumb.webp",
+      "detailUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/mf-creators/data/resources/characters/dziewczyna-admina.json",
+      "updatedAt": "2026-11-27T17:39:41.912809+00:00"
     },
     {
       "key": "character:laidy-pipa",
