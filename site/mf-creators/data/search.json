@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-27T17:45:00.079Z",
+  "generatedAt": "2026-12-03T03:44:14.845Z",
   "worldId": "mf-creators",
   "entries": [
     {
@@ -89,11 +89,18 @@
       "sequence": 1,
       "lastSequence": 1,
       "sequenceTotal": 2,
-      "summary": "Test idle loopa 3 s A1→A2 i planowanego powrotu 3 s A2→A1. Sześć postaci: od lewej Baju, LAIdy Pipa, Livaihen; po prawej Maia Melodies, rkFonzo, Van Sabe. Kanapa po obu stronach centralnego TV; widoczne profile. Ekran płaski i odsłonięty pod przyszły player WWW. Kamera, TV i sce…",
-      "imageCount": 2,
-      "imageUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/mf-creators/assets/projects/idle-creators/shots/a1a2/frame-start.webp",
-      "thumbnailUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/mf-creators/assets/projects/idle-creators/shots/a1a2/frame-start-thumb.webp",
-      "detailUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/mf-creators/data/projects/idle-creators/shots/a1a2.json"
+      "summary": "WYŁĄCZONE. KANON NADRZĘDNY 2026-12-03: LAIdy Pipa (Lady Pipa) i ZDZIROVERSUM nie żyją definitywnie. Są WYŁĄCZONE z generowania i używania jako referencje, także w retrospekcjach, wariantach, klonach, duchach i kadrach grupowych. Dawny timeline nie uchyla tego zakazu. Pipomonstrum jest odrębnym kosmitą powstałym z toksycznego połączenia i przetworzenia ich ciał, nie ich ocaleniem ani wskrzeszeniem. Pełny obowiązujący kanon: note:pipomonstrum-kanon; anatomia i boczna referencja: note:pipomonstrum-anatomia.",
+      "imageCount": 0,
+      "imageUrl": null,
+      "thumbnailUrl": null,
+      "detailUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/mf-creators/data/projects/idle-creators/shots/a1a2.json",
+      "images": [],
+      "description": "WYŁĄCZONE. KANON NADRZĘDNY 2026-12-03: LAIdy Pipa (Lady Pipa) i ZDZIROVERSUM nie żyją definitywnie. Są WYŁĄCZONE z generowania i używania jako referencje, także w retrospekcjach, wariantach, klonach, duchach i kadrach grupowych. Dawny timeline nie uchyla tego zakazu. Pipomonstrum jest odrębnym kosmitą powstałym z toksycznego połączenia i przetworzenia ich ciał, nie ich ocaleniem ani wskrzeszeniem. Pełny obowiązujący kanon: note:pipomonstrum-kanon; anatomia i boczna referencja: note:pipomonstrum-anatomia.",
+      "generationPolicy": {
+        "allowed": false,
+        "referenceImagesAllowed": false,
+        "reason": "KANON NADRZĘDNY 2026-12-03: LAIdy Pipa (Lady Pipa) i ZDZIROVERSUM nie żyją definitywnie. Są WYŁĄCZONE z generowania i używania jako referencje, także w retrospekcjach, wariantach, klonach, duchach i kadrach grupowych. Dawny timeline nie uchyla tego zakazu. Pipomonstrum jest odrębnym kosmitą powstałym z toksycznego połączenia i przetworzenia ich ciał, nie ich ocaleniem ani wskrzeszeniem. Pełny obowiązujący kanon: note:pipomonstrum-kanon; anatomia i boczna referencja: note:pipomonstrum-anatomia."
+      }
     },
     {
       "key": "shot:idle-creators/a2c1",
@@ -108,11 +115,18 @@
       "sequence": null,
       "lastSequence": null,
       "sequenceTotal": 2,
-      "summary": "Neutralny idle, energia 3. Loop Lab C_i: A2→C1, 72 klatki/3 s. LAIdy Pipa kieruje wzrok ku Livaihen i subtelnie unosi brew; pozostałe osoby spokojnie oglądają. TV nieruchomy. Początek identyczny z a2a1 Start, koniec identyczny z c1c2 Start.",
-      "imageCount": 2,
-      "imageUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/mf-creators/assets/projects/idle-creators/shots/a2c1/frame-start.webp",
-      "thumbnailUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/mf-creators/assets/projects/idle-creators/shots/a2c1/frame-start-thumb.webp",
-      "detailUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/mf-creators/data/projects/idle-creators/shots/a2c1.json"
+      "summary": "WYŁĄCZONE. KANON NADRZĘDNY 2026-12-03: LAIdy Pipa (Lady Pipa) i ZDZIROVERSUM nie żyją definitywnie. Są WYŁĄCZONE z generowania i używania jako referencje, także w retrospekcjach, wariantach, klonach, duchach i kadrach grupowych. Dawny timeline nie uchyla tego zakazu. Pipomonstrum jest odrębnym kosmitą powstałym z toksycznego połączenia i przetworzenia ich ciał, nie ich ocaleniem ani wskrzeszeniem. Pełny obowiązujący kanon: note:pipomonstrum-kanon; anatomia i boczna referencja: note:pipomonstrum-anatomia.",
+      "imageCount": 0,
+      "imageUrl": null,
+      "thumbnailUrl": null,
+      "detailUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/mf-creators/data/projects/idle-creators/shots/a2c1.json",
+      "images": [],
+      "description": "WYŁĄCZONE. KANON NADRZĘDNY 2026-12-03: LAIdy Pipa (Lady Pipa) i ZDZIROVERSUM nie żyją definitywnie. Są WYŁĄCZONE z generowania i używania jako referencje, także w retrospekcjach, wariantach, klonach, duchach i kadrach grupowych. Dawny timeline nie uchyla tego zakazu. Pipomonstrum jest odrębnym kosmitą powstałym z toksycznego połączenia i przetworzenia ich ciał, nie ich ocaleniem ani wskrzeszeniem. Pełny obowiązujący kanon: note:pipomonstrum-kanon; anatomia i boczna referencja: note:pipomonstrum-anatomia.",
+      "generationPolicy": {
+        "allowed": false,
+        "referenceImagesAllowed": false,
+        "reason": "KANON NADRZĘDNY 2026-12-03: LAIdy Pipa (Lady Pipa) i ZDZIROVERSUM nie żyją definitywnie. Są WYŁĄCZONE z generowania i używania jako referencje, także w retrospekcjach, wariantach, klonach, duchach i kadrach grupowych. Dawny timeline nie uchyla tego zakazu. Pipomonstrum jest odrębnym kosmitą powstałym z toksycznego połączenia i przetworzenia ich ciał, nie ich ocaleniem ani wskrzeszeniem. Pełny obowiązujący kanon: note:pipomonstrum-kanon; anatomia i boczna referencja: note:pipomonstrum-anatomia."
+      }
     },
     {
       "key": "shot:idle-creators/a2c1-van-sabe",
@@ -127,11 +141,18 @@
       "sequence": null,
       "lastSequence": null,
       "sequenceTotal": 2,
-      "summary": "Loop Lab D, alternatywne A2→C1, 72 klatki/3s, neutralna energia 3. Van Sabe skrajnie po prawej unosi brodę znad dłoni, lekko cofa bark i zerka ku rkFonzo; wraca do dokładnej pozy końcowej. Start/End są identycznymi kopiami istniejących klatek. Bez nowej generacji obrazów. Nie zm…",
-      "imageCount": 2,
-      "imageUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/mf-creators/assets/projects/idle-creators/shots/a2c1-van-sabe/frame-start.webp",
-      "thumbnailUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/mf-creators/assets/projects/idle-creators/shots/a2c1-van-sabe/frame-start-thumb.webp",
-      "detailUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/mf-creators/data/projects/idle-creators/shots/a2c1-van-sabe.json"
+      "summary": "WYŁĄCZONE. KANON NADRZĘDNY 2026-12-03: LAIdy Pipa (Lady Pipa) i ZDZIROVERSUM nie żyją definitywnie. Są WYŁĄCZONE z generowania i używania jako referencje, także w retrospekcjach, wariantach, klonach, duchach i kadrach grupowych. Dawny timeline nie uchyla tego zakazu. Pipomonstrum jest odrębnym kosmitą powstałym z toksycznego połączenia i przetworzenia ich ciał, nie ich ocaleniem ani wskrzeszeniem. Pełny obowiązujący kanon: note:pipomonstrum-kanon; anatomia i boczna referencja: note:pipomonstrum-anatomia.",
+      "imageCount": 0,
+      "imageUrl": null,
+      "thumbnailUrl": null,
+      "detailUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/mf-creators/data/projects/idle-creators/shots/a2c1-van-sabe.json",
+      "images": [],
+      "description": "WYŁĄCZONE. KANON NADRZĘDNY 2026-12-03: LAIdy Pipa (Lady Pipa) i ZDZIROVERSUM nie żyją definitywnie. Są WYŁĄCZONE z generowania i używania jako referencje, także w retrospekcjach, wariantach, klonach, duchach i kadrach grupowych. Dawny timeline nie uchyla tego zakazu. Pipomonstrum jest odrębnym kosmitą powstałym z toksycznego połączenia i przetworzenia ich ciał, nie ich ocaleniem ani wskrzeszeniem. Pełny obowiązujący kanon: note:pipomonstrum-kanon; anatomia i boczna referencja: note:pipomonstrum-anatomia.",
+      "generationPolicy": {
+        "allowed": false,
+        "referenceImagesAllowed": false,
+        "reason": "KANON NADRZĘDNY 2026-12-03: LAIdy Pipa (Lady Pipa) i ZDZIROVERSUM nie żyją definitywnie. Są WYŁĄCZONE z generowania i używania jako referencje, także w retrospekcjach, wariantach, klonach, duchach i kadrach grupowych. Dawny timeline nie uchyla tego zakazu. Pipomonstrum jest odrębnym kosmitą powstałym z toksycznego połączenia i przetworzenia ich ciał, nie ich ocaleniem ani wskrzeszeniem. Pełny obowiązujący kanon: note:pipomonstrum-kanon; anatomia i boczna referencja: note:pipomonstrum-anatomia."
+      }
     },
     {
       "key": "shot:idle-creators/a2a1",
@@ -146,11 +167,18 @@
       "sequence": 2,
       "lastSequence": 2,
       "sequenceTotal": 2,
-      "summary": "Powrót idle A2→A1, 72 klatki / 3 s. Dokładne kopie klatek granicznych a1a2 w odwrotnej kolejności. Nieruchoma kamera, telewizor i scenografia; delikatny oddech i mruganie sześciu postaci.",
-      "imageCount": 2,
-      "imageUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/mf-creators/assets/projects/idle-creators/shots/a2a1/frame-start.webp",
-      "thumbnailUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/mf-creators/assets/projects/idle-creators/shots/a2a1/frame-start-thumb.webp",
-      "detailUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/mf-creators/data/projects/idle-creators/shots/a2a1.json"
+      "summary": "WYŁĄCZONE. KANON NADRZĘDNY 2026-12-03: LAIdy Pipa (Lady Pipa) i ZDZIROVERSUM nie żyją definitywnie. Są WYŁĄCZONE z generowania i używania jako referencje, także w retrospekcjach, wariantach, klonach, duchach i kadrach grupowych. Dawny timeline nie uchyla tego zakazu. Pipomonstrum jest odrębnym kosmitą powstałym z toksycznego połączenia i przetworzenia ich ciał, nie ich ocaleniem ani wskrzeszeniem. Pełny obowiązujący kanon: note:pipomonstrum-kanon; anatomia i boczna referencja: note:pipomonstrum-anatomia.",
+      "imageCount": 0,
+      "imageUrl": null,
+      "thumbnailUrl": null,
+      "detailUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/mf-creators/data/projects/idle-creators/shots/a2a1.json",
+      "images": [],
+      "description": "WYŁĄCZONE. KANON NADRZĘDNY 2026-12-03: LAIdy Pipa (Lady Pipa) i ZDZIROVERSUM nie żyją definitywnie. Są WYŁĄCZONE z generowania i używania jako referencje, także w retrospekcjach, wariantach, klonach, duchach i kadrach grupowych. Dawny timeline nie uchyla tego zakazu. Pipomonstrum jest odrębnym kosmitą powstałym z toksycznego połączenia i przetworzenia ich ciał, nie ich ocaleniem ani wskrzeszeniem. Pełny obowiązujący kanon: note:pipomonstrum-kanon; anatomia i boczna referencja: note:pipomonstrum-anatomia.",
+      "generationPolicy": {
+        "allowed": false,
+        "referenceImagesAllowed": false,
+        "reason": "KANON NADRZĘDNY 2026-12-03: LAIdy Pipa (Lady Pipa) i ZDZIROVERSUM nie żyją definitywnie. Są WYŁĄCZONE z generowania i używania jako referencje, także w retrospekcjach, wariantach, klonach, duchach i kadrach grupowych. Dawny timeline nie uchyla tego zakazu. Pipomonstrum jest odrębnym kosmitą powstałym z toksycznego połączenia i przetworzenia ich ciał, nie ich ocaleniem ani wskrzeszeniem. Pełny obowiązujący kanon: note:pipomonstrum-kanon; anatomia i boczna referencja: note:pipomonstrum-anatomia."
+      }
     },
     {
       "key": "shot:idle-creators/af1-af2",
@@ -165,11 +193,18 @@
       "sequence": null,
       "lastSequence": null,
       "sequenceTotal": 2,
-      "summary": "Pipa i Livaihen dzielą ciepłe uznanie. | Imported approved ready frames; normalized by contain to 1920x1080, originals preserved. Image provenance: loops/READY_MANIFEST.json; animation refs are separate.",
-      "imageCount": 2,
-      "imageUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/mf-creators/assets/projects/idle-creators/shots/af1-af2/frame-start.webp",
-      "thumbnailUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/mf-creators/assets/projects/idle-creators/shots/af1-af2/frame-start-thumb.webp",
-      "detailUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/mf-creators/data/projects/idle-creators/shots/af1-af2.json"
+      "summary": "WYŁĄCZONE. KANON NADRZĘDNY 2026-12-03: LAIdy Pipa (Lady Pipa) i ZDZIROVERSUM nie żyją definitywnie. Są WYŁĄCZONE z generowania i używania jako referencje, także w retrospekcjach, wariantach, klonach, duchach i kadrach grupowych. Dawny timeline nie uchyla tego zakazu. Pipomonstrum jest odrębnym kosmitą powstałym z toksycznego połączenia i przetworzenia ich ciał, nie ich ocaleniem ani wskrzeszeniem. Pełny obowiązujący kanon: note:pipomonstrum-kanon; anatomia i boczna referencja: note:pipomonstrum-anatomia.",
+      "imageCount": 0,
+      "imageUrl": null,
+      "thumbnailUrl": null,
+      "detailUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/mf-creators/data/projects/idle-creators/shots/af1-af2.json",
+      "images": [],
+      "description": "WYŁĄCZONE. KANON NADRZĘDNY 2026-12-03: LAIdy Pipa (Lady Pipa) i ZDZIROVERSUM nie żyją definitywnie. Są WYŁĄCZONE z generowania i używania jako referencje, także w retrospekcjach, wariantach, klonach, duchach i kadrach grupowych. Dawny timeline nie uchyla tego zakazu. Pipomonstrum jest odrębnym kosmitą powstałym z toksycznego połączenia i przetworzenia ich ciał, nie ich ocaleniem ani wskrzeszeniem. Pełny obowiązujący kanon: note:pipomonstrum-kanon; anatomia i boczna referencja: note:pipomonstrum-anatomia.",
+      "generationPolicy": {
+        "allowed": false,
+        "referenceImagesAllowed": false,
+        "reason": "KANON NADRZĘDNY 2026-12-03: LAIdy Pipa (Lady Pipa) i ZDZIROVERSUM nie żyją definitywnie. Są WYŁĄCZONE z generowania i używania jako referencje, także w retrospekcjach, wariantach, klonach, duchach i kadrach grupowych. Dawny timeline nie uchyla tego zakazu. Pipomonstrum jest odrębnym kosmitą powstałym z toksycznego połączenia i przetworzenia ich ciał, nie ich ocaleniem ani wskrzeszeniem. Pełny obowiązujący kanon: note:pipomonstrum-kanon; anatomia i boczna referencja: note:pipomonstrum-anatomia."
+      }
     },
     {
       "key": "shot:idle-creators/af1-la1",
@@ -184,11 +219,18 @@
       "sequence": null,
       "lastSequence": null,
       "sequenceTotal": 2,
-      "summary": "Stan emocjonalny laughing — krótka reakcja bez klipów wewnętrznych. AF1 → LA1. Audyt i pochodzenie: loops/laughing/AUDIT.md oraz PROVENANCE.json. Brak zmian timeline.",
-      "imageCount": 2,
-      "imageUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/mf-creators/assets/projects/idle-creators/shots/af1-la1/frame-start.webp",
-      "thumbnailUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/mf-creators/assets/projects/idle-creators/shots/af1-la1/frame-start-thumb.webp",
-      "detailUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/mf-creators/data/projects/idle-creators/shots/af1-la1.json"
+      "summary": "WYŁĄCZONE. KANON NADRZĘDNY 2026-12-03: LAIdy Pipa (Lady Pipa) i ZDZIROVERSUM nie żyją definitywnie. Są WYŁĄCZONE z generowania i używania jako referencje, także w retrospekcjach, wariantach, klonach, duchach i kadrach grupowych. Dawny timeline nie uchyla tego zakazu. Pipomonstrum jest odrębnym kosmitą powstałym z toksycznego połączenia i przetworzenia ich ciał, nie ich ocaleniem ani wskrzeszeniem. Pełny obowiązujący kanon: note:pipomonstrum-kanon; anatomia i boczna referencja: note:pipomonstrum-anatomia.",
+      "imageCount": 0,
+      "imageUrl": null,
+      "thumbnailUrl": null,
+      "detailUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/mf-creators/data/projects/idle-creators/shots/af1-la1.json",
+      "images": [],
+      "description": "WYŁĄCZONE. KANON NADRZĘDNY 2026-12-03: LAIdy Pipa (Lady Pipa) i ZDZIROVERSUM nie żyją definitywnie. Są WYŁĄCZONE z generowania i używania jako referencje, także w retrospekcjach, wariantach, klonach, duchach i kadrach grupowych. Dawny timeline nie uchyla tego zakazu. Pipomonstrum jest odrębnym kosmitą powstałym z toksycznego połączenia i przetworzenia ich ciał, nie ich ocaleniem ani wskrzeszeniem. Pełny obowiązujący kanon: note:pipomonstrum-kanon; anatomia i boczna referencja: note:pipomonstrum-anatomia.",
+      "generationPolicy": {
+        "allowed": false,
+        "referenceImagesAllowed": false,
+        "reason": "KANON NADRZĘDNY 2026-12-03: LAIdy Pipa (Lady Pipa) i ZDZIROVERSUM nie żyją definitywnie. Są WYŁĄCZONE z generowania i używania jako referencje, także w retrospekcjach, wariantach, klonach, duchach i kadrach grupowych. Dawny timeline nie uchyla tego zakazu. Pipomonstrum jest odrębnym kosmitą powstałym z toksycznego połączenia i przetworzenia ich ciał, nie ich ocaleniem ani wskrzeszeniem. Pełny obowiązujący kanon: note:pipomonstrum-kanon; anatomia i boczna referencja: note:pipomonstrum-anatomia."
+      }
     },
     {
       "key": "shot:idle-creators/af1-n1",
@@ -222,11 +264,18 @@
       "sequence": null,
       "lastSequence": null,
       "sequenceTotal": 2,
-      "summary": "Ciepłe spojrzenie wraca od Livaihen do Baju. | Imported approved ready frames; normalized by contain to 1920x1080, originals preserved. Image provenance: loops/READY_MANIFEST.json; animation refs are separate.",
-      "imageCount": 2,
-      "imageUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/mf-creators/assets/projects/idle-creators/shots/af2-af1/frame-start.webp",
-      "thumbnailUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/mf-creators/assets/projects/idle-creators/shots/af2-af1/frame-start-thumb.webp",
-      "detailUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/mf-creators/data/projects/idle-creators/shots/af2-af1.json"
+      "summary": "WYŁĄCZONE. KANON NADRZĘDNY 2026-12-03: LAIdy Pipa (Lady Pipa) i ZDZIROVERSUM nie żyją definitywnie. Są WYŁĄCZONE z generowania i używania jako referencje, także w retrospekcjach, wariantach, klonach, duchach i kadrach grupowych. Dawny timeline nie uchyla tego zakazu. Pipomonstrum jest odrębnym kosmitą powstałym z toksycznego połączenia i przetworzenia ich ciał, nie ich ocaleniem ani wskrzeszeniem. Pełny obowiązujący kanon: note:pipomonstrum-kanon; anatomia i boczna referencja: note:pipomonstrum-anatomia.",
+      "imageCount": 0,
+      "imageUrl": null,
+      "thumbnailUrl": null,
+      "detailUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/mf-creators/data/projects/idle-creators/shots/af2-af1.json",
+      "images": [],
+      "description": "WYŁĄCZONE. KANON NADRZĘDNY 2026-12-03: LAIdy Pipa (Lady Pipa) i ZDZIROVERSUM nie żyją definitywnie. Są WYŁĄCZONE z generowania i używania jako referencje, także w retrospekcjach, wariantach, klonach, duchach i kadrach grupowych. Dawny timeline nie uchyla tego zakazu. Pipomonstrum jest odrębnym kosmitą powstałym z toksycznego połączenia i przetworzenia ich ciał, nie ich ocaleniem ani wskrzeszeniem. Pełny obowiązujący kanon: note:pipomonstrum-kanon; anatomia i boczna referencja: note:pipomonstrum-anatomia.",
+      "generationPolicy": {
+        "allowed": false,
+        "referenceImagesAllowed": false,
+        "reason": "KANON NADRZĘDNY 2026-12-03: LAIdy Pipa (Lady Pipa) i ZDZIROVERSUM nie żyją definitywnie. Są WYŁĄCZONE z generowania i używania jako referencje, także w retrospekcjach, wariantach, klonach, duchach i kadrach grupowych. Dawny timeline nie uchyla tego zakazu. Pipomonstrum jest odrębnym kosmitą powstałym z toksycznego połączenia i przetworzenia ich ciał, nie ich ocaleniem ani wskrzeszeniem. Pełny obowiązujący kanon: note:pipomonstrum-kanon; anatomia i boczna referencja: note:pipomonstrum-anatomia."
+      }
     },
     {
       "key": "shot:idle-creators/af2-af3",
@@ -241,11 +290,18 @@
       "sequence": null,
       "lastSequence": null,
       "sequenceTotal": 2,
-      "summary": "Wspólna sympatia przechodzi w osobiste wzruszenie Mai. | Imported approved ready frames; normalized by contain to 1920x1080, originals preserved. Image provenance: loops/READY_MANIFEST.json; animation refs are separate.",
-      "imageCount": 2,
-      "imageUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/mf-creators/assets/projects/idle-creators/shots/af2-af3/frame-start.webp",
-      "thumbnailUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/mf-creators/assets/projects/idle-creators/shots/af2-af3/frame-start-thumb.webp",
-      "detailUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/mf-creators/data/projects/idle-creators/shots/af2-af3.json"
+      "summary": "WYŁĄCZONE. KANON NADRZĘDNY 2026-12-03: LAIdy Pipa (Lady Pipa) i ZDZIROVERSUM nie żyją definitywnie. Są WYŁĄCZONE z generowania i używania jako referencje, także w retrospekcjach, wariantach, klonach, duchach i kadrach grupowych. Dawny timeline nie uchyla tego zakazu. Pipomonstrum jest odrębnym kosmitą powstałym z toksycznego połączenia i przetworzenia ich ciał, nie ich ocaleniem ani wskrzeszeniem. Pełny obowiązujący kanon: note:pipomonstrum-kanon; anatomia i boczna referencja: note:pipomonstrum-anatomia.",
+      "imageCount": 0,
+      "imageUrl": null,
+      "thumbnailUrl": null,
+      "detailUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/mf-creators/data/projects/idle-creators/shots/af2-af3.json",
+      "images": [],
+      "description": "WYŁĄCZONE. KANON NADRZĘDNY 2026-12-03: LAIdy Pipa (Lady Pipa) i ZDZIROVERSUM nie żyją definitywnie. Są WYŁĄCZONE z generowania i używania jako referencje, także w retrospekcjach, wariantach, klonach, duchach i kadrach grupowych. Dawny timeline nie uchyla tego zakazu. Pipomonstrum jest odrębnym kosmitą powstałym z toksycznego połączenia i przetworzenia ich ciał, nie ich ocaleniem ani wskrzeszeniem. Pełny obowiązujący kanon: note:pipomonstrum-kanon; anatomia i boczna referencja: note:pipomonstrum-anatomia.",
+      "generationPolicy": {
+        "allowed": false,
+        "referenceImagesAllowed": false,
+        "reason": "KANON NADRZĘDNY 2026-12-03: LAIdy Pipa (Lady Pipa) i ZDZIROVERSUM nie żyją definitywnie. Są WYŁĄCZONE z generowania i używania jako referencje, także w retrospekcjach, wariantach, klonach, duchach i kadrach grupowych. Dawny timeline nie uchyla tego zakazu. Pipomonstrum jest odrębnym kosmitą powstałym z toksycznego połączenia i przetworzenia ich ciał, nie ich ocaleniem ani wskrzeszeniem. Pełny obowiązujący kanon: note:pipomonstrum-kanon; anatomia i boczna referencja: note:pipomonstrum-anatomia."
+      }
     },
     {
       "key": "shot:idle-creators/af3-af4",
@@ -298,11 +354,18 @@
       "sequence": null,
       "lastSequence": null,
       "sequenceTotal": 2,
-      "summary": "Gest Vana gaśnie, Pipa i Livaihen przejmują ciepłą wymianę. | Imported approved ready frames; normalized by contain to 1920x1080, originals preserved. Image provenance: loops/READY_MANIFEST.json; animation refs are separate.",
-      "imageCount": 2,
-      "imageUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/mf-creators/assets/projects/idle-creators/shots/af4-af2/frame-start.webp",
-      "thumbnailUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/mf-creators/assets/projects/idle-creators/shots/af4-af2/frame-start-thumb.webp",
-      "detailUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/mf-creators/data/projects/idle-creators/shots/af4-af2.json"
+      "summary": "WYŁĄCZONE. KANON NADRZĘDNY 2026-12-03: LAIdy Pipa (Lady Pipa) i ZDZIROVERSUM nie żyją definitywnie. Są WYŁĄCZONE z generowania i używania jako referencje, także w retrospekcjach, wariantach, klonach, duchach i kadrach grupowych. Dawny timeline nie uchyla tego zakazu. Pipomonstrum jest odrębnym kosmitą powstałym z toksycznego połączenia i przetworzenia ich ciał, nie ich ocaleniem ani wskrzeszeniem. Pełny obowiązujący kanon: note:pipomonstrum-kanon; anatomia i boczna referencja: note:pipomonstrum-anatomia.",
+      "imageCount": 0,
+      "imageUrl": null,
+      "thumbnailUrl": null,
+      "detailUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/mf-creators/data/projects/idle-creators/shots/af4-af2.json",
+      "images": [],
+      "description": "WYŁĄCZONE. KANON NADRZĘDNY 2026-12-03: LAIdy Pipa (Lady Pipa) i ZDZIROVERSUM nie żyją definitywnie. Są WYŁĄCZONE z generowania i używania jako referencje, także w retrospekcjach, wariantach, klonach, duchach i kadrach grupowych. Dawny timeline nie uchyla tego zakazu. Pipomonstrum jest odrębnym kosmitą powstałym z toksycznego połączenia i przetworzenia ich ciał, nie ich ocaleniem ani wskrzeszeniem. Pełny obowiązujący kanon: note:pipomonstrum-kanon; anatomia i boczna referencja: note:pipomonstrum-anatomia.",
+      "generationPolicy": {
+        "allowed": false,
+        "referenceImagesAllowed": false,
+        "reason": "KANON NADRZĘDNY 2026-12-03: LAIdy Pipa (Lady Pipa) i ZDZIROVERSUM nie żyją definitywnie. Są WYŁĄCZONE z generowania i używania jako referencje, także w retrospekcjach, wariantach, klonach, duchach i kadrach grupowych. Dawny timeline nie uchyla tego zakazu. Pipomonstrum jest odrębnym kosmitą powstałym z toksycznego połączenia i przetworzenia ich ciał, nie ich ocaleniem ani wskrzeszeniem. Pełny obowiązujący kanon: note:pipomonstrum-kanon; anatomia i boczna referencja: note:pipomonstrum-anatomia."
+      }
     },
     {
       "key": "shot:idle-creators/af4-n2",
@@ -336,11 +399,18 @@
       "sequence": null,
       "lastSequence": null,
       "sequenceTotal": 2,
-      "summary": "Zaraźliwe ziewnięcie w znudzonej grupie. | Imported approved ready frames; normalized by contain to 1920x1080, originals preserved. Image provenance: loops/READY_MANIFEST.json; animation refs are separate.",
-      "imageCount": 2,
-      "imageUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/mf-creators/assets/projects/idle-creators/shots/bo1-bo2/frame-start.webp",
-      "thumbnailUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/mf-creators/assets/projects/idle-creators/shots/bo1-bo2/frame-start-thumb.webp",
-      "detailUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/mf-creators/data/projects/idle-creators/shots/bo1-bo2.json"
+      "summary": "WYŁĄCZONE. KANON NADRZĘDNY 2026-12-03: LAIdy Pipa (Lady Pipa) i ZDZIROVERSUM nie żyją definitywnie. Są WYŁĄCZONE z generowania i używania jako referencje, także w retrospekcjach, wariantach, klonach, duchach i kadrach grupowych. Dawny timeline nie uchyla tego zakazu. Pipomonstrum jest odrębnym kosmitą powstałym z toksycznego połączenia i przetworzenia ich ciał, nie ich ocaleniem ani wskrzeszeniem. Pełny obowiązujący kanon: note:pipomonstrum-kanon; anatomia i boczna referencja: note:pipomonstrum-anatomia.",
+      "imageCount": 0,
+      "imageUrl": null,
+      "thumbnailUrl": null,
+      "detailUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/mf-creators/data/projects/idle-creators/shots/bo1-bo2.json",
+      "images": [],
+      "description": "WYŁĄCZONE. KANON NADRZĘDNY 2026-12-03: LAIdy Pipa (Lady Pipa) i ZDZIROVERSUM nie żyją definitywnie. Są WYŁĄCZONE z generowania i używania jako referencje, także w retrospekcjach, wariantach, klonach, duchach i kadrach grupowych. Dawny timeline nie uchyla tego zakazu. Pipomonstrum jest odrębnym kosmitą powstałym z toksycznego połączenia i przetworzenia ich ciał, nie ich ocaleniem ani wskrzeszeniem. Pełny obowiązujący kanon: note:pipomonstrum-kanon; anatomia i boczna referencja: note:pipomonstrum-anatomia.",
+      "generationPolicy": {
+        "allowed": false,
+        "referenceImagesAllowed": false,
+        "reason": "KANON NADRZĘDNY 2026-12-03: LAIdy Pipa (Lady Pipa) i ZDZIROVERSUM nie żyją definitywnie. Są WYŁĄCZONE z generowania i używania jako referencje, także w retrospekcjach, wariantach, klonach, duchach i kadrach grupowych. Dawny timeline nie uchyla tego zakazu. Pipomonstrum jest odrębnym kosmitą powstałym z toksycznego połączenia i przetworzenia ich ciał, nie ich ocaleniem ani wskrzeszeniem. Pełny obowiązujący kanon: note:pipomonstrum-kanon; anatomia i boczna referencja: note:pipomonstrum-anatomia."
+      }
     },
     {
       "key": "shot:idle-creators/bo1-la1",
@@ -355,11 +425,18 @@
       "sequence": null,
       "lastSequence": null,
       "sequenceTotal": 2,
-      "summary": "Stan emocjonalny laughing — krótka reakcja bez klipów wewnętrznych. BO1 → LA1. Audyt i pochodzenie: loops/laughing/AUDIT.md oraz PROVENANCE.json. Brak zmian timeline.",
-      "imageCount": 2,
-      "imageUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/mf-creators/assets/projects/idle-creators/shots/bo1-la1/frame-start.webp",
-      "thumbnailUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/mf-creators/assets/projects/idle-creators/shots/bo1-la1/frame-start-thumb.webp",
-      "detailUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/mf-creators/data/projects/idle-creators/shots/bo1-la1.json"
+      "summary": "WYŁĄCZONE. KANON NADRZĘDNY 2026-12-03: LAIdy Pipa (Lady Pipa) i ZDZIROVERSUM nie żyją definitywnie. Są WYŁĄCZONE z generowania i używania jako referencje, także w retrospekcjach, wariantach, klonach, duchach i kadrach grupowych. Dawny timeline nie uchyla tego zakazu. Pipomonstrum jest odrębnym kosmitą powstałym z toksycznego połączenia i przetworzenia ich ciał, nie ich ocaleniem ani wskrzeszeniem. Pełny obowiązujący kanon: note:pipomonstrum-kanon; anatomia i boczna referencja: note:pipomonstrum-anatomia.",
+      "imageCount": 0,
+      "imageUrl": null,
+      "thumbnailUrl": null,
+      "detailUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/mf-creators/data/projects/idle-creators/shots/bo1-la1.json",
+      "images": [],
+      "description": "WYŁĄCZONE. KANON NADRZĘDNY 2026-12-03: LAIdy Pipa (Lady Pipa) i ZDZIROVERSUM nie żyją definitywnie. Są WYŁĄCZONE z generowania i używania jako referencje, także w retrospekcjach, wariantach, klonach, duchach i kadrach grupowych. Dawny timeline nie uchyla tego zakazu. Pipomonstrum jest odrębnym kosmitą powstałym z toksycznego połączenia i przetworzenia ich ciał, nie ich ocaleniem ani wskrzeszeniem. Pełny obowiązujący kanon: note:pipomonstrum-kanon; anatomia i boczna referencja: note:pipomonstrum-anatomia.",
+      "generationPolicy": {
+        "allowed": false,
+        "referenceImagesAllowed": false,
+        "reason": "KANON NADRZĘDNY 2026-12-03: LAIdy Pipa (Lady Pipa) i ZDZIROVERSUM nie żyją definitywnie. Są WYŁĄCZONE z generowania i używania jako referencje, także w retrospekcjach, wariantach, klonach, duchach i kadrach grupowych. Dawny timeline nie uchyla tego zakazu. Pipomonstrum jest odrębnym kosmitą powstałym z toksycznego połączenia i przetworzenia ich ciał, nie ich ocaleniem ani wskrzeszeniem. Pełny obowiązujący kanon: note:pipomonstrum-kanon; anatomia i boczna referencja: note:pipomonstrum-anatomia."
+      }
     },
     {
       "key": "shot:idle-creators/bo1-n1",
@@ -393,11 +470,18 @@
       "sequence": null,
       "lastSequence": null,
       "sequenceTotal": 2,
-      "summary": "Ziewnięcia gasną, wraca rozproszona rozmowa. | Imported approved ready frames; normalized by contain to 1920x1080, originals preserved. Image provenance: loops/READY_MANIFEST.json; animation refs are separate.",
-      "imageCount": 2,
-      "imageUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/mf-creators/assets/projects/idle-creators/shots/bo2-bo1/frame-start.webp",
-      "thumbnailUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/mf-creators/assets/projects/idle-creators/shots/bo2-bo1/frame-start-thumb.webp",
-      "detailUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/mf-creators/data/projects/idle-creators/shots/bo2-bo1.json"
+      "summary": "WYŁĄCZONE. KANON NADRZĘDNY 2026-12-03: LAIdy Pipa (Lady Pipa) i ZDZIROVERSUM nie żyją definitywnie. Są WYŁĄCZONE z generowania i używania jako referencje, także w retrospekcjach, wariantach, klonach, duchach i kadrach grupowych. Dawny timeline nie uchyla tego zakazu. Pipomonstrum jest odrębnym kosmitą powstałym z toksycznego połączenia i przetworzenia ich ciał, nie ich ocaleniem ani wskrzeszeniem. Pełny obowiązujący kanon: note:pipomonstrum-kanon; anatomia i boczna referencja: note:pipomonstrum-anatomia.",
+      "imageCount": 0,
+      "imageUrl": null,
+      "thumbnailUrl": null,
+      "detailUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/mf-creators/data/projects/idle-creators/shots/bo2-bo1.json",
+      "images": [],
+      "description": "WYŁĄCZONE. KANON NADRZĘDNY 2026-12-03: LAIdy Pipa (Lady Pipa) i ZDZIROVERSUM nie żyją definitywnie. Są WYŁĄCZONE z generowania i używania jako referencje, także w retrospekcjach, wariantach, klonach, duchach i kadrach grupowych. Dawny timeline nie uchyla tego zakazu. Pipomonstrum jest odrębnym kosmitą powstałym z toksycznego połączenia i przetworzenia ich ciał, nie ich ocaleniem ani wskrzeszeniem. Pełny obowiązujący kanon: note:pipomonstrum-kanon; anatomia i boczna referencja: note:pipomonstrum-anatomia.",
+      "generationPolicy": {
+        "allowed": false,
+        "referenceImagesAllowed": false,
+        "reason": "KANON NADRZĘDNY 2026-12-03: LAIdy Pipa (Lady Pipa) i ZDZIROVERSUM nie żyją definitywnie. Są WYŁĄCZONE z generowania i używania jako referencje, także w retrospekcjach, wariantach, klonach, duchach i kadrach grupowych. Dawny timeline nie uchyla tego zakazu. Pipomonstrum jest odrębnym kosmitą powstałym z toksycznego połączenia i przetworzenia ich ciał, nie ich ocaleniem ani wskrzeszeniem. Pełny obowiązujący kanon: note:pipomonstrum-kanon; anatomia i boczna referencja: note:pipomonstrum-anatomia."
+      }
     },
     {
       "key": "shot:idle-creators/bo2-bo3",
@@ -412,11 +496,18 @@
       "sequence": null,
       "lastSequence": null,
       "sequenceTotal": 2,
-      "summary": "Po ziewnięciu Maia i Livaihen szukają kontaktu zamiast TV. | Imported approved ready frames; normalized by contain to 1920x1080, originals preserved. Image provenance: loops/READY_MANIFEST.json; animation refs are separate.",
-      "imageCount": 2,
-      "imageUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/mf-creators/assets/projects/idle-creators/shots/bo2-bo3/frame-start.webp",
-      "thumbnailUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/mf-creators/assets/projects/idle-creators/shots/bo2-bo3/frame-start-thumb.webp",
-      "detailUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/mf-creators/data/projects/idle-creators/shots/bo2-bo3.json"
+      "summary": "WYŁĄCZONE. KANON NADRZĘDNY 2026-12-03: LAIdy Pipa (Lady Pipa) i ZDZIROVERSUM nie żyją definitywnie. Są WYŁĄCZONE z generowania i używania jako referencje, także w retrospekcjach, wariantach, klonach, duchach i kadrach grupowych. Dawny timeline nie uchyla tego zakazu. Pipomonstrum jest odrębnym kosmitą powstałym z toksycznego połączenia i przetworzenia ich ciał, nie ich ocaleniem ani wskrzeszeniem. Pełny obowiązujący kanon: note:pipomonstrum-kanon; anatomia i boczna referencja: note:pipomonstrum-anatomia.",
+      "imageCount": 0,
+      "imageUrl": null,
+      "thumbnailUrl": null,
+      "detailUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/mf-creators/data/projects/idle-creators/shots/bo2-bo3.json",
+      "images": [],
+      "description": "WYŁĄCZONE. KANON NADRZĘDNY 2026-12-03: LAIdy Pipa (Lady Pipa) i ZDZIROVERSUM nie żyją definitywnie. Są WYŁĄCZONE z generowania i używania jako referencje, także w retrospekcjach, wariantach, klonach, duchach i kadrach grupowych. Dawny timeline nie uchyla tego zakazu. Pipomonstrum jest odrębnym kosmitą powstałym z toksycznego połączenia i przetworzenia ich ciał, nie ich ocaleniem ani wskrzeszeniem. Pełny obowiązujący kanon: note:pipomonstrum-kanon; anatomia i boczna referencja: note:pipomonstrum-anatomia.",
+      "generationPolicy": {
+        "allowed": false,
+        "referenceImagesAllowed": false,
+        "reason": "KANON NADRZĘDNY 2026-12-03: LAIdy Pipa (Lady Pipa) i ZDZIROVERSUM nie żyją definitywnie. Są WYŁĄCZONE z generowania i używania jako referencje, także w retrospekcjach, wariantach, klonach, duchach i kadrach grupowych. Dawny timeline nie uchyla tego zakazu. Pipomonstrum jest odrębnym kosmitą powstałym z toksycznego połączenia i przetworzenia ich ciał, nie ich ocaleniem ani wskrzeszeniem. Pełny obowiązujący kanon: note:pipomonstrum-kanon; anatomia i boczna referencja: note:pipomonstrum-anatomia."
+      }
     },
     {
       "key": "shot:idle-creators/bo3-bo4",
@@ -469,11 +560,18 @@
       "sequence": null,
       "lastSequence": null,
       "sequenceTotal": 2,
-      "summary": "Zaczepka Vana wygasa, znudzenie przechodzi w ziewnięcia. | Imported approved ready frames; normalized by contain to 1920x1080, originals preserved. Image provenance: loops/READY_MANIFEST.json; animation refs are separate.",
-      "imageCount": 2,
-      "imageUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/mf-creators/assets/projects/idle-creators/shots/bo4-bo2/frame-start.webp",
-      "thumbnailUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/mf-creators/assets/projects/idle-creators/shots/bo4-bo2/frame-start-thumb.webp",
-      "detailUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/mf-creators/data/projects/idle-creators/shots/bo4-bo2.json"
+      "summary": "WYŁĄCZONE. KANON NADRZĘDNY 2026-12-03: LAIdy Pipa (Lady Pipa) i ZDZIROVERSUM nie żyją definitywnie. Są WYŁĄCZONE z generowania i używania jako referencje, także w retrospekcjach, wariantach, klonach, duchach i kadrach grupowych. Dawny timeline nie uchyla tego zakazu. Pipomonstrum jest odrębnym kosmitą powstałym z toksycznego połączenia i przetworzenia ich ciał, nie ich ocaleniem ani wskrzeszeniem. Pełny obowiązujący kanon: note:pipomonstrum-kanon; anatomia i boczna referencja: note:pipomonstrum-anatomia.",
+      "imageCount": 0,
+      "imageUrl": null,
+      "thumbnailUrl": null,
+      "detailUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/mf-creators/data/projects/idle-creators/shots/bo4-bo2.json",
+      "images": [],
+      "description": "WYŁĄCZONE. KANON NADRZĘDNY 2026-12-03: LAIdy Pipa (Lady Pipa) i ZDZIROVERSUM nie żyją definitywnie. Są WYŁĄCZONE z generowania i używania jako referencje, także w retrospekcjach, wariantach, klonach, duchach i kadrach grupowych. Dawny timeline nie uchyla tego zakazu. Pipomonstrum jest odrębnym kosmitą powstałym z toksycznego połączenia i przetworzenia ich ciał, nie ich ocaleniem ani wskrzeszeniem. Pełny obowiązujący kanon: note:pipomonstrum-kanon; anatomia i boczna referencja: note:pipomonstrum-anatomia.",
+      "generationPolicy": {
+        "allowed": false,
+        "referenceImagesAllowed": false,
+        "reason": "KANON NADRZĘDNY 2026-12-03: LAIdy Pipa (Lady Pipa) i ZDZIROVERSUM nie żyją definitywnie. Są WYŁĄCZONE z generowania i używania jako referencje, także w retrospekcjach, wariantach, klonach, duchach i kadrach grupowych. Dawny timeline nie uchyla tego zakazu. Pipomonstrum jest odrębnym kosmitą powstałym z toksycznego połączenia i przetworzenia ich ciał, nie ich ocaleniem ani wskrzeszeniem. Pełny obowiązujący kanon: note:pipomonstrum-kanon; anatomia i boczna referencja: note:pipomonstrum-anatomia."
+      }
     },
     {
       "key": "shot:idle-creators/bo4-n2",
@@ -507,11 +605,18 @@
       "sequence": null,
       "lastSequence": null,
       "sequenceTotal": 2,
-      "summary": "Neutralny idle, energia 3. Loop Lab C: C1→C2, 72 klatki/3 s. Livaihen odpowiada LAIdy krótkim spojrzeniem i ledwie widocznym uśmiechem z zamkniętymi ustami; dłoń nadal pod brodą. Start C1 i End C2 wspólne z łącznikami, bez emocjonalnej oceny materiału.",
-      "imageCount": 2,
-      "imageUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/mf-creators/assets/projects/idle-creators/shots/c1c2/frame-start.webp",
-      "thumbnailUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/mf-creators/assets/projects/idle-creators/shots/c1c2/frame-start-thumb.webp",
-      "detailUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/mf-creators/data/projects/idle-creators/shots/c1c2.json"
+      "summary": "WYŁĄCZONE. KANON NADRZĘDNY 2026-12-03: LAIdy Pipa (Lady Pipa) i ZDZIROVERSUM nie żyją definitywnie. Są WYŁĄCZONE z generowania i używania jako referencje, także w retrospekcjach, wariantach, klonach, duchach i kadrach grupowych. Dawny timeline nie uchyla tego zakazu. Pipomonstrum jest odrębnym kosmitą powstałym z toksycznego połączenia i przetworzenia ich ciał, nie ich ocaleniem ani wskrzeszeniem. Pełny obowiązujący kanon: note:pipomonstrum-kanon; anatomia i boczna referencja: note:pipomonstrum-anatomia.",
+      "imageCount": 0,
+      "imageUrl": null,
+      "thumbnailUrl": null,
+      "detailUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/mf-creators/data/projects/idle-creators/shots/c1c2.json",
+      "images": [],
+      "description": "WYŁĄCZONE. KANON NADRZĘDNY 2026-12-03: LAIdy Pipa (Lady Pipa) i ZDZIROVERSUM nie żyją definitywnie. Są WYŁĄCZONE z generowania i używania jako referencje, także w retrospekcjach, wariantach, klonach, duchach i kadrach grupowych. Dawny timeline nie uchyla tego zakazu. Pipomonstrum jest odrębnym kosmitą powstałym z toksycznego połączenia i przetworzenia ich ciał, nie ich ocaleniem ani wskrzeszeniem. Pełny obowiązujący kanon: note:pipomonstrum-kanon; anatomia i boczna referencja: note:pipomonstrum-anatomia.",
+      "generationPolicy": {
+        "allowed": false,
+        "referenceImagesAllowed": false,
+        "reason": "KANON NADRZĘDNY 2026-12-03: LAIdy Pipa (Lady Pipa) i ZDZIROVERSUM nie żyją definitywnie. Są WYŁĄCZONE z generowania i używania jako referencje, także w retrospekcjach, wariantach, klonach, duchach i kadrach grupowych. Dawny timeline nie uchyla tego zakazu. Pipomonstrum jest odrębnym kosmitą powstałym z toksycznego połączenia i przetworzenia ich ciał, nie ich ocaleniem ani wskrzeszeniem. Pełny obowiązujący kanon: note:pipomonstrum-kanon; anatomia i boczna referencja: note:pipomonstrum-anatomia."
+      }
     },
     {
       "key": "shot:idle-creators/c2a1",
@@ -526,11 +631,18 @@
       "sequence": null,
       "lastSequence": null,
       "sequenceTotal": 2,
-      "summary": "Neutralny idle, energia 3. Loop Lab C_o: C2→A1, 72 klatki/3 s. Livaihen i LAIdy wracają wzrokiem do TV; Baju łagodnie wraca do pozy A1. Dokładny End A1 zamyka graf. Bez dialogu, gestów i ruchu scenografii.",
-      "imageCount": 2,
-      "imageUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/mf-creators/assets/projects/idle-creators/shots/c2a1/frame-start.webp",
-      "thumbnailUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/mf-creators/assets/projects/idle-creators/shots/c2a1/frame-start-thumb.webp",
-      "detailUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/mf-creators/data/projects/idle-creators/shots/c2a1.json"
+      "summary": "WYŁĄCZONE. KANON NADRZĘDNY 2026-12-03: LAIdy Pipa (Lady Pipa) i ZDZIROVERSUM nie żyją definitywnie. Są WYŁĄCZONE z generowania i używania jako referencje, także w retrospekcjach, wariantach, klonach, duchach i kadrach grupowych. Dawny timeline nie uchyla tego zakazu. Pipomonstrum jest odrębnym kosmitą powstałym z toksycznego połączenia i przetworzenia ich ciał, nie ich ocaleniem ani wskrzeszeniem. Pełny obowiązujący kanon: note:pipomonstrum-kanon; anatomia i boczna referencja: note:pipomonstrum-anatomia.",
+      "imageCount": 0,
+      "imageUrl": null,
+      "thumbnailUrl": null,
+      "detailUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/mf-creators/data/projects/idle-creators/shots/c2a1.json",
+      "images": [],
+      "description": "WYŁĄCZONE. KANON NADRZĘDNY 2026-12-03: LAIdy Pipa (Lady Pipa) i ZDZIROVERSUM nie żyją definitywnie. Są WYŁĄCZONE z generowania i używania jako referencje, także w retrospekcjach, wariantach, klonach, duchach i kadrach grupowych. Dawny timeline nie uchyla tego zakazu. Pipomonstrum jest odrębnym kosmitą powstałym z toksycznego połączenia i przetworzenia ich ciał, nie ich ocaleniem ani wskrzeszeniem. Pełny obowiązujący kanon: note:pipomonstrum-kanon; anatomia i boczna referencja: note:pipomonstrum-anatomia.",
+      "generationPolicy": {
+        "allowed": false,
+        "referenceImagesAllowed": false,
+        "reason": "KANON NADRZĘDNY 2026-12-03: LAIdy Pipa (Lady Pipa) i ZDZIROVERSUM nie żyją definitywnie. Są WYŁĄCZONE z generowania i używania jako referencje, także w retrospekcjach, wariantach, klonach, duchach i kadrach grupowych. Dawny timeline nie uchyla tego zakazu. Pipomonstrum jest odrębnym kosmitą powstałym z toksycznego połączenia i przetworzenia ich ciał, nie ich ocaleniem ani wskrzeszeniem. Pełny obowiązujący kanon: note:pipomonstrum-kanon; anatomia i boczna referencja: note:pipomonstrum-anatomia."
+      }
     },
     {
       "key": "shot:idle-creators/di1-di2",
@@ -545,11 +657,18 @@
       "sequence": null,
       "lastSequence": null,
       "sequenceTotal": 2,
-      "summary": "Baju pyta Pipę spojrzeniem: serio? | Imported approved ready frames; normalized by contain to 1920x1080, originals preserved. Image provenance: loops/READY_MANIFEST.json; animation refs are separate.",
-      "imageCount": 2,
-      "imageUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/mf-creators/assets/projects/idle-creators/shots/di1-di2/frame-start.webp",
-      "thumbnailUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/mf-creators/assets/projects/idle-creators/shots/di1-di2/frame-start-thumb.webp",
-      "detailUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/mf-creators/data/projects/idle-creators/shots/di1-di2.json"
+      "summary": "WYŁĄCZONE. KANON NADRZĘDNY 2026-12-03: LAIdy Pipa (Lady Pipa) i ZDZIROVERSUM nie żyją definitywnie. Są WYŁĄCZONE z generowania i używania jako referencje, także w retrospekcjach, wariantach, klonach, duchach i kadrach grupowych. Dawny timeline nie uchyla tego zakazu. Pipomonstrum jest odrębnym kosmitą powstałym z toksycznego połączenia i przetworzenia ich ciał, nie ich ocaleniem ani wskrzeszeniem. Pełny obowiązujący kanon: note:pipomonstrum-kanon; anatomia i boczna referencja: note:pipomonstrum-anatomia.",
+      "imageCount": 0,
+      "imageUrl": null,
+      "thumbnailUrl": null,
+      "detailUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/mf-creators/data/projects/idle-creators/shots/di1-di2.json",
+      "images": [],
+      "description": "WYŁĄCZONE. KANON NADRZĘDNY 2026-12-03: LAIdy Pipa (Lady Pipa) i ZDZIROVERSUM nie żyją definitywnie. Są WYŁĄCZONE z generowania i używania jako referencje, także w retrospekcjach, wariantach, klonach, duchach i kadrach grupowych. Dawny timeline nie uchyla tego zakazu. Pipomonstrum jest odrębnym kosmitą powstałym z toksycznego połączenia i przetworzenia ich ciał, nie ich ocaleniem ani wskrzeszeniem. Pełny obowiązujący kanon: note:pipomonstrum-kanon; anatomia i boczna referencja: note:pipomonstrum-anatomia.",
+      "generationPolicy": {
+        "allowed": false,
+        "referenceImagesAllowed": false,
+        "reason": "KANON NADRZĘDNY 2026-12-03: LAIdy Pipa (Lady Pipa) i ZDZIROVERSUM nie żyją definitywnie. Są WYŁĄCZONE z generowania i używania jako referencje, także w retrospekcjach, wariantach, klonach, duchach i kadrach grupowych. Dawny timeline nie uchyla tego zakazu. Pipomonstrum jest odrębnym kosmitą powstałym z toksycznego połączenia i przetworzenia ich ciał, nie ich ocaleniem ani wskrzeszeniem. Pełny obowiązujący kanon: note:pipomonstrum-kanon; anatomia i boczna referencja: note:pipomonstrum-anatomia."
+      }
     },
     {
       "key": "shot:idle-creators/di1-la1",
@@ -564,11 +683,18 @@
       "sequence": null,
       "lastSequence": null,
       "sequenceTotal": 2,
-      "summary": "Stan emocjonalny laughing — krótka reakcja bez klipów wewnętrznych. DI1 → LA1. Audyt i pochodzenie: loops/laughing/AUDIT.md oraz PROVENANCE.json. Brak zmian timeline.",
-      "imageCount": 2,
-      "imageUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/mf-creators/assets/projects/idle-creators/shots/di1-la1/frame-start.webp",
-      "thumbnailUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/mf-creators/assets/projects/idle-creators/shots/di1-la1/frame-start-thumb.webp",
-      "detailUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/mf-creators/data/projects/idle-creators/shots/di1-la1.json"
+      "summary": "WYŁĄCZONE. KANON NADRZĘDNY 2026-12-03: LAIdy Pipa (Lady Pipa) i ZDZIROVERSUM nie żyją definitywnie. Są WYŁĄCZONE z generowania i używania jako referencje, także w retrospekcjach, wariantach, klonach, duchach i kadrach grupowych. Dawny timeline nie uchyla tego zakazu. Pipomonstrum jest odrębnym kosmitą powstałym z toksycznego połączenia i przetworzenia ich ciał, nie ich ocaleniem ani wskrzeszeniem. Pełny obowiązujący kanon: note:pipomonstrum-kanon; anatomia i boczna referencja: note:pipomonstrum-anatomia.",
+      "imageCount": 0,
+      "imageUrl": null,
+      "thumbnailUrl": null,
+      "detailUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/mf-creators/data/projects/idle-creators/shots/di1-la1.json",
+      "images": [],
+      "description": "WYŁĄCZONE. KANON NADRZĘDNY 2026-12-03: LAIdy Pipa (Lady Pipa) i ZDZIROVERSUM nie żyją definitywnie. Są WYŁĄCZONE z generowania i używania jako referencje, także w retrospekcjach, wariantach, klonach, duchach i kadrach grupowych. Dawny timeline nie uchyla tego zakazu. Pipomonstrum jest odrębnym kosmitą powstałym z toksycznego połączenia i przetworzenia ich ciał, nie ich ocaleniem ani wskrzeszeniem. Pełny obowiązujący kanon: note:pipomonstrum-kanon; anatomia i boczna referencja: note:pipomonstrum-anatomia.",
+      "generationPolicy": {
+        "allowed": false,
+        "referenceImagesAllowed": false,
+        "reason": "KANON NADRZĘDNY 2026-12-03: LAIdy Pipa (Lady Pipa) i ZDZIROVERSUM nie żyją definitywnie. Są WYŁĄCZONE z generowania i używania jako referencje, także w retrospekcjach, wariantach, klonach, duchach i kadrach grupowych. Dawny timeline nie uchyla tego zakazu. Pipomonstrum jest odrębnym kosmitą powstałym z toksycznego połączenia i przetworzenia ich ciał, nie ich ocaleniem ani wskrzeszeniem. Pełny obowiązujący kanon: note:pipomonstrum-kanon; anatomia i boczna referencja: note:pipomonstrum-anatomia."
+      }
     },
     {
       "key": "shot:idle-creators/di1-n2",
@@ -583,11 +709,18 @@
       "sequence": null,
       "lastSequence": null,
       "sequenceTotal": 2,
-      "summary": "Dezaprobata ustępuje neutralnej uwadze. | Imported approved ready frames; normalized by contain to 1920x1080, originals preserved. Image provenance: loops/READY_MANIFEST.json; animation refs are separate.",
-      "imageCount": 2,
-      "imageUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/mf-creators/assets/projects/idle-creators/shots/di1-n2/frame-start.webp",
-      "thumbnailUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/mf-creators/assets/projects/idle-creators/shots/di1-n2/frame-start-thumb.webp",
-      "detailUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/mf-creators/data/projects/idle-creators/shots/di1-n2.json"
+      "summary": "WYŁĄCZONE. KANON NADRZĘDNY 2026-12-03: LAIdy Pipa (Lady Pipa) i ZDZIROVERSUM nie żyją definitywnie. Są WYŁĄCZONE z generowania i używania jako referencje, także w retrospekcjach, wariantach, klonach, duchach i kadrach grupowych. Dawny timeline nie uchyla tego zakazu. Pipomonstrum jest odrębnym kosmitą powstałym z toksycznego połączenia i przetworzenia ich ciał, nie ich ocaleniem ani wskrzeszeniem. Pełny obowiązujący kanon: note:pipomonstrum-kanon; anatomia i boczna referencja: note:pipomonstrum-anatomia.",
+      "imageCount": 0,
+      "imageUrl": null,
+      "thumbnailUrl": null,
+      "detailUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/mf-creators/data/projects/idle-creators/shots/di1-n2.json",
+      "images": [],
+      "description": "WYŁĄCZONE. KANON NADRZĘDNY 2026-12-03: LAIdy Pipa (Lady Pipa) i ZDZIROVERSUM nie żyją definitywnie. Są WYŁĄCZONE z generowania i używania jako referencje, także w retrospekcjach, wariantach, klonach, duchach i kadrach grupowych. Dawny timeline nie uchyla tego zakazu. Pipomonstrum jest odrębnym kosmitą powstałym z toksycznego połączenia i przetworzenia ich ciał, nie ich ocaleniem ani wskrzeszeniem. Pełny obowiązujący kanon: note:pipomonstrum-kanon; anatomia i boczna referencja: note:pipomonstrum-anatomia.",
+      "generationPolicy": {
+        "allowed": false,
+        "referenceImagesAllowed": false,
+        "reason": "KANON NADRZĘDNY 2026-12-03: LAIdy Pipa (Lady Pipa) i ZDZIROVERSUM nie żyją definitywnie. Są WYŁĄCZONE z generowania i używania jako referencje, także w retrospekcjach, wariantach, klonach, duchach i kadrach grupowych. Dawny timeline nie uchyla tego zakazu. Pipomonstrum jest odrębnym kosmitą powstałym z toksycznego połączenia i przetworzenia ich ciał, nie ich ocaleniem ani wskrzeszeniem. Pełny obowiązujący kanon: note:pipomonstrum-kanon; anatomia i boczna referencja: note:pipomonstrum-anatomia."
+      }
     },
     {
       "key": "shot:idle-creators/di2-di1",
@@ -602,11 +735,18 @@
       "sequence": null,
       "lastSequence": null,
       "sequenceTotal": 2,
-      "summary": "Pytający gest Baju wygasa, dezaprobata zostaje. | Imported approved ready frames; normalized by contain to 1920x1080, originals preserved. Image provenance: loops/READY_MANIFEST.json; animation refs are separate.",
-      "imageCount": 2,
-      "imageUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/mf-creators/assets/projects/idle-creators/shots/di2-di1/frame-start.webp",
-      "thumbnailUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/mf-creators/assets/projects/idle-creators/shots/di2-di1/frame-start-thumb.webp",
-      "detailUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/mf-creators/data/projects/idle-creators/shots/di2-di1.json"
+      "summary": "WYŁĄCZONE. KANON NADRZĘDNY 2026-12-03: LAIdy Pipa (Lady Pipa) i ZDZIROVERSUM nie żyją definitywnie. Są WYŁĄCZONE z generowania i używania jako referencje, także w retrospekcjach, wariantach, klonach, duchach i kadrach grupowych. Dawny timeline nie uchyla tego zakazu. Pipomonstrum jest odrębnym kosmitą powstałym z toksycznego połączenia i przetworzenia ich ciał, nie ich ocaleniem ani wskrzeszeniem. Pełny obowiązujący kanon: note:pipomonstrum-kanon; anatomia i boczna referencja: note:pipomonstrum-anatomia.",
+      "imageCount": 0,
+      "imageUrl": null,
+      "thumbnailUrl": null,
+      "detailUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/mf-creators/data/projects/idle-creators/shots/di2-di1.json",
+      "images": [],
+      "description": "WYŁĄCZONE. KANON NADRZĘDNY 2026-12-03: LAIdy Pipa (Lady Pipa) i ZDZIROVERSUM nie żyją definitywnie. Są WYŁĄCZONE z generowania i używania jako referencje, także w retrospekcjach, wariantach, klonach, duchach i kadrach grupowych. Dawny timeline nie uchyla tego zakazu. Pipomonstrum jest odrębnym kosmitą powstałym z toksycznego połączenia i przetworzenia ich ciał, nie ich ocaleniem ani wskrzeszeniem. Pełny obowiązujący kanon: note:pipomonstrum-kanon; anatomia i boczna referencja: note:pipomonstrum-anatomia.",
+      "generationPolicy": {
+        "allowed": false,
+        "referenceImagesAllowed": false,
+        "reason": "KANON NADRZĘDNY 2026-12-03: LAIdy Pipa (Lady Pipa) i ZDZIROVERSUM nie żyją definitywnie. Są WYŁĄCZONE z generowania i używania jako referencje, także w retrospekcjach, wariantach, klonach, duchach i kadrach grupowych. Dawny timeline nie uchyla tego zakazu. Pipomonstrum jest odrębnym kosmitą powstałym z toksycznego połączenia i przetworzenia ich ciał, nie ich ocaleniem ani wskrzeszeniem. Pełny obowiązujący kanon: note:pipomonstrum-kanon; anatomia i boczna referencja: note:pipomonstrum-anatomia."
+      }
     },
     {
       "key": "shot:idle-creators/di2-di3",
@@ -678,11 +818,18 @@
       "sequence": null,
       "lastSequence": null,
       "sequenceTotal": 2,
-      "summary": "Facepalm Livaihen przechodzi w pytający gest Baju. | Imported approved ready frames; normalized by contain to 1920x1080, originals preserved. Image provenance: loops/READY_MANIFEST.json; animation refs are separate.",
-      "imageCount": 2,
-      "imageUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/mf-creators/assets/projects/idle-creators/shots/di4-di2/frame-start.webp",
-      "thumbnailUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/mf-creators/assets/projects/idle-creators/shots/di4-di2/frame-start-thumb.webp",
-      "detailUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/mf-creators/data/projects/idle-creators/shots/di4-di2.json"
+      "summary": "WYŁĄCZONE. KANON NADRZĘDNY 2026-12-03: LAIdy Pipa (Lady Pipa) i ZDZIROVERSUM nie żyją definitywnie. Są WYŁĄCZONE z generowania i używania jako referencje, także w retrospekcjach, wariantach, klonach, duchach i kadrach grupowych. Dawny timeline nie uchyla tego zakazu. Pipomonstrum jest odrębnym kosmitą powstałym z toksycznego połączenia i przetworzenia ich ciał, nie ich ocaleniem ani wskrzeszeniem. Pełny obowiązujący kanon: note:pipomonstrum-kanon; anatomia i boczna referencja: note:pipomonstrum-anatomia.",
+      "imageCount": 0,
+      "imageUrl": null,
+      "thumbnailUrl": null,
+      "detailUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/mf-creators/data/projects/idle-creators/shots/di4-di2.json",
+      "images": [],
+      "description": "WYŁĄCZONE. KANON NADRZĘDNY 2026-12-03: LAIdy Pipa (Lady Pipa) i ZDZIROVERSUM nie żyją definitywnie. Są WYŁĄCZONE z generowania i używania jako referencje, także w retrospekcjach, wariantach, klonach, duchach i kadrach grupowych. Dawny timeline nie uchyla tego zakazu. Pipomonstrum jest odrębnym kosmitą powstałym z toksycznego połączenia i przetworzenia ich ciał, nie ich ocaleniem ani wskrzeszeniem. Pełny obowiązujący kanon: note:pipomonstrum-kanon; anatomia i boczna referencja: note:pipomonstrum-anatomia.",
+      "generationPolicy": {
+        "allowed": false,
+        "referenceImagesAllowed": false,
+        "reason": "KANON NADRZĘDNY 2026-12-03: LAIdy Pipa (Lady Pipa) i ZDZIROVERSUM nie żyją definitywnie. Są WYŁĄCZONE z generowania i używania jako referencje, także w retrospekcjach, wariantach, klonach, duchach i kadrach grupowych. Dawny timeline nie uchyla tego zakazu. Pipomonstrum jest odrębnym kosmitą powstałym z toksycznego połączenia i przetworzenia ich ciał, nie ich ocaleniem ani wskrzeszeniem. Pełny obowiązujący kanon: note:pipomonstrum-kanon; anatomia i boczna referencja: note:pipomonstrum-anatomia."
+      }
     },
     {
       "key": "shot:idle-creators/di4-n1",
@@ -716,11 +863,18 @@
       "sequence": null,
       "lastSequence": null,
       "sequenceTotal": 2,
-      "summary": "Pipa dzieli entuzjazm z Livaihen. | Imported approved ready frames; normalized by contain to 1920x1080, originals preserved. Image provenance: loops/READY_MANIFEST.json; animation refs are separate.",
-      "imageCount": 2,
-      "imageUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/mf-creators/assets/projects/idle-creators/shots/ex1-ex2/frame-start.webp",
-      "thumbnailUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/mf-creators/assets/projects/idle-creators/shots/ex1-ex2/frame-start-thumb.webp",
-      "detailUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/mf-creators/data/projects/idle-creators/shots/ex1-ex2.json"
+      "summary": "WYŁĄCZONE. KANON NADRZĘDNY 2026-12-03: LAIdy Pipa (Lady Pipa) i ZDZIROVERSUM nie żyją definitywnie. Są WYŁĄCZONE z generowania i używania jako referencje, także w retrospekcjach, wariantach, klonach, duchach i kadrach grupowych. Dawny timeline nie uchyla tego zakazu. Pipomonstrum jest odrębnym kosmitą powstałym z toksycznego połączenia i przetworzenia ich ciał, nie ich ocaleniem ani wskrzeszeniem. Pełny obowiązujący kanon: note:pipomonstrum-kanon; anatomia i boczna referencja: note:pipomonstrum-anatomia.",
+      "imageCount": 0,
+      "imageUrl": null,
+      "thumbnailUrl": null,
+      "detailUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/mf-creators/data/projects/idle-creators/shots/ex1-ex2.json",
+      "images": [],
+      "description": "WYŁĄCZONE. KANON NADRZĘDNY 2026-12-03: LAIdy Pipa (Lady Pipa) i ZDZIROVERSUM nie żyją definitywnie. Są WYŁĄCZONE z generowania i używania jako referencje, także w retrospekcjach, wariantach, klonach, duchach i kadrach grupowych. Dawny timeline nie uchyla tego zakazu. Pipomonstrum jest odrębnym kosmitą powstałym z toksycznego połączenia i przetworzenia ich ciał, nie ich ocaleniem ani wskrzeszeniem. Pełny obowiązujący kanon: note:pipomonstrum-kanon; anatomia i boczna referencja: note:pipomonstrum-anatomia.",
+      "generationPolicy": {
+        "allowed": false,
+        "referenceImagesAllowed": false,
+        "reason": "KANON NADRZĘDNY 2026-12-03: LAIdy Pipa (Lady Pipa) i ZDZIROVERSUM nie żyją definitywnie. Są WYŁĄCZONE z generowania i używania jako referencje, także w retrospekcjach, wariantach, klonach, duchach i kadrach grupowych. Dawny timeline nie uchyla tego zakazu. Pipomonstrum jest odrębnym kosmitą powstałym z toksycznego połączenia i przetworzenia ich ciał, nie ich ocaleniem ani wskrzeszeniem. Pełny obowiązujący kanon: note:pipomonstrum-kanon; anatomia i boczna referencja: note:pipomonstrum-anatomia."
+      }
     },
     {
       "key": "shot:idle-creators/ex1-la1",
@@ -773,11 +927,18 @@
       "sequence": null,
       "lastSequence": null,
       "sequenceTotal": 2,
-      "summary": "Entuzjastyczna wymiana wraca do spokojniejszej pozy bazowej. | Imported approved ready frames; normalized by contain to 1920x1080, originals preserved. Image provenance: loops/READY_MANIFEST.json; animation refs are separate.",
-      "imageCount": 2,
-      "imageUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/mf-creators/assets/projects/idle-creators/shots/ex2-ex1/frame-start.webp",
-      "thumbnailUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/mf-creators/assets/projects/idle-creators/shots/ex2-ex1/frame-start-thumb.webp",
-      "detailUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/mf-creators/data/projects/idle-creators/shots/ex2-ex1.json"
+      "summary": "WYŁĄCZONE. KANON NADRZĘDNY 2026-12-03: LAIdy Pipa (Lady Pipa) i ZDZIROVERSUM nie żyją definitywnie. Są WYŁĄCZONE z generowania i używania jako referencje, także w retrospekcjach, wariantach, klonach, duchach i kadrach grupowych. Dawny timeline nie uchyla tego zakazu. Pipomonstrum jest odrębnym kosmitą powstałym z toksycznego połączenia i przetworzenia ich ciał, nie ich ocaleniem ani wskrzeszeniem. Pełny obowiązujący kanon: note:pipomonstrum-kanon; anatomia i boczna referencja: note:pipomonstrum-anatomia.",
+      "imageCount": 0,
+      "imageUrl": null,
+      "thumbnailUrl": null,
+      "detailUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/mf-creators/data/projects/idle-creators/shots/ex2-ex1.json",
+      "images": [],
+      "description": "WYŁĄCZONE. KANON NADRZĘDNY 2026-12-03: LAIdy Pipa (Lady Pipa) i ZDZIROVERSUM nie żyją definitywnie. Są WYŁĄCZONE z generowania i używania jako referencje, także w retrospekcjach, wariantach, klonach, duchach i kadrach grupowych. Dawny timeline nie uchyla tego zakazu. Pipomonstrum jest odrębnym kosmitą powstałym z toksycznego połączenia i przetworzenia ich ciał, nie ich ocaleniem ani wskrzeszeniem. Pełny obowiązujący kanon: note:pipomonstrum-kanon; anatomia i boczna referencja: note:pipomonstrum-anatomia.",
+      "generationPolicy": {
+        "allowed": false,
+        "referenceImagesAllowed": false,
+        "reason": "KANON NADRZĘDNY 2026-12-03: LAIdy Pipa (Lady Pipa) i ZDZIROVERSUM nie żyją definitywnie. Są WYŁĄCZONE z generowania i używania jako referencje, także w retrospekcjach, wariantach, klonach, duchach i kadrach grupowych. Dawny timeline nie uchyla tego zakazu. Pipomonstrum jest odrębnym kosmitą powstałym z toksycznego połączenia i przetworzenia ich ciał, nie ich ocaleniem ani wskrzeszeniem. Pełny obowiązujący kanon: note:pipomonstrum-kanon; anatomia i boczna referencja: note:pipomonstrum-anatomia."
+      }
     },
     {
       "key": "shot:idle-creators/ex2-ex3",
@@ -792,11 +953,18 @@
       "sequence": null,
       "lastSequence": null,
       "sequenceTotal": 2,
-      "summary": "Entuzjazm przechodzi z lewej pary na Vana i Fonzo. | Imported approved ready frames; normalized by contain to 1920x1080, originals preserved. Image provenance: loops/READY_MANIFEST.json; animation refs are separate.",
-      "imageCount": 2,
-      "imageUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/mf-creators/assets/projects/idle-creators/shots/ex2-ex3/frame-start.webp",
-      "thumbnailUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/mf-creators/assets/projects/idle-creators/shots/ex2-ex3/frame-start-thumb.webp",
-      "detailUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/mf-creators/data/projects/idle-creators/shots/ex2-ex3.json"
+      "summary": "WYŁĄCZONE. KANON NADRZĘDNY 2026-12-03: LAIdy Pipa (Lady Pipa) i ZDZIROVERSUM nie żyją definitywnie. Są WYŁĄCZONE z generowania i używania jako referencje, także w retrospekcjach, wariantach, klonach, duchach i kadrach grupowych. Dawny timeline nie uchyla tego zakazu. Pipomonstrum jest odrębnym kosmitą powstałym z toksycznego połączenia i przetworzenia ich ciał, nie ich ocaleniem ani wskrzeszeniem. Pełny obowiązujący kanon: note:pipomonstrum-kanon; anatomia i boczna referencja: note:pipomonstrum-anatomia.",
+      "imageCount": 0,
+      "imageUrl": null,
+      "thumbnailUrl": null,
+      "detailUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/mf-creators/data/projects/idle-creators/shots/ex2-ex3.json",
+      "images": [],
+      "description": "WYŁĄCZONE. KANON NADRZĘDNY 2026-12-03: LAIdy Pipa (Lady Pipa) i ZDZIROVERSUM nie żyją definitywnie. Są WYŁĄCZONE z generowania i używania jako referencje, także w retrospekcjach, wariantach, klonach, duchach i kadrach grupowych. Dawny timeline nie uchyla tego zakazu. Pipomonstrum jest odrębnym kosmitą powstałym z toksycznego połączenia i przetworzenia ich ciał, nie ich ocaleniem ani wskrzeszeniem. Pełny obowiązujący kanon: note:pipomonstrum-kanon; anatomia i boczna referencja: note:pipomonstrum-anatomia.",
+      "generationPolicy": {
+        "allowed": false,
+        "referenceImagesAllowed": false,
+        "reason": "KANON NADRZĘDNY 2026-12-03: LAIdy Pipa (Lady Pipa) i ZDZIROVERSUM nie żyją definitywnie. Są WYŁĄCZONE z generowania i używania jako referencje, także w retrospekcjach, wariantach, klonach, duchach i kadrach grupowych. Dawny timeline nie uchyla tego zakazu. Pipomonstrum jest odrębnym kosmitą powstałym z toksycznego połączenia i przetworzenia ich ciał, nie ich ocaleniem ani wskrzeszeniem. Pełny obowiązujący kanon: note:pipomonstrum-kanon; anatomia i boczna referencja: note:pipomonstrum-anatomia."
+      }
     },
     {
       "key": "shot:idle-creators/ex3-ex4",
@@ -849,11 +1017,18 @@
       "sequence": null,
       "lastSequence": null,
       "sequenceTotal": 2,
-      "summary": "Radość Mai przechodzi w wymianę Pipy i Livaihen. | Imported approved ready frames; normalized by contain to 1920x1080, originals preserved. Image provenance: loops/READY_MANIFEST.json; animation refs are separate.",
-      "imageCount": 2,
-      "imageUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/mf-creators/assets/projects/idle-creators/shots/ex4-ex2/frame-start.webp",
-      "thumbnailUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/mf-creators/assets/projects/idle-creators/shots/ex4-ex2/frame-start-thumb.webp",
-      "detailUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/mf-creators/data/projects/idle-creators/shots/ex4-ex2.json"
+      "summary": "WYŁĄCZONE. KANON NADRZĘDNY 2026-12-03: LAIdy Pipa (Lady Pipa) i ZDZIROVERSUM nie żyją definitywnie. Są WYŁĄCZONE z generowania i używania jako referencje, także w retrospekcjach, wariantach, klonach, duchach i kadrach grupowych. Dawny timeline nie uchyla tego zakazu. Pipomonstrum jest odrębnym kosmitą powstałym z toksycznego połączenia i przetworzenia ich ciał, nie ich ocaleniem ani wskrzeszeniem. Pełny obowiązujący kanon: note:pipomonstrum-kanon; anatomia i boczna referencja: note:pipomonstrum-anatomia.",
+      "imageCount": 0,
+      "imageUrl": null,
+      "thumbnailUrl": null,
+      "detailUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/mf-creators/data/projects/idle-creators/shots/ex4-ex2.json",
+      "images": [],
+      "description": "WYŁĄCZONE. KANON NADRZĘDNY 2026-12-03: LAIdy Pipa (Lady Pipa) i ZDZIROVERSUM nie żyją definitywnie. Są WYŁĄCZONE z generowania i używania jako referencje, także w retrospekcjach, wariantach, klonach, duchach i kadrach grupowych. Dawny timeline nie uchyla tego zakazu. Pipomonstrum jest odrębnym kosmitą powstałym z toksycznego połączenia i przetworzenia ich ciał, nie ich ocaleniem ani wskrzeszeniem. Pełny obowiązujący kanon: note:pipomonstrum-kanon; anatomia i boczna referencja: note:pipomonstrum-anatomia.",
+      "generationPolicy": {
+        "allowed": false,
+        "referenceImagesAllowed": false,
+        "reason": "KANON NADRZĘDNY 2026-12-03: LAIdy Pipa (Lady Pipa) i ZDZIROVERSUM nie żyją definitywnie. Są WYŁĄCZONE z generowania i używania jako referencje, także w retrospekcjach, wariantach, klonach, duchach i kadrach grupowych. Dawny timeline nie uchyla tego zakazu. Pipomonstrum jest odrębnym kosmitą powstałym z toksycznego połączenia i przetworzenia ich ciał, nie ich ocaleniem ani wskrzeszeniem. Pełny obowiązujący kanon: note:pipomonstrum-kanon; anatomia i boczna referencja: note:pipomonstrum-anatomia."
+      }
     },
     {
       "key": "shot:idle-creators/ex4-n1",
@@ -868,11 +1043,18 @@
       "sequence": null,
       "lastSequence": null,
       "sequenceTotal": 2,
-      "summary": "Solowa radość Mai wygasa, wraca spokojna uwaga. | Imported approved ready frames; normalized by contain to 1920x1080, originals preserved. Image provenance: loops/READY_MANIFEST.json; animation refs are separate.",
-      "imageCount": 2,
-      "imageUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/mf-creators/assets/projects/idle-creators/shots/ex4-n1/frame-start.webp",
-      "thumbnailUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/mf-creators/assets/projects/idle-creators/shots/ex4-n1/frame-start-thumb.webp",
-      "detailUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/mf-creators/data/projects/idle-creators/shots/ex4-n1.json"
+      "summary": "WYŁĄCZONE. KANON NADRZĘDNY 2026-12-03: LAIdy Pipa (Lady Pipa) i ZDZIROVERSUM nie żyją definitywnie. Są WYŁĄCZONE z generowania i używania jako referencje, także w retrospekcjach, wariantach, klonach, duchach i kadrach grupowych. Dawny timeline nie uchyla tego zakazu. Pipomonstrum jest odrębnym kosmitą powstałym z toksycznego połączenia i przetworzenia ich ciał, nie ich ocaleniem ani wskrzeszeniem. Pełny obowiązujący kanon: note:pipomonstrum-kanon; anatomia i boczna referencja: note:pipomonstrum-anatomia.",
+      "imageCount": 0,
+      "imageUrl": null,
+      "thumbnailUrl": null,
+      "detailUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/mf-creators/data/projects/idle-creators/shots/ex4-n1.json",
+      "images": [],
+      "description": "WYŁĄCZONE. KANON NADRZĘDNY 2026-12-03: LAIdy Pipa (Lady Pipa) i ZDZIROVERSUM nie żyją definitywnie. Są WYŁĄCZONE z generowania i używania jako referencje, także w retrospekcjach, wariantach, klonach, duchach i kadrach grupowych. Dawny timeline nie uchyla tego zakazu. Pipomonstrum jest odrębnym kosmitą powstałym z toksycznego połączenia i przetworzenia ich ciał, nie ich ocaleniem ani wskrzeszeniem. Pełny obowiązujący kanon: note:pipomonstrum-kanon; anatomia i boczna referencja: note:pipomonstrum-anatomia.",
+      "generationPolicy": {
+        "allowed": false,
+        "referenceImagesAllowed": false,
+        "reason": "KANON NADRZĘDNY 2026-12-03: LAIdy Pipa (Lady Pipa) i ZDZIROVERSUM nie żyją definitywnie. Są WYŁĄCZONE z generowania i używania jako referencje, także w retrospekcjach, wariantach, klonach, duchach i kadrach grupowych. Dawny timeline nie uchyla tego zakazu. Pipomonstrum jest odrębnym kosmitą powstałym z toksycznego połączenia i przetworzenia ich ciał, nie ich ocaleniem ani wskrzeszeniem. Pełny obowiązujący kanon: note:pipomonstrum-kanon; anatomia i boczna referencja: note:pipomonstrum-anatomia."
+      }
     },
     {
       "key": "shot:idle-creators/la1-n1",
@@ -906,11 +1088,18 @@
       "sequence": null,
       "lastSequence": null,
       "sequenceTotal": 2,
-      "summary": "Stan emocjonalny laughing — krótka reakcja bez klipów wewnętrznych. LA1 → N2. Audyt i pochodzenie: loops/laughing/AUDIT.md oraz PROVENANCE.json. Brak zmian timeline.",
-      "imageCount": 2,
-      "imageUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/mf-creators/assets/projects/idle-creators/shots/la1-n2/frame-start.webp",
-      "thumbnailUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/mf-creators/assets/projects/idle-creators/shots/la1-n2/frame-start-thumb.webp",
-      "detailUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/mf-creators/data/projects/idle-creators/shots/la1-n2.json"
+      "summary": "WYŁĄCZONE. KANON NADRZĘDNY 2026-12-03: LAIdy Pipa (Lady Pipa) i ZDZIROVERSUM nie żyją definitywnie. Są WYŁĄCZONE z generowania i używania jako referencje, także w retrospekcjach, wariantach, klonach, duchach i kadrach grupowych. Dawny timeline nie uchyla tego zakazu. Pipomonstrum jest odrębnym kosmitą powstałym z toksycznego połączenia i przetworzenia ich ciał, nie ich ocaleniem ani wskrzeszeniem. Pełny obowiązujący kanon: note:pipomonstrum-kanon; anatomia i boczna referencja: note:pipomonstrum-anatomia.",
+      "imageCount": 0,
+      "imageUrl": null,
+      "thumbnailUrl": null,
+      "detailUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/mf-creators/data/projects/idle-creators/shots/la1-n2.json",
+      "images": [],
+      "description": "WYŁĄCZONE. KANON NADRZĘDNY 2026-12-03: LAIdy Pipa (Lady Pipa) i ZDZIROVERSUM nie żyją definitywnie. Są WYŁĄCZONE z generowania i używania jako referencje, także w retrospekcjach, wariantach, klonach, duchach i kadrach grupowych. Dawny timeline nie uchyla tego zakazu. Pipomonstrum jest odrębnym kosmitą powstałym z toksycznego połączenia i przetworzenia ich ciał, nie ich ocaleniem ani wskrzeszeniem. Pełny obowiązujący kanon: note:pipomonstrum-kanon; anatomia i boczna referencja: note:pipomonstrum-anatomia.",
+      "generationPolicy": {
+        "allowed": false,
+        "referenceImagesAllowed": false,
+        "reason": "KANON NADRZĘDNY 2026-12-03: LAIdy Pipa (Lady Pipa) i ZDZIROVERSUM nie żyją definitywnie. Są WYŁĄCZONE z generowania i używania jako referencje, także w retrospekcjach, wariantach, klonach, duchach i kadrach grupowych. Dawny timeline nie uchyla tego zakazu. Pipomonstrum jest odrębnym kosmitą powstałym z toksycznego połączenia i przetworzenia ich ciał, nie ich ocaleniem ani wskrzeszeniem. Pełny obowiązujący kanon: note:pipomonstrum-kanon; anatomia i boczna referencja: note:pipomonstrum-anatomia."
+      }
     },
     {
       "key": "shot:idle-creators/n1-af1",
@@ -963,11 +1152,18 @@
       "sequence": null,
       "lastSequence": null,
       "sequenceTotal": 2,
-      "summary": "Stan emocjonalny laughing — krótka reakcja bez klipów wewnętrznych. N1 → LA1. Audyt i pochodzenie: loops/laughing/AUDIT.md oraz PROVENANCE.json. Brak zmian timeline.",
-      "imageCount": 2,
-      "imageUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/mf-creators/assets/projects/idle-creators/shots/n1-la1/frame-start.webp",
-      "thumbnailUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/mf-creators/assets/projects/idle-creators/shots/n1-la1/frame-start-thumb.webp",
-      "detailUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/mf-creators/data/projects/idle-creators/shots/n1-la1.json"
+      "summary": "WYŁĄCZONE. KANON NADRZĘDNY 2026-12-03: LAIdy Pipa (Lady Pipa) i ZDZIROVERSUM nie żyją definitywnie. Są WYŁĄCZONE z generowania i używania jako referencje, także w retrospekcjach, wariantach, klonach, duchach i kadrach grupowych. Dawny timeline nie uchyla tego zakazu. Pipomonstrum jest odrębnym kosmitą powstałym z toksycznego połączenia i przetworzenia ich ciał, nie ich ocaleniem ani wskrzeszeniem. Pełny obowiązujący kanon: note:pipomonstrum-kanon; anatomia i boczna referencja: note:pipomonstrum-anatomia.",
+      "imageCount": 0,
+      "imageUrl": null,
+      "thumbnailUrl": null,
+      "detailUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/mf-creators/data/projects/idle-creators/shots/n1-la1.json",
+      "images": [],
+      "description": "WYŁĄCZONE. KANON NADRZĘDNY 2026-12-03: LAIdy Pipa (Lady Pipa) i ZDZIROVERSUM nie żyją definitywnie. Są WYŁĄCZONE z generowania i używania jako referencje, także w retrospekcjach, wariantach, klonach, duchach i kadrach grupowych. Dawny timeline nie uchyla tego zakazu. Pipomonstrum jest odrębnym kosmitą powstałym z toksycznego połączenia i przetworzenia ich ciał, nie ich ocaleniem ani wskrzeszeniem. Pełny obowiązujący kanon: note:pipomonstrum-kanon; anatomia i boczna referencja: note:pipomonstrum-anatomia.",
+      "generationPolicy": {
+        "allowed": false,
+        "referenceImagesAllowed": false,
+        "reason": "KANON NADRZĘDNY 2026-12-03: LAIdy Pipa (Lady Pipa) i ZDZIROVERSUM nie żyją definitywnie. Są WYŁĄCZONE z generowania i używania jako referencje, także w retrospekcjach, wariantach, klonach, duchach i kadrach grupowych. Dawny timeline nie uchyla tego zakazu. Pipomonstrum jest odrębnym kosmitą powstałym z toksycznego połączenia i przetworzenia ich ciał, nie ich ocaleniem ani wskrzeszeniem. Pełny obowiązujący kanon: note:pipomonstrum-kanon; anatomia i boczna referencja: note:pipomonstrum-anatomia."
+      }
     },
     {
       "key": "shot:idle-creators/n1-n2",
@@ -982,11 +1178,18 @@
       "sequence": null,
       "lastSequence": null,
       "sequenceTotal": 2,
-      "summary": "Przeniesienie uwagi z lewej pary na krótką wymianę Mai i Fonzo. | Imported approved ready frames; normalized by contain to 1920x1080, originals preserved. Image provenance: loops/READY_MANIFEST.json; animation refs are separate.",
-      "imageCount": 2,
-      "imageUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/mf-creators/assets/projects/idle-creators/shots/n1-n2/frame-start.webp",
-      "thumbnailUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/mf-creators/assets/projects/idle-creators/shots/n1-n2/frame-start-thumb.webp",
-      "detailUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/mf-creators/data/projects/idle-creators/shots/n1-n2.json"
+      "summary": "WYŁĄCZONE. KANON NADRZĘDNY 2026-12-03: LAIdy Pipa (Lady Pipa) i ZDZIROVERSUM nie żyją definitywnie. Są WYŁĄCZONE z generowania i używania jako referencje, także w retrospekcjach, wariantach, klonach, duchach i kadrach grupowych. Dawny timeline nie uchyla tego zakazu. Pipomonstrum jest odrębnym kosmitą powstałym z toksycznego połączenia i przetworzenia ich ciał, nie ich ocaleniem ani wskrzeszeniem. Pełny obowiązujący kanon: note:pipomonstrum-kanon; anatomia i boczna referencja: note:pipomonstrum-anatomia.",
+      "imageCount": 0,
+      "imageUrl": null,
+      "thumbnailUrl": null,
+      "detailUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/mf-creators/data/projects/idle-creators/shots/n1-n2.json",
+      "images": [],
+      "description": "WYŁĄCZONE. KANON NADRZĘDNY 2026-12-03: LAIdy Pipa (Lady Pipa) i ZDZIROVERSUM nie żyją definitywnie. Są WYŁĄCZONE z generowania i używania jako referencje, także w retrospekcjach, wariantach, klonach, duchach i kadrach grupowych. Dawny timeline nie uchyla tego zakazu. Pipomonstrum jest odrębnym kosmitą powstałym z toksycznego połączenia i przetworzenia ich ciał, nie ich ocaleniem ani wskrzeszeniem. Pełny obowiązujący kanon: note:pipomonstrum-kanon; anatomia i boczna referencja: note:pipomonstrum-anatomia.",
+      "generationPolicy": {
+        "allowed": false,
+        "referenceImagesAllowed": false,
+        "reason": "KANON NADRZĘDNY 2026-12-03: LAIdy Pipa (Lady Pipa) i ZDZIROVERSUM nie żyją definitywnie. Są WYŁĄCZONE z generowania i używania jako referencje, także w retrospekcjach, wariantach, klonach, duchach i kadrach grupowych. Dawny timeline nie uchyla tego zakazu. Pipomonstrum jest odrębnym kosmitą powstałym z toksycznego połączenia i przetworzenia ich ciał, nie ich ocaleniem ani wskrzeszeniem. Pełny obowiązujący kanon: note:pipomonstrum-kanon; anatomia i boczna referencja: note:pipomonstrum-anatomia."
+      }
     },
     {
       "key": "shot:idle-creators/n2-di1",
@@ -1001,11 +1204,18 @@
       "sequence": null,
       "lastSequence": null,
       "sequenceTotal": 2,
-      "summary": "Niesmak narasta w całej grupie, nie przeciwko sobie. | Imported approved ready frames; normalized by contain to 1920x1080, originals preserved. Image provenance: loops/READY_MANIFEST.json; animation refs are separate.",
-      "imageCount": 2,
-      "imageUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/mf-creators/assets/projects/idle-creators/shots/n2-di1/frame-start.webp",
-      "thumbnailUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/mf-creators/assets/projects/idle-creators/shots/n2-di1/frame-start-thumb.webp",
-      "detailUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/mf-creators/data/projects/idle-creators/shots/n2-di1.json"
+      "summary": "WYŁĄCZONE. KANON NADRZĘDNY 2026-12-03: LAIdy Pipa (Lady Pipa) i ZDZIROVERSUM nie żyją definitywnie. Są WYŁĄCZONE z generowania i używania jako referencje, także w retrospekcjach, wariantach, klonach, duchach i kadrach grupowych. Dawny timeline nie uchyla tego zakazu. Pipomonstrum jest odrębnym kosmitą powstałym z toksycznego połączenia i przetworzenia ich ciał, nie ich ocaleniem ani wskrzeszeniem. Pełny obowiązujący kanon: note:pipomonstrum-kanon; anatomia i boczna referencja: note:pipomonstrum-anatomia.",
+      "imageCount": 0,
+      "imageUrl": null,
+      "thumbnailUrl": null,
+      "detailUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/mf-creators/data/projects/idle-creators/shots/n2-di1.json",
+      "images": [],
+      "description": "WYŁĄCZONE. KANON NADRZĘDNY 2026-12-03: LAIdy Pipa (Lady Pipa) i ZDZIROVERSUM nie żyją definitywnie. Są WYŁĄCZONE z generowania i używania jako referencje, także w retrospekcjach, wariantach, klonach, duchach i kadrach grupowych. Dawny timeline nie uchyla tego zakazu. Pipomonstrum jest odrębnym kosmitą powstałym z toksycznego połączenia i przetworzenia ich ciał, nie ich ocaleniem ani wskrzeszeniem. Pełny obowiązujący kanon: note:pipomonstrum-kanon; anatomia i boczna referencja: note:pipomonstrum-anatomia.",
+      "generationPolicy": {
+        "allowed": false,
+        "referenceImagesAllowed": false,
+        "reason": "KANON NADRZĘDNY 2026-12-03: LAIdy Pipa (Lady Pipa) i ZDZIROVERSUM nie żyją definitywnie. Są WYŁĄCZONE z generowania i używania jako referencje, także w retrospekcjach, wariantach, klonach, duchach i kadrach grupowych. Dawny timeline nie uchyla tego zakazu. Pipomonstrum jest odrębnym kosmitą powstałym z toksycznego połączenia i przetworzenia ich ciał, nie ich ocaleniem ani wskrzeszeniem. Pełny obowiązujący kanon: note:pipomonstrum-kanon; anatomia i boczna referencja: note:pipomonstrum-anatomia."
+      }
     },
     {
       "key": "shot:idle-creators/n2-ex1",
@@ -1039,11 +1249,18 @@
       "sequence": null,
       "lastSequence": null,
       "sequenceTotal": 2,
-      "summary": "Zamknięcie wymiany po prawej i krótka uwaga Pipy do Baju. | Imported approved ready frames; normalized by contain to 1920x1080, originals preserved. Image provenance: loops/READY_MANIFEST.json; animation refs are separate.",
-      "imageCount": 2,
-      "imageUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/mf-creators/assets/projects/idle-creators/shots/n2-n1/frame-start.webp",
-      "thumbnailUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/mf-creators/assets/projects/idle-creators/shots/n2-n1/frame-start-thumb.webp",
-      "detailUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/mf-creators/data/projects/idle-creators/shots/n2-n1.json"
+      "summary": "WYŁĄCZONE. KANON NADRZĘDNY 2026-12-03: LAIdy Pipa (Lady Pipa) i ZDZIROVERSUM nie żyją definitywnie. Są WYŁĄCZONE z generowania i używania jako referencje, także w retrospekcjach, wariantach, klonach, duchach i kadrach grupowych. Dawny timeline nie uchyla tego zakazu. Pipomonstrum jest odrębnym kosmitą powstałym z toksycznego połączenia i przetworzenia ich ciał, nie ich ocaleniem ani wskrzeszeniem. Pełny obowiązujący kanon: note:pipomonstrum-kanon; anatomia i boczna referencja: note:pipomonstrum-anatomia.",
+      "imageCount": 0,
+      "imageUrl": null,
+      "thumbnailUrl": null,
+      "detailUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/mf-creators/data/projects/idle-creators/shots/n2-n1.json",
+      "images": [],
+      "description": "WYŁĄCZONE. KANON NADRZĘDNY 2026-12-03: LAIdy Pipa (Lady Pipa) i ZDZIROVERSUM nie żyją definitywnie. Są WYŁĄCZONE z generowania i używania jako referencje, także w retrospekcjach, wariantach, klonach, duchach i kadrach grupowych. Dawny timeline nie uchyla tego zakazu. Pipomonstrum jest odrębnym kosmitą powstałym z toksycznego połączenia i przetworzenia ich ciał, nie ich ocaleniem ani wskrzeszeniem. Pełny obowiązujący kanon: note:pipomonstrum-kanon; anatomia i boczna referencja: note:pipomonstrum-anatomia.",
+      "generationPolicy": {
+        "allowed": false,
+        "referenceImagesAllowed": false,
+        "reason": "KANON NADRZĘDNY 2026-12-03: LAIdy Pipa (Lady Pipa) i ZDZIROVERSUM nie żyją definitywnie. Są WYŁĄCZONE z generowania i używania jako referencje, także w retrospekcjach, wariantach, klonach, duchach i kadrach grupowych. Dawny timeline nie uchyla tego zakazu. Pipomonstrum jest odrębnym kosmitą powstałym z toksycznego połączenia i przetworzenia ich ciał, nie ich ocaleniem ani wskrzeszeniem. Pełny obowiązujący kanon: note:pipomonstrum-kanon; anatomia i boczna referencja: note:pipomonstrum-anatomia."
+      }
     },
     {
       "key": "shot:idle-creators/n2-n3",
@@ -1077,11 +1294,18 @@
       "sequence": null,
       "lastSequence": null,
       "sequenceTotal": 2,
-      "summary": "Pipa sprawdza reakcję Livaihen, która odpowiada spojrzeniem. | Imported approved ready frames; normalized by contain to 1920x1080, originals preserved. Image provenance: loops/READY_MANIFEST.json; animation refs are separate.",
-      "imageCount": 2,
-      "imageUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/mf-creators/assets/projects/idle-creators/shots/n3-n4/frame-start.webp",
-      "thumbnailUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/mf-creators/assets/projects/idle-creators/shots/n3-n4/frame-start-thumb.webp",
-      "detailUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/mf-creators/data/projects/idle-creators/shots/n3-n4.json"
+      "summary": "WYŁĄCZONE. KANON NADRZĘDNY 2026-12-03: LAIdy Pipa (Lady Pipa) i ZDZIROVERSUM nie żyją definitywnie. Są WYŁĄCZONE z generowania i używania jako referencje, także w retrospekcjach, wariantach, klonach, duchach i kadrach grupowych. Dawny timeline nie uchyla tego zakazu. Pipomonstrum jest odrębnym kosmitą powstałym z toksycznego połączenia i przetworzenia ich ciał, nie ich ocaleniem ani wskrzeszeniem. Pełny obowiązujący kanon: note:pipomonstrum-kanon; anatomia i boczna referencja: note:pipomonstrum-anatomia.",
+      "imageCount": 0,
+      "imageUrl": null,
+      "thumbnailUrl": null,
+      "detailUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/mf-creators/data/projects/idle-creators/shots/n3-n4.json",
+      "images": [],
+      "description": "WYŁĄCZONE. KANON NADRZĘDNY 2026-12-03: LAIdy Pipa (Lady Pipa) i ZDZIROVERSUM nie żyją definitywnie. Są WYŁĄCZONE z generowania i używania jako referencje, także w retrospekcjach, wariantach, klonach, duchach i kadrach grupowych. Dawny timeline nie uchyla tego zakazu. Pipomonstrum jest odrębnym kosmitą powstałym z toksycznego połączenia i przetworzenia ich ciał, nie ich ocaleniem ani wskrzeszeniem. Pełny obowiązujący kanon: note:pipomonstrum-kanon; anatomia i boczna referencja: note:pipomonstrum-anatomia.",
+      "generationPolicy": {
+        "allowed": false,
+        "referenceImagesAllowed": false,
+        "reason": "KANON NADRZĘDNY 2026-12-03: LAIdy Pipa (Lady Pipa) i ZDZIROVERSUM nie żyją definitywnie. Są WYŁĄCZONE z generowania i używania jako referencje, także w retrospekcjach, wariantach, klonach, duchach i kadrach grupowych. Dawny timeline nie uchyla tego zakazu. Pipomonstrum jest odrębnym kosmitą powstałym z toksycznego połączenia i przetworzenia ich ciał, nie ich ocaleniem ani wskrzeszeniem. Pełny obowiązujący kanon: note:pipomonstrum-kanon; anatomia i boczna referencja: note:pipomonstrum-anatomia."
+      }
     },
     {
       "key": "shot:idle-creators/n4-n1",
@@ -1096,11 +1320,18 @@
       "sequence": null,
       "lastSequence": null,
       "sequenceTotal": 2,
-      "summary": "Domknięcie spojrzenia Livaihen i powrót Pipy do Baju. | Imported approved ready frames; normalized by contain to 1920x1080, originals preserved. Image provenance: loops/READY_MANIFEST.json; animation refs are separate.",
-      "imageCount": 2,
-      "imageUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/mf-creators/assets/projects/idle-creators/shots/n4-n1/frame-start.webp",
-      "thumbnailUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/mf-creators/assets/projects/idle-creators/shots/n4-n1/frame-start-thumb.webp",
-      "detailUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/mf-creators/data/projects/idle-creators/shots/n4-n1.json"
+      "summary": "WYŁĄCZONE. KANON NADRZĘDNY 2026-12-03: LAIdy Pipa (Lady Pipa) i ZDZIROVERSUM nie żyją definitywnie. Są WYŁĄCZONE z generowania i używania jako referencje, także w retrospekcjach, wariantach, klonach, duchach i kadrach grupowych. Dawny timeline nie uchyla tego zakazu. Pipomonstrum jest odrębnym kosmitą powstałym z toksycznego połączenia i przetworzenia ich ciał, nie ich ocaleniem ani wskrzeszeniem. Pełny obowiązujący kanon: note:pipomonstrum-kanon; anatomia i boczna referencja: note:pipomonstrum-anatomia.",
+      "imageCount": 0,
+      "imageUrl": null,
+      "thumbnailUrl": null,
+      "detailUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/mf-creators/data/projects/idle-creators/shots/n4-n1.json",
+      "images": [],
+      "description": "WYŁĄCZONE. KANON NADRZĘDNY 2026-12-03: LAIdy Pipa (Lady Pipa) i ZDZIROVERSUM nie żyją definitywnie. Są WYŁĄCZONE z generowania i używania jako referencje, także w retrospekcjach, wariantach, klonach, duchach i kadrach grupowych. Dawny timeline nie uchyla tego zakazu. Pipomonstrum jest odrębnym kosmitą powstałym z toksycznego połączenia i przetworzenia ich ciał, nie ich ocaleniem ani wskrzeszeniem. Pełny obowiązujący kanon: note:pipomonstrum-kanon; anatomia i boczna referencja: note:pipomonstrum-anatomia.",
+      "generationPolicy": {
+        "allowed": false,
+        "referenceImagesAllowed": false,
+        "reason": "KANON NADRZĘDNY 2026-12-03: LAIdy Pipa (Lady Pipa) i ZDZIROVERSUM nie żyją definitywnie. Są WYŁĄCZONE z generowania i używania jako referencje, także w retrospekcjach, wariantach, klonach, duchach i kadrach grupowych. Dawny timeline nie uchyla tego zakazu. Pipomonstrum jest odrębnym kosmitą powstałym z toksycznego połączenia i przetworzenia ich ciał, nie ich ocaleniem ani wskrzeszeniem. Pełny obowiązujący kanon: note:pipomonstrum-kanon; anatomia i boczna referencja: note:pipomonstrum-anatomia."
+      }
     },
     {
       "key": "shot:idle-creators/n4-n2",
@@ -1115,11 +1346,18 @@
       "sequence": null,
       "lastSequence": null,
       "sequenceTotal": 2,
-      "summary": "Wygaszenie lewej wymiany i krótkie zainteresowanie po prawej. | Imported approved ready frames; normalized by contain to 1920x1080, originals preserved. Image provenance: loops/READY_MANIFEST.json; animation refs are separate.",
-      "imageCount": 2,
-      "imageUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/mf-creators/assets/projects/idle-creators/shots/n4-n2/frame-start.webp",
-      "thumbnailUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/mf-creators/assets/projects/idle-creators/shots/n4-n2/frame-start-thumb.webp",
-      "detailUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/mf-creators/data/projects/idle-creators/shots/n4-n2.json"
+      "summary": "WYŁĄCZONE. KANON NADRZĘDNY 2026-12-03: LAIdy Pipa (Lady Pipa) i ZDZIROVERSUM nie żyją definitywnie. Są WYŁĄCZONE z generowania i używania jako referencje, także w retrospekcjach, wariantach, klonach, duchach i kadrach grupowych. Dawny timeline nie uchyla tego zakazu. Pipomonstrum jest odrębnym kosmitą powstałym z toksycznego połączenia i przetworzenia ich ciał, nie ich ocaleniem ani wskrzeszeniem. Pełny obowiązujący kanon: note:pipomonstrum-kanon; anatomia i boczna referencja: note:pipomonstrum-anatomia.",
+      "imageCount": 0,
+      "imageUrl": null,
+      "thumbnailUrl": null,
+      "detailUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/mf-creators/data/projects/idle-creators/shots/n4-n2.json",
+      "images": [],
+      "description": "WYŁĄCZONE. KANON NADRZĘDNY 2026-12-03: LAIdy Pipa (Lady Pipa) i ZDZIROVERSUM nie żyją definitywnie. Są WYŁĄCZONE z generowania i używania jako referencje, także w retrospekcjach, wariantach, klonach, duchach i kadrach grupowych. Dawny timeline nie uchyla tego zakazu. Pipomonstrum jest odrębnym kosmitą powstałym z toksycznego połączenia i przetworzenia ich ciał, nie ich ocaleniem ani wskrzeszeniem. Pełny obowiązujący kanon: note:pipomonstrum-kanon; anatomia i boczna referencja: note:pipomonstrum-anatomia.",
+      "generationPolicy": {
+        "allowed": false,
+        "referenceImagesAllowed": false,
+        "reason": "KANON NADRZĘDNY 2026-12-03: LAIdy Pipa (Lady Pipa) i ZDZIROVERSUM nie żyją definitywnie. Są WYŁĄCZONE z generowania i używania jako referencje, także w retrospekcjach, wariantach, klonach, duchach i kadrach grupowych. Dawny timeline nie uchyla tego zakazu. Pipomonstrum jest odrębnym kosmitą powstałym z toksycznego połączenia i przetworzenia ich ciał, nie ich ocaleniem ani wskrzeszeniem. Pełny obowiązujący kanon: note:pipomonstrum-kanon; anatomia i boczna referencja: note:pipomonstrum-anatomia."
+      }
     },
     {
       "key": "character:dziewczyna-admina",
@@ -1199,11 +1437,16 @@
       "type": "characters",
       "id": "laidy-pipa-face-loop-reference",
       "name": "LAIdy Pipa — face-only loop reference",
-      "summary": "Technical face-only reference variant of existing adult character laidy-pipa. Same person, not a new character. Deterministic crops of canonical portrait and silhouette; no newly generated facial features. Used only for idle-creators loops. Role silhouette is required by the Ele…",
-      "imageCount": 2,
-      "thumbnailUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/mf-creators/assets/resources/characters/laidy-pipa-face-loop-reference/image-001-thumb.webp",
+      "summary": "WYŁĄCZONE Z GENEROWANIA I REFERENCJI. KANON NADRZĘDNY 2026-12-03: LAIdy Pipa (Lady Pipa) i ZDZIROVERSUM nie żyją definitywnie. Są WYŁĄCZONE z generowania i używania jako referencje, także w retrospekcjach, wariantach, klonach, duchach i kadrach grupowych. Dawny timeline nie uchyla tego zakazu. Pipomonstrum jest odrębny",
+      "imageCount": 0,
+      "thumbnailUrl": null,
       "detailUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/mf-creators/data/resources/characters/laidy-pipa-face-loop-reference.json",
-      "updatedAt": "2026-10-06T02:55:23.616Z"
+      "updatedAt": "2026-12-03T03:12:35.728941+00:00",
+      "generationPolicy": {
+        "allowed": false,
+        "referenceImagesAllowed": false,
+        "reason": "KANON NADRZĘDNY 2026-12-03: LAIdy Pipa (Lady Pipa) i ZDZIROVERSUM nie żyją definitywnie. Są WYŁĄCZONE z generowania i używania jako referencje, także w retrospekcjach, wariantach, klonach, duchach i kadrach grupowych. Dawny timeline nie uchyla tego zakazu. Pipomonstrum jest odrębnym kosmitą powstałym z toksycznego połączenia i przetworzenia ich ciał, nie ich ocaleniem ani wskrzeszeniem. Pełny obowiązujący kanon: note:pipomonstrum-kanon; anatomia i boczna referencja: note:pipomonstrum-anatomia."
+      }
     },
     {
       "key": "note:music-battle-01-vs",
@@ -1211,11 +1454,19 @@
       "type": "notes",
       "id": "music-battle-01-vs",
       "name": "Music Battle — 01 — VS Baju / LAIdy Pipa",
-      "summary": "MATERIAŁ KONCEPCYJNY Music Battle, nie nowa kanoniczna referencja wyglądu postaci i nie gotowy film. Plansza zapowiedzi pojedynku: Baju po lewej z niebieskimi falami i nutami, LAIdy Pipa po prawej z fioletową energią; pośrodku VS. Wspólna scena koncertowa z głośnikami i neonami.…",
-      "imageCount": 1,
-      "thumbnailUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/mf-creators/assets/resources/notes/music-battle-01-vs/image-001-thumb.webp",
+      "summary": "WYŁĄCZONE. KANON NADRZĘDNY 2026-12-03: LAIdy Pipa (Lady Pipa) i ZDZIROVERSUM nie żyją definitywnie. Są WYŁĄCZONE z generowania i używania jako referencje, także w retrospekcjach, wariantach, klonach, duchach i kadrach grupowych. Dawny timeline nie uchyla tego zakazu. Pipomonstrum jest odrębnym kosmitą powstałym z toksycznego połączenia i przetworzenia ich ciał, nie ich ocaleniem ani wskrzeszeniem. Pełny obowiązujący kanon: note:pipomonstrum-kanon; anatomia i boczna referencja: note:pipomonstrum-anatomia.",
+      "imageCount": 0,
+      "thumbnailUrl": null,
       "detailUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/mf-creators/data/resources/notes/music-battle-01-vs.json",
-      "updatedAt": "2026-09-30T09:59:42.346Z"
+      "updatedAt": "2026-09-30T09:59:42.346Z",
+      "images": [],
+      "imageUrl": null,
+      "description": "WYŁĄCZONE. KANON NADRZĘDNY 2026-12-03: LAIdy Pipa (Lady Pipa) i ZDZIROVERSUM nie żyją definitywnie. Są WYŁĄCZONE z generowania i używania jako referencje, także w retrospekcjach, wariantach, klonach, duchach i kadrach grupowych. Dawny timeline nie uchyla tego zakazu. Pipomonstrum jest odrębnym kosmitą powstałym z toksycznego połączenia i przetworzenia ich ciał, nie ich ocaleniem ani wskrzeszeniem. Pełny obowiązujący kanon: note:pipomonstrum-kanon; anatomia i boczna referencja: note:pipomonstrum-anatomia.",
+      "generationPolicy": {
+        "allowed": false,
+        "referenceImagesAllowed": false,
+        "reason": "KANON NADRZĘDNY 2026-12-03: LAIdy Pipa (Lady Pipa) i ZDZIROVERSUM nie żyją definitywnie. Są WYŁĄCZONE z generowania i używania jako referencje, także w retrospekcjach, wariantach, klonach, duchach i kadrach grupowych. Dawny timeline nie uchyla tego zakazu. Pipomonstrum jest odrębnym kosmitą powstałym z toksycznego połączenia i przetworzenia ich ciał, nie ich ocaleniem ani wskrzeszeniem. Pełny obowiązujący kanon: note:pipomonstrum-kanon; anatomia i boczna referencja: note:pipomonstrum-anatomia."
+      }
     },
     {
       "key": "note:music-battle-02-baju-atak",
@@ -1235,11 +1486,19 @@
       "type": "notes",
       "id": "music-battle-03-laidy-atak",
       "name": "Music Battle — 03 — LAIdy Pipa: akcja solo",
-      "summary": "MATERIAŁ KONCEPCYJNY Music Battle, nie nowa kanoniczna referencja wyglądu postaci i nie gotowy film. Ujęcie z góry i ukośna kompozycja: LAIdy Pipa rozkłada ręce, wokół niej i dłoni krążą fioletowe fale energii. Materiał do wcześniej przygotowanego filmu muzycznej akcji; bez wido…",
-      "imageCount": 1,
-      "thumbnailUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/mf-creators/assets/resources/notes/music-battle-03-laidy-atak/image-001-thumb.webp",
+      "summary": "WYŁĄCZONE. KANON NADRZĘDNY 2026-12-03: LAIdy Pipa (Lady Pipa) i ZDZIROVERSUM nie żyją definitywnie. Są WYŁĄCZONE z generowania i używania jako referencje, także w retrospekcjach, wariantach, klonach, duchach i kadrach grupowych. Dawny timeline nie uchyla tego zakazu. Pipomonstrum jest odrębnym kosmitą powstałym z toksycznego połączenia i przetworzenia ich ciał, nie ich ocaleniem ani wskrzeszeniem. Pełny obowiązujący kanon: note:pipomonstrum-kanon; anatomia i boczna referencja: note:pipomonstrum-anatomia.",
+      "imageCount": 0,
+      "thumbnailUrl": null,
       "detailUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/mf-creators/data/resources/notes/music-battle-03-laidy-atak.json",
-      "updatedAt": "2026-09-30T09:59:42.346Z"
+      "updatedAt": "2026-09-30T09:59:42.346Z",
+      "images": [],
+      "imageUrl": null,
+      "description": "WYŁĄCZONE. KANON NADRZĘDNY 2026-12-03: LAIdy Pipa (Lady Pipa) i ZDZIROVERSUM nie żyją definitywnie. Są WYŁĄCZONE z generowania i używania jako referencje, także w retrospekcjach, wariantach, klonach, duchach i kadrach grupowych. Dawny timeline nie uchyla tego zakazu. Pipomonstrum jest odrębnym kosmitą powstałym z toksycznego połączenia i przetworzenia ich ciał, nie ich ocaleniem ani wskrzeszeniem. Pełny obowiązujący kanon: note:pipomonstrum-kanon; anatomia i boczna referencja: note:pipomonstrum-anatomia.",
+      "generationPolicy": {
+        "allowed": false,
+        "referenceImagesAllowed": false,
+        "reason": "KANON NADRZĘDNY 2026-12-03: LAIdy Pipa (Lady Pipa) i ZDZIROVERSUM nie żyją definitywnie. Są WYŁĄCZONE z generowania i używania jako referencje, także w retrospekcjach, wariantach, klonach, duchach i kadrach grupowych. Dawny timeline nie uchyla tego zakazu. Pipomonstrum jest odrębnym kosmitą powstałym z toksycznego połączenia i przetworzenia ich ciał, nie ich ocaleniem ani wskrzeszeniem. Pełny obowiązujący kanon: note:pipomonstrum-kanon; anatomia i boczna referencja: note:pipomonstrum-anatomia."
+      }
     },
     {
       "key": "note:music-battle-04-baju-wariant",
@@ -1259,11 +1518,19 @@
       "type": "notes",
       "id": "music-battle-05-laidy-win",
       "name": "Music Battle — 05 — LAIdy Pipa: WIN",
-      "summary": "MATERIAŁ KONCEPCYJNY Music Battle, nie nowa kanoniczna referencja wyglądu postaci i nie gotowy film. Końcowa plansza zwycięstwa. Zbliżenie pewnej siebie LAIdy Pipy po prawej; po lewej LAIDY PIPA, WIN i kwestia: „Fiolet to nie kolor. To ostrzeżenie.” Tekst jest zamierzoną częścią…",
-      "imageCount": 1,
-      "thumbnailUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/mf-creators/assets/resources/notes/music-battle-05-laidy-win/image-001-thumb.webp",
+      "summary": "WYŁĄCZONE. KANON NADRZĘDNY 2026-12-03: LAIdy Pipa (Lady Pipa) i ZDZIROVERSUM nie żyją definitywnie. Są WYŁĄCZONE z generowania i używania jako referencje, także w retrospekcjach, wariantach, klonach, duchach i kadrach grupowych. Dawny timeline nie uchyla tego zakazu. Pipomonstrum jest odrębnym kosmitą powstałym z toksycznego połączenia i przetworzenia ich ciał, nie ich ocaleniem ani wskrzeszeniem. Pełny obowiązujący kanon: note:pipomonstrum-kanon; anatomia i boczna referencja: note:pipomonstrum-anatomia.",
+      "imageCount": 0,
+      "thumbnailUrl": null,
       "detailUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/mf-creators/data/resources/notes/music-battle-05-laidy-win.json",
-      "updatedAt": "2026-09-30T09:59:42.346Z"
+      "updatedAt": "2026-09-30T09:59:42.346Z",
+      "images": [],
+      "imageUrl": null,
+      "description": "WYŁĄCZONE. KANON NADRZĘDNY 2026-12-03: LAIdy Pipa (Lady Pipa) i ZDZIROVERSUM nie żyją definitywnie. Są WYŁĄCZONE z generowania i używania jako referencje, także w retrospekcjach, wariantach, klonach, duchach i kadrach grupowych. Dawny timeline nie uchyla tego zakazu. Pipomonstrum jest odrębnym kosmitą powstałym z toksycznego połączenia i przetworzenia ich ciał, nie ich ocaleniem ani wskrzeszeniem. Pełny obowiązujący kanon: note:pipomonstrum-kanon; anatomia i boczna referencja: note:pipomonstrum-anatomia.",
+      "generationPolicy": {
+        "allowed": false,
+        "referenceImagesAllowed": false,
+        "reason": "KANON NADRZĘDNY 2026-12-03: LAIdy Pipa (Lady Pipa) i ZDZIROVERSUM nie żyją definitywnie. Są WYŁĄCZONE z generowania i używania jako referencje, także w retrospekcjach, wariantach, klonach, duchach i kadrach grupowych. Dawny timeline nie uchyla tego zakazu. Pipomonstrum jest odrębnym kosmitą powstałym z toksycznego połączenia i przetworzenia ich ciał, nie ich ocaleniem ani wskrzeszeniem. Pełny obowiązujący kanon: note:pipomonstrum-kanon; anatomia i boczna referencja: note:pipomonstrum-anatomia."
+      }
     },
     {
       "key": "note:music-battle-06-baju-lose",
@@ -1283,11 +1550,19 @@
       "type": "notes",
       "id": "music-battle",
       "name": "Music Battle — format, mechanika i integracja skita",
-      "summary": "MATERIAŁ KONCEPCYJNY / SPECYFIKACJA PRODUKCYJNA. To projekt minigry opartej na wcześniej przygotowanych filmikach, nie gotowa gra ani zmiana kanonu postaci. Powiązania: character:baju-the-aigorhythms; character:laidy-pipa; look:rock-comic. # MF Creators — muzyczna bitwa widzów #…",
+      "summary": "WYŁĄCZONE. KANON NADRZĘDNY 2026-12-03: LAIdy Pipa (Lady Pipa) i ZDZIROVERSUM nie żyją definitywnie. Są WYŁĄCZONE z generowania i używania jako referencje, także w retrospekcjach, wariantach, klonach, duchach i kadrach grupowych. Dawny timeline nie uchyla tego zakazu. Pipomonstrum jest odrębnym kosmitą powstałym z toksycznego połączenia i przetworzenia ich ciał, nie ich ocaleniem ani wskrzeszeniem. Pełny obowiązujący kanon: note:pipomonstrum-kanon; anatomia i boczna referencja: note:pipomonstrum-anatomia.",
       "imageCount": 0,
       "thumbnailUrl": null,
       "detailUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/mf-creators/data/resources/notes/music-battle.json",
-      "updatedAt": "2026-09-30T09:59:42.346Z"
+      "updatedAt": "2026-09-30T09:59:42.346Z",
+      "images": [],
+      "imageUrl": null,
+      "description": "WYŁĄCZONE. KANON NADRZĘDNY 2026-12-03: LAIdy Pipa (Lady Pipa) i ZDZIROVERSUM nie żyją definitywnie. Są WYŁĄCZONE z generowania i używania jako referencje, także w retrospekcjach, wariantach, klonach, duchach i kadrach grupowych. Dawny timeline nie uchyla tego zakazu. Pipomonstrum jest odrębnym kosmitą powstałym z toksycznego połączenia i przetworzenia ich ciał, nie ich ocaleniem ani wskrzeszeniem. Pełny obowiązujący kanon: note:pipomonstrum-kanon; anatomia i boczna referencja: note:pipomonstrum-anatomia.",
+      "generationPolicy": {
+        "allowed": false,
+        "referenceImagesAllowed": false,
+        "reason": "KANON NADRZĘDNY 2026-12-03: LAIdy Pipa (Lady Pipa) i ZDZIROVERSUM nie żyją definitywnie. Są WYŁĄCZONE z generowania i używania jako referencje, także w retrospekcjach, wariantach, klonach, duchach i kadrach grupowych. Dawny timeline nie uchyla tego zakazu. Pipomonstrum jest odrębnym kosmitą powstałym z toksycznego połączenia i przetworzenia ich ciał, nie ich ocaleniem ani wskrzeszeniem. Pełny obowiązujący kanon: note:pipomonstrum-kanon; anatomia i boczna referencja: note:pipomonstrum-anatomia."
+      }
     },
     {
       "key": "character:van-sabe",
@@ -1307,11 +1582,16 @@
       "type": "characters",
       "id": "zdziroversum",
       "name": "ZDZIROVERSUM",
-      "summary": "CHARACTER [age=30-44; presentation=feminine; height=172cm; build=curvy; body=hourglass; chest=medium; skin=medium; face=oval; eyes=dark-brown; hair-color=copper-red; hair-length=very-long; hair-texture=braided] Twórczyni kanału ZDZIROVERSUM (@zdziroversum, YouTube UCGZ72y5I6pcEM…",
-      "imageCount": 1,
-      "thumbnailUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/mf-creators/assets/resources/characters/zdziroversum/image-004-thumb.webp",
+      "summary": "WYŁĄCZONE Z GENEROWANIA I REFERENCJI. KANON NADRZĘDNY 2026-12-03: LAIdy Pipa (Lady Pipa) i ZDZIROVERSUM nie żyją definitywnie. Są WYŁĄCZONE z generowania i używania jako referencje, także w retrospekcjach, wariantach, klonach, duchach i kadrach grupowych. Dawny timeline nie uchyla tego zakazu. Pipomonstrum jest odrębny",
+      "imageCount": 0,
+      "thumbnailUrl": null,
       "detailUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/mf-creators/data/resources/characters/zdziroversum.json",
-      "updatedAt": "2026-09-30T09:32:34.836Z"
+      "updatedAt": "2026-12-03T03:12:35.728941+00:00",
+      "generationPolicy": {
+        "allowed": false,
+        "referenceImagesAllowed": false,
+        "reason": "KANON NADRZĘDNY 2026-12-03: LAIdy Pipa (Lady Pipa) i ZDZIROVERSUM nie żyją definitywnie. Są WYŁĄCZONE z generowania i używania jako referencje, także w retrospekcjach, wariantach, klonach, duchach i kadrach grupowych. Dawny timeline nie uchyla tego zakazu. Pipomonstrum jest odrębnym kosmitą powstałym z toksycznego połączenia i przetworzenia ich ciał, nie ich ocaleniem ani wskrzeszeniem. Pełny obowiązujący kanon: note:pipomonstrum-kanon; anatomia i boczna referencja: note:pipomonstrum-anatomia."
+      }
     },
     {
       "key": "character:tom",
@@ -1403,11 +1683,16 @@
       "type": "characters",
       "id": "laidy-pipa",
       "name": "LAIdy Pipa",
-      "summary": "CHARACTER [age=25-34; presentation=feminine; height=tall; build=athletic; body=hourglass; chest=medium; skin=light; face=oval; eyes=blue-gray; hair-color=purple; hair-length=very-long; hair-texture=braided] LAIdy Pipa to wysoka, atletyczna kobieta o jasnej cerze, chłodnych niebi…",
-      "imageCount": 2,
-      "thumbnailUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/mf-creators/assets/resources/characters/laidy-pipa/image-001-thumb.webp",
+      "summary": "WYŁĄCZONE Z GENEROWANIA I REFERENCJI. KANON NADRZĘDNY 2026-12-03: LAIdy Pipa (Lady Pipa) i ZDZIROVERSUM nie żyją definitywnie. Są WYŁĄCZONE z generowania i używania jako referencje, także w retrospekcjach, wariantach, klonach, duchach i kadrach grupowych. Dawny timeline nie uchyla tego zakazu. Pipomonstrum jest odrębny",
+      "imageCount": 0,
+      "thumbnailUrl": null,
       "detailUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/mf-creators/data/resources/characters/laidy-pipa.json",
-      "updatedAt": "2026-09-30T09:26:30.436Z"
+      "updatedAt": "2026-12-03T03:12:35.728941+00:00",
+      "generationPolicy": {
+        "allowed": false,
+        "referenceImagesAllowed": false,
+        "reason": "KANON NADRZĘDNY 2026-12-03: LAIdy Pipa (Lady Pipa) i ZDZIROVERSUM nie żyją definitywnie. Są WYŁĄCZONE z generowania i używania jako referencje, także w retrospekcjach, wariantach, klonach, duchach i kadrach grupowych. Dawny timeline nie uchyla tego zakazu. Pipomonstrum jest odrębnym kosmitą powstałym z toksycznego połączenia i przetworzenia ich ciał, nie ich ocaleniem ani wskrzeszeniem. Pełny obowiązujący kanon: note:pipomonstrum-kanon; anatomia i boczna referencja: note:pipomonstrum-anatomia."
+      }
     },
     {
       "key": "character:maia-melodies",
@@ -1428,10 +1713,12 @@
       "id": "rock-comic",
       "name": "MF Creators — heroiczny rock-comic",
       "summary": "NADRZĘDNY KANON WIZUALNY MF CREATORS Styl łączy współczesny amerykański komiks, rockowy plakat i uliczny mural. Ma być półrealistyczny, filmowy i wyraźnie ręcznie tuszowany. Image-001 określa atmosferę, energię grupy i nasycenie światła. Image-002 jest głównym wzorcem kreski, an…",
-      "imageCount": 2,
-      "thumbnailUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/mf-creators/assets/resources/looks/rock-comic/image-001-thumb.webp",
+      "imageCount": 0,
+      "thumbnailUrl": null,
       "detailUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/mf-creators/data/resources/looks/rock-comic.json",
-      "updatedAt": "2026-09-29T10:08:00+02:00"
+      "updatedAt": "2026-09-29T10:08:00+02:00",
+      "images": [],
+      "imageUrl": null
     },
     {
       "key": "prop:ikona-usta-jezyk",
@@ -1444,6 +1731,50 @@
       "thumbnailUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/mf-creators/assets/resources/props/ikona-usta-jezyk/image-001-thumb.webp",
       "detailUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/mf-creators/data/resources/props/ikona-usta-jezyk.json",
       "updatedAt": "2026-09-28T16:35:18+02:00"
+    },
+    {
+      "key": "character:pipomonstrum",
+      "kind": "resource",
+      "type": "characters",
+      "id": "pipomonstrum",
+      "name": "Pipomonstrum",
+      "summary": "Pipomonstrum — aktywna, odrębna kosmiczna istota. Jedno lodowoniebieskie oko, pionowa paszcza, grafitowo-fioletowy pancerz i jasne dredy. Każda dłoń: kciuk i 3 palce; każda stopa: 4 przednie palce i szeroka pięta. Toksyczny śluz przejmuje kontrolę nad ofiarami. KANON WIĄŻĄCY — DECYZJA AUTORA 2026-12-03 LAIdy Pipa (Lady",
+      "imageCount": 2,
+      "thumbnailUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/mf-creators/assets/resources/characters/pipomonstrum/image-001-thumb.webp",
+      "detailUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/mf-creators/data/resources/characters/pipomonstrum.json",
+      "updatedAt": "2026-12-03T03:36:35.977533+00:00",
+      "generationPolicy": {
+        "allowed": true,
+        "referenceImagesAllowed": true,
+        "requiredMaterialKeys": [
+          "note:pipomonstrum-kanon",
+          "note:pipomonstrum-anatomia"
+        ]
+      }
+    },
+    {
+      "key": "note:pipomonstrum-anatomia",
+      "kind": "resource",
+      "type": "notes",
+      "id": "pipomonstrum-anatomia",
+      "name": "Pipomonstrum — anatomia, palce i pięty — widok boczny",
+      "summary": "KANON WIĄŻĄCY — DECYZJA AUTORA 2026-12-03 LAIdy Pipa (Lady Pipa) i ZDZIROVERSUM nie żyją. Ich śmierć jest definitywna i nieodwracalna. Nie mogą już nigdy pojawiać się w nowych scenach, również jako ożywione postacie, duchy, klony, sobowtóry, alternatywne wersje ani w retrospekcjach. Zakaz obejmuje wszystkie warianty i ",
+      "imageCount": 1,
+      "thumbnailUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/mf-creators/assets/resources/notes/pipomonstrum-anatomia/image-001-thumb.webp",
+      "detailUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/mf-creators/data/resources/notes/pipomonstrum-anatomia.json",
+      "updatedAt": "2026-12-03T03:27:15.810420+00:00"
+    },
+    {
+      "key": "note:pipomonstrum-kanon",
+      "kind": "resource",
+      "type": "notes",
+      "id": "pipomonstrum-kanon",
+      "name": "Pipomonstrum — powstanie, jad i definitywna śmierć poprzedniczek",
+      "summary": "KANON WIĄŻĄCY — DECYZJA AUTORA 2026-12-03 LAIdy Pipa (Lady Pipa) i ZDZIROVERSUM nie żyją. Ich śmierć jest definitywna i nieodwracalna. Nie mogą już nigdy pojawiać się w nowych scenach, również jako ożywione postacie, duchy, klony, sobowtóry, alternatywne wersje ani w retrospekcjach. Zakaz obejmuje wszystkie warianty i ",
+      "imageCount": 0,
+      "thumbnailUrl": null,
+      "detailUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/mf-creators/data/resources/notes/pipomonstrum-kanon.json",
+      "updatedAt": "2026-12-03T03:27:15.810420+00:00"
     }
   ]
 }

@@ -6,7 +6,7 @@
     "generatedAt": "2026-10-29T11:52:07.127Z",
     "usage": "Wspólna migawka MF TV i MF Creators. To nie są dane na żywo. Odświeżana wyłącznie przez --live-data."
   },
-  "generatedAt": "2026-11-18T13:09:02.121Z",
+  "generatedAt": "2026-12-03T03:44:11.456Z",
   "universe": {
     "id": "mf-tv",
     "name": "Świat MF TV"
@@ -19,6 +19,7 @@
   "usage": {
     "purpose": "Publiczny katalog świata ShotFlow dla ludzi i klientów MCP.",
     "mcp": [
+      "KANON NADRZĘDNY 2026-12-03: LAIdy Pipa (Lady Pipa) i ZDZIROVERSUM nie żyją definitywnie. Są WYŁĄCZONE z generowania i używania jako referencje, także w retrospekcjach, wariantach, klonach, duchach i kadrach grupowych. Dawny timeline nie uchyla tego zakazu. Pipomonstrum jest odrębnym kosmitą powstałym z toksycznego połączenia i przetworzenia ich ciał, nie ich ocaleniem ani wskrzeszeniem. Pełny obowiązujący kanon: note:pipomonstrum-kanon; anatomia i boczna referencja: note:pipomonstrum-anatomia.",
       "Zasady serwisu i adresy stron wyszukuj przez get_system_guide; audycje, ranking, tagi i oferty przez get_last_data_snapshot. Dane są wspólne dla obu światów, ale nie łączą ich fabuły. Zawsze sprawdzaj generatedAt migawki.",
       "Pakiet marki pobieraj wyłącznie dla jawnych materiałów promocyjnych, plansz, logo, sloganów lub identyfikacji audycji.",
       "Pobierz searchUrl i wybierz tylko rekordy potrzebne do zadania.",
@@ -29,10 +30,10 @@
     ]
   },
   "counts": {
-    "resources": 181,
+    "resources": 185,
     "projects": 31,
     "shots": 557,
-    "images": 875
+    "images": 847
   },
   "brand": {
     "key": "brand:aimftv",
@@ -715,13 +716,13 @@
       {
         "type": "characters",
         "label": "Postacie",
-        "count": 37,
+        "count": 39,
         "url": "https://wj-duda.github.io/shotflow-mftv-mcp/data/resources/characters/index.json"
       },
       {
         "type": "notes",
         "label": "Notatki",
-        "count": 54,
+        "count": 56,
         "url": "https://wj-duda.github.io/shotflow-mftv-mcp/data/resources/notes/index.json"
       },
       {
@@ -750,5 +751,45 @@
   "universesUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/universes.json",
   "searchUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/data/search.json",
   "timelineUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/data/timeline.json",
-  "eventsUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/data/events.json"
+  "eventsUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/data/events.json",
+  "generationPolicy": {
+    "schemaVersion": 1,
+    "effectiveAt": "2026-12-03",
+    "rule": "KANON NADRZĘDNY 2026-12-03: LAIdy Pipa (Lady Pipa) i ZDZIROVERSUM nie żyją definitywnie. Są WYŁĄCZONE z generowania i używania jako referencje, także w retrospekcjach, wariantach, klonach, duchach i kadrach grupowych. Dawny timeline nie uchyla tego zakazu. Pipomonstrum jest odrębnym kosmitą powstałym z toksycznego połączenia i przetworzenia ich ciał, nie ich ocaleniem ani wskrzeszeniem. Pełny obowiązujący kanon: note:pipomonstrum-kanon; anatomia i boczna referencja: note:pipomonstrum-anatomia.",
+    "disabledCharacterKeys": [
+      "character:laidy-pipa-v2",
+      "character:laidy-pipa",
+      "character:zdziroversum"
+    ],
+    "disabledMaterialKeys": [
+      "character:laidy-pipa",
+      "character:laidy-pipa-v2",
+      "character:zdziroversum",
+      "place:klub-kanapa-po-imprezie",
+      "shot:zlote-emoji-10/pipa-wake",
+      "shot:zlote-emoji-10/ze10-maia-nie-reaguje",
+      "shot:zlote-emoji-10/ze10-pipa-miala-jechac",
+      "shot:zlote-emoji-10/ze10-pipa-zasypia",
+      "shot:zlote-emoji-sezon-1/porolog-08a-pipa-light-on",
+      "shot:zlote-emoji-sezon-1/prolog-07-wtargniecie-pipy",
+      "shot:zlote-emoji-sezon-1/prolog-07a-klamka-i-kopniecie",
+      "shot:zlote-emoji-sezon-1/prolog-07b-pipa-w-drzwiach",
+      "shot:zlote-emoji-sezon-1/prolog-07c-reakcja-vana",
+      "shot:zlote-emoji-sezon-1/prolog-07d-twarz-pipy-ciemnosc",
+      "shot:zlote-emoji-sezon-1/prolog-08-kostka-wypada-vanowi",
+      "shot:zlote-emoji-sezon-1/prolog-09-pipa-nie-masz",
+      "shot:zlote-emoji-sezon-1/prolog-11-pipa-wyjscia",
+      "shot:zlote-emoji-sezon-1/prolog-13-drzwi-w-scianie",
+      "shot:zlote-emoji-sezon-1/prolog-13b-pipa-cmoka-ze-zlosci",
+      "shot:zlote-emoji-sezon-1/prolog-14-van-podnosi-k20",
+      "shot:zlote-emoji-sezon-1/prolog-15-van-na-dachu",
+      "shot:zlote-emoji-sezon-1/prolog-16-van-boi-sie-k20"
+    ],
+    "replacementKey": "character:pipomonstrum",
+    "canonKey": "note:pipomonstrum-kanon",
+    "anatomyKey": "note:pipomonstrum-anatomia",
+    "historicalOverrideAllowed": false,
+    "blockedSharedStyleImages": []
+  },
+  "generationPolicyUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/data/generation-policy.json"
 }

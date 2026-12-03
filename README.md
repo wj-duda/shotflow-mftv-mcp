@@ -78,6 +78,32 @@ Publikuj pliki systemu przed wdrożeniem nowych narzędzi MCP. Sama zmiana tego
 repozytorium nie aktualizuje działających funkcji MCP.
 
 Testy offline: `npm test`. Eksport danych jest niezależny od builda grafik.
+
+## Pipomonstrum i trwałe wyłączenie poprzedniczek — 2026-12-03
+
+W obu światach LAIdy Pipa (wszystkie warianty, także techniczne) i ZDZIROVERSUM
+nie żyją i nie mogą wracać ani dostarczać referencji, również dla scen
+historycznych. `scripts/generation-policy.mjs` nakłada tę decyzję po każdym
+buildzie: wyłącza ich karty, plansze Music Battle i kadry zależne od tych
+postaci, usuwa ich publiczne obrazy, czyści powielone miniatury w indeksach
+i wyłącza dawne grupowe ilustracje stylu Creators. Tekst stylu pozostaje.
+Lokalne archiwa ShotFlow i historia produkcji nie są usuwane.
+
+Aktualizacja samego tego kanonu i zasobów, bez przebudowy innych produkcji:
+
+```bash
+node scripts/publish-pipomonstrum.mjs /sciezka/do/ShotFlow
+```
+
+Publikowane są portret i sylwetka `character:pipomonstrum`, pełny lore w
+`note:pipomonstrum-kanon` oraz opis anatomii i boczny obraz w
+`note:pipomonstrum-anatomia`. Każda dłoń ma kciuk i trzy palce; każda stopa
+cztery przednie palce i szeroką, obciążaną piętę bez tylnego pazura.
+`index.generationPolicy` i `data/generation-policy.json` są maszynową listą
+wyłączeń. Instrukcja autorska ma pierwszeństwo przed starym timeline'em.
+Serwer MCP w repozytorium atv dodatkowo odrzuca zlecenia dla wyłączonych
+kluczy/nazw i automatycznie wymaga obu not Pipomonstrum. Publikacja danych
+nie wdraża tej zmiany Functions; oba kroki należy zweryfikować osobno.
 # Publikacja 2026-11-13
 
 Eksporter zasobów czyta wyłącznie aktywne sloty

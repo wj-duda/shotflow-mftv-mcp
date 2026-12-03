@@ -6,7 +6,7 @@
   "key": "shot:zlote-emoji-10/pipa-wake",
   "id": "pipa-wake",
   "title": "Maja i Pipa po afterze",
-  "description": "Szeroki plan otwierający czteroshotowy gag. Po ogłoszeniu zwyciężczyni następuje twarde cięcie do zwykłego prywatnego mieszkania po całonocnym afterze. Pipa śpi po lewej, a Maia po prawej stronie szerokiej kanapy. Wokół leżą zmięte koce, ubrania, kubki, opakowania po jedzeniu, konfetti, chusteczki po makijażu, balony i pojedynczy but; przez żaluzje wpada światło późnego poranka, a zapomniana lampa nadal się świeci. Po chwili poza kadrem zaczyna wibrować telefon. Pipa bardzo powoli otwiera jedno oko. Shot kończy się przed dialogiem i twardo przechodzi do zbliżenia na jej twarz.",
+  "description": "WYŁĄCZONE Z GENEROWANIA I REFERENCJI. KANON NADRZĘDNY 2026-12-03: LAIdy Pipa (Lady Pipa) i ZDZIROVERSUM nie żyją definitywnie. Są WYŁĄCZONE z generowania i używania jako referencje, także w retrospekcjach, wariantach, klonach, duchach i kadrach grupowych. Dawny timeline nie uchyla tego zakazu. Pipomonstrum jest odrębnym kosmitą powstałym z toksycznego połączenia i przetworzenia ich ciał, nie ich ocaleniem ani wskrzeszeniem. Pełny obowiązujący kanon: note:pipomonstrum-kanon; anatomia i boczna referencja: note:pipomonstrum-anatomia.",
   "project": {
     "id": "zlote-emoji-10",
     "key": "project:zlote-emoji-10",
@@ -18,7 +18,7 @@
     "projectCreatedAt": "2026-08-22T23:55:35.000Z",
     "projectOrder": "newest-first outside the project",
     "onTimeline": true,
-    "canonicalEvent": true,
+    "canonicalEvent": false,
     "sequence": 4,
     "lastSequence": 4,
     "occurrences": [
@@ -28,7 +28,7 @@
     "uniqueShotCount": 10,
     "sequenceOrder": "oldest-to-newest timeline clip order",
     "sequenceSource": "workspace timeline",
-    "stateRule": "This shot is canonical evidence of world state at this exact story moment. Later timeline clips in this project and later projects override it when determining current canon."
+    "stateRule": "KANON NADRZĘDNY 2026-12-03: LAIdy Pipa (Lady Pipa) i ZDZIROVERSUM nie żyją definitywnie. Są WYŁĄCZONE z generowania i używania jako referencje, także w retrospekcjach, wariantach, klonach, duchach i kadrach grupowych. Dawny timeline nie uchyla tego zakazu. Pipomonstrum jest odrębnym kosmitą powstałym z toksycznego połączenia i przetworzenia ich ciał, nie ich ocaleniem ani wskrzeszeniem. Pełny obowiązujący kanon: note:pipomonstrum-kanon; anatomia i boczna referencja: note:pipomonstrum-anatomia."
   },
   "references": [
     {
@@ -44,190 +44,16 @@
       "id": "mieszkanie-po-afterze"
     }
   ],
-  "referenceUsage": {
-    "declared": [
-      {
-        "sourceKey": "character:laidy-pipa-v2",
-        "key": "character:laidy-pipa-v2",
-        "type": "character",
-        "id": "laidy-pipa-v2",
-        "name": "LAIdy Pipa v2",
-        "relationship": "world-entity-identity",
-        "detailUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/data/resources/characters/laidy-pipa-v2.json",
-        "exists": true
-      },
-      {
-        "sourceKey": "character:maia-melodies-v2",
-        "key": "character:maia-melodies-v2",
-        "type": "character",
-        "id": "maia-melodies-v2",
-        "name": "Maia Melodies v2",
-        "relationship": "world-entity-identity",
-        "detailUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/data/resources/characters/maia-melodies-v2.json",
-        "exists": true
-      },
-      {
-        "sourceKey": "place:mieszkanie-po-afterze",
-        "key": "place:mieszkanie-po-afterze",
-        "type": "place",
-        "id": "mieszkanie-po-afterze",
-        "name": "Mieszkanie po afterze",
-        "relationship": "world-entity-identity",
-        "detailUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/data/resources/places/mieszkanie-po-afterze.json",
-        "exists": true
-      }
-    ],
-    "activeFrames": [
-      {
-        "frameId": "frame-start",
-        "revision": 1,
-        "referenceKeys": [
-          "place:mieszkanie-po-afterze",
-          "character:laidy-pipa-v2",
-          "character:maia-melodies-v2"
-        ],
-        "references": [
-          {
-            "sourceKey": "place:mieszkanie-po-afterze",
-            "key": "place:mieszkanie-po-afterze",
-            "type": "place",
-            "id": "mieszkanie-po-afterze",
-            "name": "Mieszkanie po afterze",
-            "relationship": "world-entity-identity",
-            "detailUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/data/resources/places/mieszkanie-po-afterze.json",
-            "exists": true
-          },
-          {
-            "sourceKey": "character:laidy-pipa-v2",
-            "key": "character:laidy-pipa-v2",
-            "type": "character",
-            "id": "laidy-pipa-v2",
-            "name": "LAIdy Pipa v2",
-            "relationship": "world-entity-identity",
-            "detailUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/data/resources/characters/laidy-pipa-v2.json",
-            "exists": true
-          },
-          {
-            "sourceKey": "character:maia-melodies-v2",
-            "key": "character:maia-melodies-v2",
-            "type": "character",
-            "id": "maia-melodies-v2",
-            "name": "Maia Melodies v2",
-            "relationship": "world-entity-identity",
-            "detailUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/data/resources/characters/maia-melodies-v2.json",
-            "exists": true
-          }
-        ],
-        "sourceReference": null
-      }
-    ],
-    "provenanceRule": "activeFrames contains the exact references recorded for the active image revision; revisions preserves the complete visual provenance history. declared contains the wider shot context."
-  },
-  "prompts": {
-    "image": "Create one cinematic photorealistic landscape frame in 16:9 for a four-second comedy cutaway. Use LAIdy Pipa v2, Maia Melodies v2 and the apartment-afterparty location as exact mandatory references. Recreate the apartment's wide eye-level view with the dark sofa centered, kitchenette behind it and hard late-morning daylight passing through half-closed blinds while one forgotten warm lamp remains on. The home must unmistakably show the aftermath of an all-night party: rumpled blankets and pillows, scattered clothes, one high-heeled shoe, paper cups, empty takeaway boxes and snack wrappers, drooping balloons, confetti, makeup tissues, glasses and generic empty bottles. Keep the clutter realistic and incidental rather than arranged. LAIdy Pipa v2 sleeps on the left in her canonical black gothic outfit, long vivid-purple boxer braids falling naturally across her torso. Maia Melodies v2 sleeps on the right in her canonical black leather biker jacket, pale collared shirt and black leather trousers, her platinum-lavender bob resting against Pipa. Their heads lean together naturally; their bodies look heavy and exhausted, never posed for camera. Pipa is just beginning to crack one eye open while Maia remains fully asleep. Grounded mundane comedy, natural anatomy, realistic hands, skin and fabric. Preserve both faces, hairstyles, body proportions and wardrobes exactly. No other people, no nightclub, no stage, no red club couch, no active party, no phone visible, no readable brands, subtitles, logos, watermark, duplicated limbs or sexualized posing.",
-    "endFrameDescription": "",
-    "animation": "One continuous static-camera four-second establishing shot with no cut. @Element1 is LAIdy Pipa v2 asleep on the left side of the apartment sofa. @Element2 is Maia Melodies v2 asleep on the right. @Image1 defines the apartment, sofa, kitchenette, late-morning light and afterparty clutter; preserve its layout. 0.0–2.2 s: both remain heavily asleep with only quiet breathing while the viewer reads the blankets, clothes, cups, takeaway boxes, balloons and confetti. 2.2–2.8 s: an off-screen phone vibrates, but no phone appears. 2.8–4.0 s: @Element1 reluctantly cracks one eye open without lifting her head; @Element2 remains asleep. End before dialogue or a nudge for a hard cut to Pipa's close-up. Preserve identities, hair, outfits, sofa, room and clutter. No dialogue, lip movement, camera movement, zoom, new people, visible phone, standing up, smiling, morphing, duplicated limbs, subtitles, text or transition."
-  },
   "media": {
     "fps": 24,
     "width": 1920,
     "height": 1080
   },
   "frameStatus": "image-ready",
-  "images": [
-    {
-      "id": "frame-start",
-      "role": "frame-start",
-      "revision": 1,
-      "source": "generated",
-      "referenceKeys": [
-        "place:mieszkanie-po-afterze",
-        "character:laidy-pipa-v2",
-        "character:maia-melodies-v2"
-      ],
-      "references": [
-        {
-          "sourceKey": "place:mieszkanie-po-afterze",
-          "key": "place:mieszkanie-po-afterze",
-          "type": "place",
-          "id": "mieszkanie-po-afterze",
-          "name": "Mieszkanie po afterze",
-          "relationship": "world-entity-identity",
-          "detailUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/data/resources/places/mieszkanie-po-afterze.json",
-          "exists": true
-        },
-        {
-          "sourceKey": "character:laidy-pipa-v2",
-          "key": "character:laidy-pipa-v2",
-          "type": "character",
-          "id": "laidy-pipa-v2",
-          "name": "LAIdy Pipa v2",
-          "relationship": "world-entity-identity",
-          "detailUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/data/resources/characters/laidy-pipa-v2.json",
-          "exists": true
-        },
-        {
-          "sourceKey": "character:maia-melodies-v2",
-          "key": "character:maia-melodies-v2",
-          "type": "character",
-          "id": "maia-melodies-v2",
-          "name": "Maia Melodies v2",
-          "relationship": "world-entity-identity",
-          "detailUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/data/resources/characters/maia-melodies-v2.json",
-          "exists": true
-        }
-      ],
-      "sourceReference": null,
-      "revisions": [
-        {
-          "revision": 1,
-          "createdAt": "2026-08-23T01:55:35+02:00",
-          "source": "generated",
-          "referenceKeys": [
-            "place:mieszkanie-po-afterze",
-            "character:laidy-pipa-v2",
-            "character:maia-melodies-v2"
-          ],
-          "references": [
-            {
-              "sourceKey": "place:mieszkanie-po-afterze",
-              "key": "place:mieszkanie-po-afterze",
-              "type": "place",
-              "id": "mieszkanie-po-afterze",
-              "name": "Mieszkanie po afterze",
-              "relationship": "world-entity-identity",
-              "detailUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/data/resources/places/mieszkanie-po-afterze.json",
-              "exists": true
-            },
-            {
-              "sourceKey": "character:laidy-pipa-v2",
-              "key": "character:laidy-pipa-v2",
-              "type": "character",
-              "id": "laidy-pipa-v2",
-              "name": "LAIdy Pipa v2",
-              "relationship": "world-entity-identity",
-              "detailUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/data/resources/characters/laidy-pipa-v2.json",
-              "exists": true
-            },
-            {
-              "sourceKey": "character:maia-melodies-v2",
-              "key": "character:maia-melodies-v2",
-              "type": "character",
-              "id": "maia-melodies-v2",
-              "name": "Maia Melodies v2",
-              "relationship": "world-entity-identity",
-              "detailUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/data/resources/characters/maia-melodies-v2.json",
-              "exists": true
-            }
-          ],
-          "sourceReference": null
-        }
-      ],
-      "imageUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/assets/projects/zlote-emoji-10/shots/pipa-wake/frame-start.webp",
-      "thumbnailUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/assets/projects/zlote-emoji-10/shots/pipa-wake/frame-start-thumb.webp",
-      "width": 1920,
-      "height": 1080,
-      "contentType": "image/webp"
-    }
-  ]
+  "images": [],
+  "generationPolicy": {
+    "allowed": false,
+    "referenceImagesAllowed": false,
+    "reason": "KANON NADRZĘDNY 2026-12-03: LAIdy Pipa (Lady Pipa) i ZDZIROVERSUM nie żyją definitywnie. Są WYŁĄCZONE z generowania i używania jako referencje, także w retrospekcjach, wariantach, klonach, duchach i kadrach grupowych. Dawny timeline nie uchyla tego zakazu. Pipomonstrum jest odrębnym kosmitą powstałym z toksycznego połączenia i przetworzenia ich ciał, nie ich ocaleniem ani wskrzeszeniem. Pełny obowiązujący kanon: note:pipomonstrum-kanon; anatomia i boczna referencja: note:pipomonstrum-anatomia."
+  }
 }

@@ -71,11 +71,16 @@
       "type": "characters",
       "id": "laidy-pipa",
       "name": "LAIdy Pipa",
-      "summary": "CHARACTER [age=25-34; presentation=feminine; height=tall; build=athletic; body=hourglass; chest=medium; skin=light; face=oval; eyes=blue-gray; hair-color=purple; hair-length=very-long; hair-texture=braided] LAIdy Pipa to wysoka, atletyczna kobieta o jasnej cerze, chłodnych niebi…",
-      "imageCount": 2,
-      "thumbnailUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/mf-creators/assets/resources/characters/laidy-pipa/image-001-thumb.webp",
+      "summary": "WYŁĄCZONE Z GENEROWANIA I REFERENCJI. KANON NADRZĘDNY 2026-12-03: LAIdy Pipa (Lady Pipa) i ZDZIROVERSUM nie żyją definitywnie. Są WYŁĄCZONE z generowania i używania jako referencje, także w retrospekcjach, wariantach, klonach, duchach i kadrach grupowych. Dawny timeline nie uchyla tego zakazu. Pipomonstrum jest odrębny",
+      "imageCount": 0,
+      "thumbnailUrl": null,
       "detailUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/mf-creators/data/resources/characters/laidy-pipa.json",
-      "updatedAt": "2026-09-30T09:26:30.436Z"
+      "updatedAt": "2026-12-03T03:12:35.728941+00:00",
+      "generationPolicy": {
+        "allowed": false,
+        "referenceImagesAllowed": false,
+        "reason": "KANON NADRZĘDNY 2026-12-03: LAIdy Pipa (Lady Pipa) i ZDZIROVERSUM nie żyją definitywnie. Są WYŁĄCZONE z generowania i używania jako referencje, także w retrospekcjach, wariantach, klonach, duchach i kadrach grupowych. Dawny timeline nie uchyla tego zakazu. Pipomonstrum jest odrębnym kosmitą powstałym z toksycznego połączenia i przetworzenia ich ciał, nie ich ocaleniem ani wskrzeszeniem. Pełny obowiązujący kanon: note:pipomonstrum-kanon; anatomia i boczna referencja: note:pipomonstrum-anatomia."
+      }
     },
     {
       "key": "character:laidy-pipa-face-loop-reference",
@@ -83,11 +88,16 @@
       "type": "characters",
       "id": "laidy-pipa-face-loop-reference",
       "name": "LAIdy Pipa — face-only loop reference",
-      "summary": "Technical face-only reference variant of existing adult character laidy-pipa. Same person, not a new character. Deterministic crops of canonical portrait and silhouette; no newly generated facial features. Used only for idle-creators loops. Role silhouette is required by the Ele…",
-      "imageCount": 2,
-      "thumbnailUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/mf-creators/assets/resources/characters/laidy-pipa-face-loop-reference/image-001-thumb.webp",
+      "summary": "WYŁĄCZONE Z GENEROWANIA I REFERENCJI. KANON NADRZĘDNY 2026-12-03: LAIdy Pipa (Lady Pipa) i ZDZIROVERSUM nie żyją definitywnie. Są WYŁĄCZONE z generowania i używania jako referencje, także w retrospekcjach, wariantach, klonach, duchach i kadrach grupowych. Dawny timeline nie uchyla tego zakazu. Pipomonstrum jest odrębny",
+      "imageCount": 0,
+      "thumbnailUrl": null,
       "detailUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/mf-creators/data/resources/characters/laidy-pipa-face-loop-reference.json",
-      "updatedAt": "2026-10-06T02:55:23.616Z"
+      "updatedAt": "2026-12-03T03:12:35.728941+00:00",
+      "generationPolicy": {
+        "allowed": false,
+        "referenceImagesAllowed": false,
+        "reason": "KANON NADRZĘDNY 2026-12-03: LAIdy Pipa (Lady Pipa) i ZDZIROVERSUM nie żyją definitywnie. Są WYŁĄCZONE z generowania i używania jako referencje, także w retrospekcjach, wariantach, klonach, duchach i kadrach grupowych. Dawny timeline nie uchyla tego zakazu. Pipomonstrum jest odrębnym kosmitą powstałym z toksycznego połączenia i przetworzenia ich ciał, nie ich ocaleniem ani wskrzeszeniem. Pełny obowiązujący kanon: note:pipomonstrum-kanon; anatomia i boczna referencja: note:pipomonstrum-anatomia."
+      }
     },
     {
       "key": "character:livaihen",
@@ -215,11 +225,36 @@
       "type": "characters",
       "id": "zdziroversum",
       "name": "ZDZIROVERSUM",
-      "summary": "CHARACTER [age=30-44; presentation=feminine; height=172cm; build=curvy; body=hourglass; chest=medium; skin=medium; face=oval; eyes=dark-brown; hair-color=copper-red; hair-length=very-long; hair-texture=braided] Twórczyni kanału ZDZIROVERSUM (@zdziroversum, YouTube UCGZ72y5I6pcEM…",
-      "imageCount": 1,
-      "thumbnailUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/mf-creators/assets/resources/characters/zdziroversum/image-004-thumb.webp",
+      "summary": "WYŁĄCZONE Z GENEROWANIA I REFERENCJI. KANON NADRZĘDNY 2026-12-03: LAIdy Pipa (Lady Pipa) i ZDZIROVERSUM nie żyją definitywnie. Są WYŁĄCZONE z generowania i używania jako referencje, także w retrospekcjach, wariantach, klonach, duchach i kadrach grupowych. Dawny timeline nie uchyla tego zakazu. Pipomonstrum jest odrębny",
+      "imageCount": 0,
+      "thumbnailUrl": null,
       "detailUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/mf-creators/data/resources/characters/zdziroversum.json",
-      "updatedAt": "2026-09-30T09:32:34.836Z"
+      "updatedAt": "2026-12-03T03:12:35.728941+00:00",
+      "generationPolicy": {
+        "allowed": false,
+        "referenceImagesAllowed": false,
+        "reason": "KANON NADRZĘDNY 2026-12-03: LAIdy Pipa (Lady Pipa) i ZDZIROVERSUM nie żyją definitywnie. Są WYŁĄCZONE z generowania i używania jako referencje, także w retrospekcjach, wariantach, klonach, duchach i kadrach grupowych. Dawny timeline nie uchyla tego zakazu. Pipomonstrum jest odrębnym kosmitą powstałym z toksycznego połączenia i przetworzenia ich ciał, nie ich ocaleniem ani wskrzeszeniem. Pełny obowiązujący kanon: note:pipomonstrum-kanon; anatomia i boczna referencja: note:pipomonstrum-anatomia."
+      }
+    },
+    {
+      "key": "character:pipomonstrum",
+      "kind": "resource",
+      "type": "characters",
+      "id": "pipomonstrum",
+      "name": "Pipomonstrum",
+      "summary": "Pipomonstrum — aktywna, odrębna kosmiczna istota. Jedno lodowoniebieskie oko, pionowa paszcza, grafitowo-fioletowy pancerz i jasne dredy. Każda dłoń: kciuk i 3 palce; każda stopa: 4 przednie palce i szeroka pięta. Toksyczny śluz przejmuje kontrolę nad ofiarami. KANON WIĄŻĄCY — DECYZJA AUTORA 2026-12-03 LAIdy Pipa (Lady",
+      "imageCount": 2,
+      "thumbnailUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/mf-creators/assets/resources/characters/pipomonstrum/image-001-thumb.webp",
+      "detailUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/mf-creators/data/resources/characters/pipomonstrum.json",
+      "updatedAt": "2026-12-03T03:36:35.977533+00:00",
+      "generationPolicy": {
+        "allowed": true,
+        "referenceImagesAllowed": true,
+        "requiredMaterialKeys": [
+          "note:pipomonstrum-kanon",
+          "note:pipomonstrum-anatomia"
+        ]
+      }
     }
   ]
 }

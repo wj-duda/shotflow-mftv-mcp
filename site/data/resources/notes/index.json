@@ -652,6 +652,30 @@
       "thumbnailUrl": null,
       "detailUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/data/resources/notes/zlote-emoji-bitwa.json",
       "updatedAt": "2026-10-09T15:14:38Z"
+    },
+    {
+      "key": "note:pipomonstrum-anatomia",
+      "kind": "resource",
+      "type": "notes",
+      "id": "pipomonstrum-anatomia",
+      "name": "Pipomonstrum — anatomia, palce i pięty — widok boczny",
+      "summary": "KANON WIĄŻĄCY — DECYZJA AUTORA 2026-12-03 LAIdy Pipa (Lady Pipa) i ZDZIROVERSUM nie żyją. Ich śmierć jest definitywna i nieodwracalna. Nie mogą już nigdy pojawiać się w nowych scenach, również jako ożywione postacie, duchy, klony, sobowtóry, alternatywne wersje ani w retrospekcjach. Zakaz obejmuje wszystkie warianty i ",
+      "imageCount": 1,
+      "thumbnailUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/assets/resources/notes/pipomonstrum-anatomia/image-001-thumb.webp",
+      "detailUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/data/resources/notes/pipomonstrum-anatomia.json",
+      "updatedAt": "2026-12-03T03:27:15.810420+00:00"
+    },
+    {
+      "key": "note:pipomonstrum-kanon",
+      "kind": "resource",
+      "type": "notes",
+      "id": "pipomonstrum-kanon",
+      "name": "Pipomonstrum — powstanie, jad i definitywna śmierć poprzedniczek",
+      "summary": "KANON WIĄŻĄCY — DECYZJA AUTORA 2026-12-03 LAIdy Pipa (Lady Pipa) i ZDZIROVERSUM nie żyją. Ich śmierć jest definitywna i nieodwracalna. Nie mogą już nigdy pojawiać się w nowych scenach, również jako ożywione postacie, duchy, klony, sobowtóry, alternatywne wersje ani w retrospekcjach. Zakaz obejmuje wszystkie warianty i ",
+      "imageCount": 0,
+      "thumbnailUrl": null,
+      "detailUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/data/resources/notes/pipomonstrum-kanon.json",
+      "updatedAt": "2026-12-03T03:27:15.810420+00:00"
     }
   ]
 }

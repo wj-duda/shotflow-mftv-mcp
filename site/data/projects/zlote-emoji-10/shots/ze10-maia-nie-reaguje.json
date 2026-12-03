@@ -6,7 +6,7 @@
   "key": "shot:zlote-emoji-10/ze10-maia-nie-reaguje",
   "id": "ze10-maia-nie-reaguje",
   "title": "Maia nie reaguje",
-  "description": "Twarde kontrujęcie: ciasne zbliżenie śpiącej Mai po kwestii Pipy. Maia nie otwiera oczu, nie podnosi głowy i nie daje normalnej odpowiedzi. Po małym szturchnięciu jej twarz tylko minimalnie zapada się głębiej w poduszkę lub ramię Pipy; wydaje jeden niezrozumiały, senny pomruk i znów nieruchomieje. Komedia wynika z prawie całkowitego braku reakcji.",
+  "description": "WYŁĄCZONE Z GENEROWANIA I REFERENCJI. KANON NADRZĘDNY 2026-12-03: LAIdy Pipa (Lady Pipa) i ZDZIROVERSUM nie żyją definitywnie. Są WYŁĄCZONE z generowania i używania jako referencje, także w retrospekcjach, wariantach, klonach, duchach i kadrach grupowych. Dawny timeline nie uchyla tego zakazu. Pipomonstrum jest odrębnym kosmitą powstałym z toksycznego połączenia i przetworzenia ich ciał, nie ich ocaleniem ani wskrzeszeniem. Pełny obowiązujący kanon: note:pipomonstrum-kanon; anatomia i boczna referencja: note:pipomonstrum-anatomia.",
   "project": {
     "id": "zlote-emoji-10",
     "key": "project:zlote-emoji-10",
@@ -18,7 +18,7 @@
     "projectCreatedAt": "2026-08-22T23:55:35.000Z",
     "projectOrder": "newest-first outside the project",
     "onTimeline": true,
-    "canonicalEvent": true,
+    "canonicalEvent": false,
     "sequence": 6,
     "lastSequence": 6,
     "occurrences": [
@@ -28,7 +28,7 @@
     "uniqueShotCount": 10,
     "sequenceOrder": "oldest-to-newest timeline clip order",
     "sequenceSource": "workspace timeline",
-    "stateRule": "This shot is canonical evidence of world state at this exact story moment. Later timeline clips in this project and later projects override it when determining current canon."
+    "stateRule": "KANON NADRZĘDNY 2026-12-03: LAIdy Pipa (Lady Pipa) i ZDZIROVERSUM nie żyją definitywnie. Są WYŁĄCZONE z generowania i używania jako referencje, także w retrospekcjach, wariantach, klonach, duchach i kadrach grupowych. Dawny timeline nie uchyla tego zakazu. Pipomonstrum jest odrębnym kosmitą powstałym z toksycznego połączenia i przetworzenia ich ciał, nie ich ocaleniem ani wskrzeszeniem. Pełny obowiązujący kanon: note:pipomonstrum-kanon; anatomia i boczna referencja: note:pipomonstrum-anatomia."
   },
   "references": [
     {
@@ -48,200 +48,16 @@
       "id": "mieszkanie-po-afterze"
     }
   ],
-  "referenceUsage": {
-    "declared": [
-      {
-        "sourceKey": "shot:pipa-wake",
-        "key": "shot:zlote-emoji-10/pipa-wake",
-        "type": "shot",
-        "id": "pipa-wake",
-        "name": "Maja i Pipa po afterze",
-        "relationship": "shot-continuity",
-        "detailUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/data/projects/zlote-emoji-10/shots/pipa-wake.json",
-        "exists": true
-      },
-      {
-        "sourceKey": "shot:ze10-pipa-miala-jechac",
-        "key": "shot:zlote-emoji-10/ze10-pipa-miala-jechac",
-        "type": "shot",
-        "id": "ze10-pipa-miala-jechac",
-        "name": "Pipa: miałaś jechać",
-        "relationship": "shot-continuity",
-        "detailUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/data/projects/zlote-emoji-10/shots/ze10-pipa-miala-jechac.json",
-        "exists": true
-      },
-      {
-        "sourceKey": "character:maia-melodies-v2",
-        "key": "character:maia-melodies-v2",
-        "type": "character",
-        "id": "maia-melodies-v2",
-        "name": "Maia Melodies v2",
-        "relationship": "world-entity-identity",
-        "detailUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/data/resources/characters/maia-melodies-v2.json",
-        "exists": true
-      },
-      {
-        "sourceKey": "place:mieszkanie-po-afterze",
-        "key": "place:mieszkanie-po-afterze",
-        "type": "place",
-        "id": "mieszkanie-po-afterze",
-        "name": "Mieszkanie po afterze",
-        "relationship": "world-entity-identity",
-        "detailUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/data/resources/places/mieszkanie-po-afterze.json",
-        "exists": true
-      }
-    ],
-    "activeFrames": [
-      {
-        "frameId": "frame-start",
-        "revision": 1,
-        "referenceKeys": [
-          "shot:pipa-wake",
-          "shot:ze10-pipa-miala-jechac",
-          "character:maia-melodies-v2"
-        ],
-        "references": [
-          {
-            "sourceKey": "shot:pipa-wake",
-            "key": "shot:zlote-emoji-10/pipa-wake",
-            "type": "shot",
-            "id": "pipa-wake",
-            "name": "Maja i Pipa po afterze",
-            "relationship": "shot-continuity",
-            "detailUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/data/projects/zlote-emoji-10/shots/pipa-wake.json",
-            "exists": true
-          },
-          {
-            "sourceKey": "shot:ze10-pipa-miala-jechac",
-            "key": "shot:zlote-emoji-10/ze10-pipa-miala-jechac",
-            "type": "shot",
-            "id": "ze10-pipa-miala-jechac",
-            "name": "Pipa: miałaś jechać",
-            "relationship": "shot-continuity",
-            "detailUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/data/projects/zlote-emoji-10/shots/ze10-pipa-miala-jechac.json",
-            "exists": true
-          },
-          {
-            "sourceKey": "character:maia-melodies-v2",
-            "key": "character:maia-melodies-v2",
-            "type": "character",
-            "id": "maia-melodies-v2",
-            "name": "Maia Melodies v2",
-            "relationship": "world-entity-identity",
-            "detailUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/data/resources/characters/maia-melodies-v2.json",
-            "exists": true
-          }
-        ],
-        "sourceReference": null
-      }
-    ],
-    "provenanceRule": "activeFrames contains the exact references recorded for the active image revision; revisions preserves the complete visual provenance history. declared contains the wider shot context."
-  },
-  "prompts": {
-    "image": "Create a cinematic photorealistic 16:9 close-up continuing directly from the Pipa dialogue shot. Use the established wide shot and Maia Melodies v2 as mandatory continuity and identity references. Frame Maia's sleeping face tightly on the right side of the same sofa. Her eyes are fully closed, platinum-lavender bob slightly disordered, cheek resting heavily against a cushion or Pipa's shoulder. A soft edge of Pipa's purple braids may enter one side, but Maia is the sole focus. Keep Maia's black leather biker jacket and pale collared shirt visible at the lower edge. Match the late-morning daylight, warm lamp and shallow-focus afterparty background. Her expression is completely unresponsive, not posed or smiling. Preserve face, age, hair, proportions and wardrobe. No open eyes, phone, extra people, nightclub, text, subtitles, logos, watermark or malformed anatomy.",
-    "endFrameDescription": "",
-    "animation": "One continuous static two-second close-up with no cut. @Element1 is Maia Melodies v2, deeply asleep in the same position and lighting established by @Image1. 0.0–0.5 s: the tiny off-screen nudge from Pipa reaches Maia; only her cheek and hair shift a few millimeters. 0.5–1.2 s: without opening her eyes, Maia releases one short unintelligible sleepy murmur. 1.2–2.0 s: her face settles slightly deeper and becomes still again, with only quiet breathing. Make the non-reaction the punchline. Preserve identity, closed eyes, hair, clothing, sofa contact and screen direction. No intelligible words, waking, head lift, smile, broad gesture, camera movement, zoom, morphing, extra limbs, subtitles, text or transition."
-  },
   "media": {
     "fps": 24,
     "width": 1920,
     "height": 1080
   },
   "frameStatus": "image-ready",
-  "images": [
-    {
-      "id": "frame-start",
-      "role": "frame-start",
-      "revision": 1,
-      "source": "generated",
-      "referenceKeys": [
-        "shot:pipa-wake",
-        "shot:ze10-pipa-miala-jechac",
-        "character:maia-melodies-v2"
-      ],
-      "references": [
-        {
-          "sourceKey": "shot:pipa-wake",
-          "key": "shot:zlote-emoji-10/pipa-wake",
-          "type": "shot",
-          "id": "pipa-wake",
-          "name": "Maja i Pipa po afterze",
-          "relationship": "shot-continuity",
-          "detailUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/data/projects/zlote-emoji-10/shots/pipa-wake.json",
-          "exists": true
-        },
-        {
-          "sourceKey": "shot:ze10-pipa-miala-jechac",
-          "key": "shot:zlote-emoji-10/ze10-pipa-miala-jechac",
-          "type": "shot",
-          "id": "ze10-pipa-miala-jechac",
-          "name": "Pipa: miałaś jechać",
-          "relationship": "shot-continuity",
-          "detailUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/data/projects/zlote-emoji-10/shots/ze10-pipa-miala-jechac.json",
-          "exists": true
-        },
-        {
-          "sourceKey": "character:maia-melodies-v2",
-          "key": "character:maia-melodies-v2",
-          "type": "character",
-          "id": "maia-melodies-v2",
-          "name": "Maia Melodies v2",
-          "relationship": "world-entity-identity",
-          "detailUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/data/resources/characters/maia-melodies-v2.json",
-          "exists": true
-        }
-      ],
-      "sourceReference": null,
-      "revisions": [
-        {
-          "revision": 1,
-          "createdAt": "2026-08-23T01:55:35+02:00",
-          "source": "generated",
-          "referenceKeys": [
-            "shot:pipa-wake",
-            "shot:ze10-pipa-miala-jechac",
-            "character:maia-melodies-v2"
-          ],
-          "references": [
-            {
-              "sourceKey": "shot:pipa-wake",
-              "key": "shot:zlote-emoji-10/pipa-wake",
-              "type": "shot",
-              "id": "pipa-wake",
-              "name": "Maja i Pipa po afterze",
-              "relationship": "shot-continuity",
-              "detailUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/data/projects/zlote-emoji-10/shots/pipa-wake.json",
-              "exists": true
-            },
-            {
-              "sourceKey": "shot:ze10-pipa-miala-jechac",
-              "key": "shot:zlote-emoji-10/ze10-pipa-miala-jechac",
-              "type": "shot",
-              "id": "ze10-pipa-miala-jechac",
-              "name": "Pipa: miałaś jechać",
-              "relationship": "shot-continuity",
-              "detailUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/data/projects/zlote-emoji-10/shots/ze10-pipa-miala-jechac.json",
-              "exists": true
-            },
-            {
-              "sourceKey": "character:maia-melodies-v2",
-              "key": "character:maia-melodies-v2",
-              "type": "character",
-              "id": "maia-melodies-v2",
-              "name": "Maia Melodies v2",
-              "relationship": "world-entity-identity",
-              "detailUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/data/resources/characters/maia-melodies-v2.json",
-              "exists": true
-            }
-          ],
-          "sourceReference": null
-        }
-      ],
-      "imageUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/assets/projects/zlote-emoji-10/shots/ze10-maia-nie-reaguje/frame-start.webp",
-      "thumbnailUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/assets/projects/zlote-emoji-10/shots/ze10-maia-nie-reaguje/frame-start-thumb.webp",
-      "width": 1920,
-      "height": 1080,
-      "contentType": "image/webp"
-    }
-  ]
+  "images": [],
+  "generationPolicy": {
+    "allowed": false,
+    "referenceImagesAllowed": false,
+    "reason": "KANON NADRZĘDNY 2026-12-03: LAIdy Pipa (Lady Pipa) i ZDZIROVERSUM nie żyją definitywnie. Są WYŁĄCZONE z generowania i używania jako referencje, także w retrospekcjach, wariantach, klonach, duchach i kadrach grupowych. Dawny timeline nie uchyla tego zakazu. Pipomonstrum jest odrębnym kosmitą powstałym z toksycznego połączenia i przetworzenia ich ciał, nie ich ocaleniem ani wskrzeszeniem. Pełny obowiązujący kanon: note:pipomonstrum-kanon; anatomia i boczna referencja: note:pipomonstrum-anatomia."
+  }
 }

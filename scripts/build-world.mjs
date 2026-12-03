@@ -4,6 +4,7 @@ import process from 'node:process';
 import sharp from 'sharp';
 import { prepareSystemData } from './system-data.mjs';
 import { resourceManifests } from './resource-manifests.mjs';
+import { applyGenerationPolicy } from './generation-policy.mjs';
 
 const args = parseArgs(process.argv.slice(2));
 const repoRoot = path.resolve(import.meta.dirname, '..');
@@ -513,6 +514,7 @@ for (const [type, items] of resourceCatalogs) {
   });
 }
 await writeJson(imageCachePath, imageCache);
+await applyGenerationPolicy({ siteRoot, worldRoot, baseUrl });
 
 console.log(
   `Gotowe: ${index.counts.resources} zasobów, ${index.counts.projects} projektów, ` +
