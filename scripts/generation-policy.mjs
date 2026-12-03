@@ -102,7 +102,7 @@ export async function applyGenerationPolicy({siteRoot,worldRoot,baseUrl,importCh
       collectImages(v.images??[]);
       v={...v,images:[],imageCount:0,imageUrl:null,thumbnailUrl:null,summary:`WYŁĄCZONE. ${canonRule}`,description:`WYŁĄCZONE. ${canonRule}`,generationPolicy:{allowed:false,referenceImagesAllowed:false,reason:canonRule}};
       if('canonicalEvent'in v)v.canonicalEvent=false;
-      delete v.activeFrameReferences;
+      if('canonicalEvent'in v)v.activeFrameReferences=[];
     }
     const out={};
     for(const [k,value]of Object.entries(v)) {

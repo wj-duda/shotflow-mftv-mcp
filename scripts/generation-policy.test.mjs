@@ -40,6 +40,7 @@ test('usuwa publiczne obrazy i ich kopie w indeksach, zachowuje tekst kanonu i s
     assert.equal((await read('data/search.json')).entries[0].thumbnailUrl,null);
     assert.equal((await read('data/search.json')).entries[1].thumbnailUrl,null);
     assert.equal((await read('data/events.json')).events[0].canonicalEvent,false);
+    assert.deepEqual((await read('data/events.json')).events[0].activeFrameReferences,[]);
     assert.equal((await read('data/timeline.json')).projects[0].thumbnailUrl,null);
     assert.deepEqual((await read('data/resources/looks/rock-comic.json')).images,[]);
     assert.equal((await read('data/resources/characters/pipomonstrum.json')).images.length,1);
