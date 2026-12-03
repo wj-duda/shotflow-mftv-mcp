@@ -242,11 +242,11 @@
       "type": "characters",
       "id": "pipomonstrum",
       "name": "Pipomonstrum",
-      "summary": "Pipomonstrum — aktywna, odrębna kosmiczna istota. Jedno lodowoniebieskie oko, pionowa paszcza, grafitowo-fioletowy pancerz i jasne dredy. Każda dłoń: kciuk i 3 palce; każda stopa: 4 przednie palce i szeroka pięta. Toksyczny śluz przejmuje kontrolę nad ofiarami. KANON WIĄŻĄCY — DECYZJA AUTORA 2026-12-03 LAIdy Pipa (Lady",
+      "summary": "POCHODZENIE — KANON AUTORA Pipomonstrum pochodzi z planety Zdziron 7. To kanoniczna planeta pochodzenia tej kosmicznej istoty. Dokładne miejsce procesu połączenia i toksycznego przetworzenia ciał poprzedniczek pozostaje nieustalone. Pipomonstrum — aktywna, odrębna kosmiczna istota. Jedno lodowoniebieskie oko, pionowa p",
       "imageCount": 2,
       "thumbnailUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/mf-creators/assets/resources/characters/pipomonstrum/image-001-thumb.webp",
       "detailUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/mf-creators/data/resources/characters/pipomonstrum.json",
-      "updatedAt": "2026-12-03T03:36:35.977533+00:00",
+      "updatedAt": "2026-12-03T03:52:17.185046+00:00",
       "generationPolicy": {
         "allowed": true,
         "referenceImagesAllowed": true,
