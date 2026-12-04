@@ -48,3 +48,5 @@ test('usuwa publiczne obrazy i ich kopie w indeksach, zachowuje tekst kanonu i s
 });
 
 test('removes Maia and Aleksandra variants while retaining independent characters',()=>{ for(const id of ['maia-melodies','maia-melodies-v2','aleksandra-ross']) assert.equal(retiredKey('character:'+id),true); assert.equal(retiredKey('character:livaihen'),false); });
+
+test('all legacy shared room frames are retired even when imported without character provenance',()=>{assert.equal(disabledMaterialKeys([{key:'shot:idle-creators/ex1-la1',kind:'shot',references:[]}]).has('shot:idle-creators/ex1-la1'),true);});

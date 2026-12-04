@@ -25,44 +25,5 @@
       "title": "A2 do A1 - powrot idle"
     }
   ],
-  "shots": [
-    {
-      "key": "shot:idle-creators/di2-di3",
-      "kind": "shot",
-      "type": "shots",
-      "id": "di2-di3",
-      "name": "DI2-DI3",
-      "projectId": "idle-creators",
-      "projectName": "IdleCreators",
-      "projectCreatedAt": "2026-10-05T20:23:26.754Z",
-      "onTimeline": false,
-      "sequence": null,
-      "lastSequence": null,
-      "sequenceTotal": 2,
-      "summary": "Baju kończy pytanie, Van wyraża zgodę gestem odrzucenia. | Imported approved ready frames; normalized by contain to 1920x1080, originals preserved. Image provenance: loops/READY_MANIFEST.json; animation refs are separate.",
-      "imageCount": 2,
-      "imageUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/mf-creators/assets/projects/idle-creators/shots/di2-di3/frame-start.webp",
-      "thumbnailUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/mf-creators/assets/projects/idle-creators/shots/di2-di3/frame-start-thumb.webp",
-      "detailUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/mf-creators/data/projects/idle-creators/shots/di2-di3.json"
-    },
-    {
-      "key": "shot:idle-creators/ex1-la1",
-      "kind": "shot",
-      "type": "shots",
-      "id": "ex1-la1",
-      "name": "EX1-LA1",
-      "projectId": "idle-creators",
-      "projectName": "IdleCreators",
-      "projectCreatedAt": "2026-10-05T20:23:26.754Z",
-      "onTimeline": false,
-      "sequence": null,
-      "lastSequence": null,
-      "sequenceTotal": 2,
-      "summary": "Stan emocjonalny laughing — krótka reakcja bez klipów wewnętrznych. EX1 → LA1. Audyt i pochodzenie: loops/laughing/AUDIT.md oraz PROVENANCE.json. Brak zmian timeline.",
-      "imageCount": 2,
-      "imageUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/mf-creators/assets/projects/idle-creators/shots/ex1-la1/frame-start.webp",
-      "thumbnailUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/mf-creators/assets/projects/idle-creators/shots/ex1-la1/frame-start-thumb.webp",
-      "detailUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/mf-creators/data/projects/idle-creators/shots/ex1-la1.json"
-    }
-  ]
+  "shots": []
 }

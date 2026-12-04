@@ -4,7 +4,7 @@ import sharp from 'sharp';
 
 export const canonRule = 'DECYZJA AUTORA 2026-12-04: Maia Melodies i Aleksandra Ross są trwale usunięte z katalogów, gry, kart, kolekcji i referencji. KANON NADRZĘDNY 2026-12-03: LAIdy Pipa (Lady Pipa) i ZDZIROVERSUM nie żyją definitywnie. Są WYŁĄCZONE z generowania i używania jako referencje, także w retrospekcjach, wariantach, klonach, duchach i kadrach grupowych. Dawny timeline nie uchyla tego zakazu. Pipomonstrum jest odrębnym kosmitą powstałym z toksycznego połączenia i przetworzenia ich ciał, nie ich ocaleniem ani wskrzeszeniem. Pełny obowiązujący kanon: note:pipomonstrum-kanon; anatomia i boczna referencja: note:pipomonstrum-anatomia.';
 export const retiredKey = key => /^character:(?:maia-melodies|maja-melodies|aleksandra-ross|aleksander-ross|laidy-pipa|lady-pipa|zdziroversum|zdzirowersum|zdiroversum)(?:$|-)/i.test(key);
-const blockedPlan = key => /^note:music-battle(?:$|-01-vs$|-03-laidy-atak$|-05-laidy-win$)/.test(key)
+const blockedPlan = key => key.startsWith('shot:idle-creators/') || /^note:music-battle(?:$|-01-vs$|-03-laidy-atak$|-05-laidy-win$)/.test(key)
   || key === 'place:klub-kanapa-po-imprezie'; // Visually audited: its location reference contains LAIdy Pipa.
 
 function referencedKeys(value, output = new Set()) {

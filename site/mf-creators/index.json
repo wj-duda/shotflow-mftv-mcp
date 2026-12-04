@@ -6,7 +6,7 @@
     "generatedAt": "2026-10-29T11:52:07.127Z",
     "usage": "Wspólna migawka MF TV i MF Creators. To nie są dane na żywo. Odświeżana wyłącznie przez --live-data."
   },
-  "generatedAt": "2026-12-04T21:41:20.325Z",
+  "generatedAt": "2026-12-04T21:51:15.393Z",
   "universe": {
     "id": "mf-creators",
     "name": "MF Creators"
@@ -36,7 +36,7 @@
     "resources": 21,
     "projects": 1,
     "shots": 55,
-    "images": 37
+    "images": 33
   },
   "brand": {
     "key": "brand:aimftv",
@@ -786,11 +786,13 @@
       "shot:idle-creators/di1-la1",
       "shot:idle-creators/di1-n2",
       "shot:idle-creators/di2-di1",
+      "shot:idle-creators/di2-di3",
       "shot:idle-creators/di3-di4",
       "shot:idle-creators/di4-di1",
       "shot:idle-creators/di4-di2",
       "shot:idle-creators/di4-n1",
       "shot:idle-creators/ex1-ex2",
+      "shot:idle-creators/ex1-la1",
       "shot:idle-creators/ex1-n2",
       "shot:idle-creators/ex2-ex1",
       "shot:idle-creators/ex2-ex3",
