@@ -6,7 +6,7 @@
     "generatedAt": "2026-10-29T11:52:07.127Z",
     "usage": "Wspólna migawka MF TV i MF Creators. To nie są dane na żywo. Odświeżana wyłącznie przez --live-data."
   },
-  "generatedAt": "2026-12-03T03:52:53.978Z",
+  "generatedAt": "2026-12-04T21:41:20.325Z",
   "universe": {
     "id": "mf-creators",
     "name": "MF Creators"
@@ -22,7 +22,7 @@
   "usage": {
     "purpose": "Publiczny katalog świata ShotFlow dla ludzi i klientów MCP.",
     "mcp": [
-      "KANON NADRZĘDNY 2026-12-03: LAIdy Pipa (Lady Pipa) i ZDZIROVERSUM nie żyją definitywnie. Są WYŁĄCZONE z generowania i używania jako referencje, także w retrospekcjach, wariantach, klonach, duchach i kadrach grupowych. Dawny timeline nie uchyla tego zakazu. Pipomonstrum jest odrębnym kosmitą powstałym z toksycznego połączenia i przetworzenia ich ciał, nie ich ocaleniem ani wskrzeszeniem. Pełny obowiązujący kanon: note:pipomonstrum-kanon; anatomia i boczna referencja: note:pipomonstrum-anatomia.",
+      "DECYZJA AUTORA 2026-12-04: Maia Melodies i Aleksandra Ross są trwale usunięte z katalogów, gry, kart, kolekcji i referencji. KANON NADRZĘDNY 2026-12-03: LAIdy Pipa (Lady Pipa) i ZDZIROVERSUM nie żyją definitywnie. Są WYŁĄCZONE z generowania i używania jako referencje, także w retrospekcjach, wariantach, klonach, duchach i kadrach grupowych. Dawny timeline nie uchyla tego zakazu. Pipomonstrum jest odrębnym kosmitą powstałym z toksycznego połączenia i przetworzenia ich ciał, nie ich ocaleniem ani wskrzeszeniem. Pełny obowiązujący kanon: note:pipomonstrum-kanon; anatomia i boczna referencja: note:pipomonstrum-anatomia.",
       "Zasady serwisu i adresy stron wyszukuj przez get_system_guide; audycje, ranking, tagi i oferty przez get_last_data_snapshot. Dane są wspólne dla obu światów, ale nie łączą ich fabuły. Zawsze sprawdzaj generatedAt migawki.",
       "Pakiet marki pobieraj wyłącznie dla jawnych materiałów promocyjnych, plansz, logo, sloganów lub identyfikacji audycji.",
       "Pobierz searchUrl i wybierz tylko rekordy potrzebne do zadania.",
@@ -33,10 +33,10 @@
     ]
   },
   "counts": {
-    "resources": 30,
+    "resources": 21,
     "projects": 1,
     "shots": 55,
-    "images": 79
+    "images": 37
   },
   "brand": {
     "key": "brand:aimftv",
@@ -701,7 +701,7 @@
       {
         "type": "characters",
         "label": "Postacie",
-        "count": 19,
+        "count": 14,
         "url": "https://wj-duda.github.io/shotflow-mftv-mcp/mf-creators/data/resources/characters/index.json"
       },
       {
@@ -713,7 +713,7 @@
       {
         "type": "notes",
         "label": "Notatki",
-        "count": 9,
+        "count": 5,
         "url": "https://wj-duda.github.io/shotflow-mftv-mcp/mf-creators/data/resources/notes/index.json"
       },
       {
@@ -739,16 +739,20 @@
   "eventsUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/mf-creators/data/events.json",
   "generationPolicy": {
     "schemaVersion": 1,
-    "effectiveAt": "2026-12-03",
-    "rule": "KANON NADRZĘDNY 2026-12-03: LAIdy Pipa (Lady Pipa) i ZDZIROVERSUM nie żyją definitywnie. Są WYŁĄCZONE z generowania i używania jako referencje, także w retrospekcjach, wariantach, klonach, duchach i kadrach grupowych. Dawny timeline nie uchyla tego zakazu. Pipomonstrum jest odrębnym kosmitą powstałym z toksycznego połączenia i przetworzenia ich ciał, nie ich ocaleniem ani wskrzeszeniem. Pełny obowiązujący kanon: note:pipomonstrum-kanon; anatomia i boczna referencja: note:pipomonstrum-anatomia.",
+    "effectiveAt": "2026-12-04",
+    "rule": "DECYZJA AUTORA 2026-12-04: Maia Melodies i Aleksandra Ross są trwale usunięte z katalogów, gry, kart, kolekcji i referencji. KANON NADRZĘDNY 2026-12-03: LAIdy Pipa (Lady Pipa) i ZDZIROVERSUM nie żyją definitywnie. Są WYŁĄCZONE z generowania i używania jako referencje, także w retrospekcjach, wariantach, klonach, duchach i kadrach grupowych. Dawny timeline nie uchyla tego zakazu. Pipomonstrum jest odrębnym kosmitą powstałym z toksycznego połączenia i przetworzenia ich ciał, nie ich ocaleniem ani wskrzeszeniem. Pełny obowiązujący kanon: note:pipomonstrum-kanon; anatomia i boczna referencja: note:pipomonstrum-anatomia.",
     "disabledCharacterKeys": [
+      "character:aleksandra-ross",
       "character:laidy-pipa-face-loop-reference",
       "character:laidy-pipa",
+      "character:maia-melodies",
       "character:zdziroversum"
     ],
     "disabledMaterialKeys": [
+      "character:aleksandra-ross",
       "character:laidy-pipa",
       "character:laidy-pipa-face-loop-reference",
+      "character:maia-melodies",
       "character:zdziroversum",
       "note:music-battle",
       "note:music-battle-01-vs",
@@ -760,31 +764,50 @@
       "shot:idle-creators/a2c1-van-sabe",
       "shot:idle-creators/af1-af2",
       "shot:idle-creators/af1-la1",
+      "shot:idle-creators/af1-n1",
       "shot:idle-creators/af2-af1",
       "shot:idle-creators/af2-af3",
+      "shot:idle-creators/af3-af4",
+      "shot:idle-creators/af4-af1",
       "shot:idle-creators/af4-af2",
+      "shot:idle-creators/af4-n2",
       "shot:idle-creators/bo1-bo2",
       "shot:idle-creators/bo1-la1",
+      "shot:idle-creators/bo1-n1",
       "shot:idle-creators/bo2-bo1",
       "shot:idle-creators/bo2-bo3",
+      "shot:idle-creators/bo3-bo4",
+      "shot:idle-creators/bo4-bo1",
       "shot:idle-creators/bo4-bo2",
+      "shot:idle-creators/bo4-n2",
       "shot:idle-creators/c1c2",
       "shot:idle-creators/c2a1",
       "shot:idle-creators/di1-di2",
       "shot:idle-creators/di1-la1",
       "shot:idle-creators/di1-n2",
       "shot:idle-creators/di2-di1",
+      "shot:idle-creators/di3-di4",
+      "shot:idle-creators/di4-di1",
       "shot:idle-creators/di4-di2",
+      "shot:idle-creators/di4-n1",
       "shot:idle-creators/ex1-ex2",
+      "shot:idle-creators/ex1-n2",
       "shot:idle-creators/ex2-ex1",
       "shot:idle-creators/ex2-ex3",
+      "shot:idle-creators/ex3-ex4",
+      "shot:idle-creators/ex4-ex1",
       "shot:idle-creators/ex4-ex2",
       "shot:idle-creators/ex4-n1",
+      "shot:idle-creators/la1-n1",
       "shot:idle-creators/la1-n2",
+      "shot:idle-creators/n1-af1",
+      "shot:idle-creators/n1-bo1",
       "shot:idle-creators/n1-la1",
       "shot:idle-creators/n1-n2",
       "shot:idle-creators/n2-di1",
+      "shot:idle-creators/n2-ex1",
       "shot:idle-creators/n2-n1",
+      "shot:idle-creators/n2-n3",
       "shot:idle-creators/n3-n4",
       "shot:idle-creators/n4-n1",
       "shot:idle-creators/n4-n2"

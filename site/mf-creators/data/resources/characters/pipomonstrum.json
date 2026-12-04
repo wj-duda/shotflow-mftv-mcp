@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-03T03:52:52.077Z",
+  "generatedAt": "2026-12-04T21:41:16.509Z",
   "worldId": "mf-creators",
   "kind": "resource",
   "type": "characters",
@@ -28,7 +28,7 @@
       "contentType": "image/webp"
     }
   ],
-  "updatedAt": "2026-12-03T03:52:17.185046+00:00",
+  "updatedAt": "2026-12-04T12:47:50.437377+00:00",
   "generationPolicy": {
     "allowed": true,
     "referenceImagesAllowed": true,

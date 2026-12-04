@@ -120,3 +120,11 @@ Próba odświeżenia danych bieżących 2026-11-13 została zatrzymana przez lim
 oryginalnym `generatedAt`. Nie traktować jej jako stanu bieżącego sklepu,
 rankingu ani programu. Odświeżenie wymaga osobnego dostosowania limitów
 adaptera i walidatora; nie wolno po cichu obcinać listy odtworzeń.
+
+## Usunięcie postaci z aktywnych katalogów — 2026-12-04
+
+Maia Melodies, Aleksandra Ross, LAIdy Pipa i ZDZIROVERSUM (wraz z wariantami)
+są usunięte z publicznych kart, wyszukiwarki i obrazów. Wyłączone kadry zależne
+także nie mają publicznych rekordów. `generation-policy.mjs` wymusza tę decyzję
+przy każdym eksporcie, zachowując maszynową listę blokad do odrzucania starych
+kluczy. Kanon pochodzenia odrębnego Pipomonstrum pozostaje dostępny.

@@ -34,13 +34,11 @@ test('usuwa publiczne obrazy i ich kopie w indeksach, zachowuje tekst kanonu i s
     await mkdir(path.join(siteRoot,'assets'),{recursive:true});await writeFile(path.join(siteRoot,'assets/a.webp'),'disabled');await writeFile(path.join(siteRoot,'assets/a-thumb.webp'),'disabled');
     await applyGenerationPolicy({siteRoot,worldRoot:'/unused',baseUrl,importCharacter:false});
     const read=async p=>JSON.parse(await readFile(path.join(siteRoot,p),'utf8'));
-    assert.equal((await read('data/projects/p/shots/a.json')).generationPolicy.allowed,false);
-    assert.equal((await read('data/projects/p/shots/a.json')).prompts,undefined);
-    assert.equal((await read('data/search.json')).entries[0].imageUrl,null);
+    await assert.rejects(access(path.join(siteRoot,'data/projects/p/shots/a.json')));
+    await assert.rejects(access(path.join(siteRoot,'data/resources/characters/laidy-pipa.json')));
+    assert.equal((await read('data/search.json')).entries.some(e=>e.key==='shot:p/a'),false);
     assert.equal((await read('data/search.json')).entries[0].thumbnailUrl,null);
-    assert.equal((await read('data/search.json')).entries[1].thumbnailUrl,null);
-    assert.equal((await read('data/events.json')).events[0].canonicalEvent,false);
-    assert.deepEqual((await read('data/events.json')).events[0].activeFrameReferences,[]);
+    assert.deepEqual((await read('data/events.json')).events,[]);
     assert.equal((await read('data/timeline.json')).projects[0].thumbnailUrl,null);
     assert.deepEqual((await read('data/resources/looks/rock-comic.json')).images,[]);
     assert.equal((await read('data/resources/characters/pipomonstrum.json')).images.length,1);
@@ -48,3 +46,5 @@ test('usuwa publiczne obrazy i ich kopie w indeksach, zachowuje tekst kanonu i s
     await assert.rejects(access(path.join(siteRoot,'assets/a.webp')));
   }finally{await rm(siteRoot,{recursive:true,force:true});}
 });
+
+test('removes Maia and Aleksandra variants while retaining independent characters',()=>{ for(const id of ['maia-melodies','maia-melodies-v2','aleksandra-ross']) assert.equal(retiredKey('character:'+id),true); assert.equal(retiredKey('character:livaihen'),false); });

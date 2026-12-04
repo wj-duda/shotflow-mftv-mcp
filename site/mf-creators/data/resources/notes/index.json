@@ -6,26 +6,6 @@
   "label": "Notatki",
   "items": [
     {
-      "key": "note:music-battle-01-vs",
-      "kind": "resource",
-      "type": "notes",
-      "id": "music-battle-01-vs",
-      "name": "Music Battle — 01 — VS Baju / LAIdy Pipa",
-      "summary": "WYŁĄCZONE. KANON NADRZĘDNY 2026-12-03: LAIdy Pipa (Lady Pipa) i ZDZIROVERSUM nie żyją definitywnie. Są WYŁĄCZONE z generowania i używania jako referencje, także w retrospekcjach, wariantach, klonach, duchach i kadrach grupowych. Dawny timeline nie uchyla tego zakazu. Pipomonstrum jest odrębnym kosmitą powstałym z toksycznego połączenia i przetworzenia ich ciał, nie ich ocaleniem ani wskrzeszeniem. Pełny obowiązujący kanon: note:pipomonstrum-kanon; anatomia i boczna referencja: note:pipomonstrum-anatomia.",
-      "imageCount": 0,
-      "thumbnailUrl": null,
-      "detailUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/mf-creators/data/resources/notes/music-battle-01-vs.json",
-      "updatedAt": "2026-09-30T09:59:42.346Z",
-      "images": [],
-      "imageUrl": null,
-      "description": "WYŁĄCZONE. KANON NADRZĘDNY 2026-12-03: LAIdy Pipa (Lady Pipa) i ZDZIROVERSUM nie żyją definitywnie. Są WYŁĄCZONE z generowania i używania jako referencje, także w retrospekcjach, wariantach, klonach, duchach i kadrach grupowych. Dawny timeline nie uchyla tego zakazu. Pipomonstrum jest odrębnym kosmitą powstałym z toksycznego połączenia i przetworzenia ich ciał, nie ich ocaleniem ani wskrzeszeniem. Pełny obowiązujący kanon: note:pipomonstrum-kanon; anatomia i boczna referencja: note:pipomonstrum-anatomia.",
-      "generationPolicy": {
-        "allowed": false,
-        "referenceImagesAllowed": false,
-        "reason": "KANON NADRZĘDNY 2026-12-03: LAIdy Pipa (Lady Pipa) i ZDZIROVERSUM nie żyją definitywnie. Są WYŁĄCZONE z generowania i używania jako referencje, także w retrospekcjach, wariantach, klonach, duchach i kadrach grupowych. Dawny timeline nie uchyla tego zakazu. Pipomonstrum jest odrębnym kosmitą powstałym z toksycznego połączenia i przetworzenia ich ciał, nie ich ocaleniem ani wskrzeszeniem. Pełny obowiązujący kanon: note:pipomonstrum-kanon; anatomia i boczna referencja: note:pipomonstrum-anatomia."
-      }
-    },
-    {
       "key": "note:music-battle-02-baju-atak",
       "kind": "resource",
       "type": "notes",
@@ -36,26 +16,6 @@
       "thumbnailUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/mf-creators/assets/resources/notes/music-battle-02-baju-atak/image-001-thumb.webp",
       "detailUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/mf-creators/data/resources/notes/music-battle-02-baju-atak.json",
       "updatedAt": "2026-09-30T09:59:42.346Z"
-    },
-    {
-      "key": "note:music-battle-03-laidy-atak",
-      "kind": "resource",
-      "type": "notes",
-      "id": "music-battle-03-laidy-atak",
-      "name": "Music Battle — 03 — LAIdy Pipa: akcja solo",
-      "summary": "WYŁĄCZONE. KANON NADRZĘDNY 2026-12-03: LAIdy Pipa (Lady Pipa) i ZDZIROVERSUM nie żyją definitywnie. Są WYŁĄCZONE z generowania i używania jako referencje, także w retrospekcjach, wariantach, klonach, duchach i kadrach grupowych. Dawny timeline nie uchyla tego zakazu. Pipomonstrum jest odrębnym kosmitą powstałym z toksycznego połączenia i przetworzenia ich ciał, nie ich ocaleniem ani wskrzeszeniem. Pełny obowiązujący kanon: note:pipomonstrum-kanon; anatomia i boczna referencja: note:pipomonstrum-anatomia.",
-      "imageCount": 0,
-      "thumbnailUrl": null,
-      "detailUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/mf-creators/data/resources/notes/music-battle-03-laidy-atak.json",
-      "updatedAt": "2026-09-30T09:59:42.346Z",
-      "images": [],
-      "imageUrl": null,
-      "description": "WYŁĄCZONE. KANON NADRZĘDNY 2026-12-03: LAIdy Pipa (Lady Pipa) i ZDZIROVERSUM nie żyją definitywnie. Są WYŁĄCZONE z generowania i używania jako referencje, także w retrospekcjach, wariantach, klonach, duchach i kadrach grupowych. Dawny timeline nie uchyla tego zakazu. Pipomonstrum jest odrębnym kosmitą powstałym z toksycznego połączenia i przetworzenia ich ciał, nie ich ocaleniem ani wskrzeszeniem. Pełny obowiązujący kanon: note:pipomonstrum-kanon; anatomia i boczna referencja: note:pipomonstrum-anatomia.",
-      "generationPolicy": {
-        "allowed": false,
-        "referenceImagesAllowed": false,
-        "reason": "KANON NADRZĘDNY 2026-12-03: LAIdy Pipa (Lady Pipa) i ZDZIROVERSUM nie żyją definitywnie. Są WYŁĄCZONE z generowania i używania jako referencje, także w retrospekcjach, wariantach, klonach, duchach i kadrach grupowych. Dawny timeline nie uchyla tego zakazu. Pipomonstrum jest odrębnym kosmitą powstałym z toksycznego połączenia i przetworzenia ich ciał, nie ich ocaleniem ani wskrzeszeniem. Pełny obowiązujący kanon: note:pipomonstrum-kanon; anatomia i boczna referencja: note:pipomonstrum-anatomia."
-      }
     },
     {
       "key": "note:music-battle-04-baju-wariant",
@@ -70,26 +30,6 @@
       "updatedAt": "2026-09-30T09:59:42.346Z"
     },
     {
-      "key": "note:music-battle-05-laidy-win",
-      "kind": "resource",
-      "type": "notes",
-      "id": "music-battle-05-laidy-win",
-      "name": "Music Battle — 05 — LAIdy Pipa: WIN",
-      "summary": "WYŁĄCZONE. KANON NADRZĘDNY 2026-12-03: LAIdy Pipa (Lady Pipa) i ZDZIROVERSUM nie żyją definitywnie. Są WYŁĄCZONE z generowania i używania jako referencje, także w retrospekcjach, wariantach, klonach, duchach i kadrach grupowych. Dawny timeline nie uchyla tego zakazu. Pipomonstrum jest odrębnym kosmitą powstałym z toksycznego połączenia i przetworzenia ich ciał, nie ich ocaleniem ani wskrzeszeniem. Pełny obowiązujący kanon: note:pipomonstrum-kanon; anatomia i boczna referencja: note:pipomonstrum-anatomia.",
-      "imageCount": 0,
-      "thumbnailUrl": null,
-      "detailUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/mf-creators/data/resources/notes/music-battle-05-laidy-win.json",
-      "updatedAt": "2026-09-30T09:59:42.346Z",
-      "images": [],
-      "imageUrl": null,
-      "description": "WYŁĄCZONE. KANON NADRZĘDNY 2026-12-03: LAIdy Pipa (Lady Pipa) i ZDZIROVERSUM nie żyją definitywnie. Są WYŁĄCZONE z generowania i używania jako referencje, także w retrospekcjach, wariantach, klonach, duchach i kadrach grupowych. Dawny timeline nie uchyla tego zakazu. Pipomonstrum jest odrębnym kosmitą powstałym z toksycznego połączenia i przetworzenia ich ciał, nie ich ocaleniem ani wskrzeszeniem. Pełny obowiązujący kanon: note:pipomonstrum-kanon; anatomia i boczna referencja: note:pipomonstrum-anatomia.",
-      "generationPolicy": {
-        "allowed": false,
-        "referenceImagesAllowed": false,
-        "reason": "KANON NADRZĘDNY 2026-12-03: LAIdy Pipa (Lady Pipa) i ZDZIROVERSUM nie żyją definitywnie. Są WYŁĄCZONE z generowania i używania jako referencje, także w retrospekcjach, wariantach, klonach, duchach i kadrach grupowych. Dawny timeline nie uchyla tego zakazu. Pipomonstrum jest odrębnym kosmitą powstałym z toksycznego połączenia i przetworzenia ich ciał, nie ich ocaleniem ani wskrzeszeniem. Pełny obowiązujący kanon: note:pipomonstrum-kanon; anatomia i boczna referencja: note:pipomonstrum-anatomia."
-      }
-    },
-    {
       "key": "note:music-battle-06-baju-lose",
       "kind": "resource",
       "type": "notes",
@@ -102,36 +42,16 @@
       "updatedAt": "2026-09-30T09:59:42.346Z"
     },
     {
-      "key": "note:music-battle",
-      "kind": "resource",
-      "type": "notes",
-      "id": "music-battle",
-      "name": "Music Battle — format, mechanika i integracja skita",
-      "summary": "WYŁĄCZONE. KANON NADRZĘDNY 2026-12-03: LAIdy Pipa (Lady Pipa) i ZDZIROVERSUM nie żyją definitywnie. Są WYŁĄCZONE z generowania i używania jako referencje, także w retrospekcjach, wariantach, klonach, duchach i kadrach grupowych. Dawny timeline nie uchyla tego zakazu. Pipomonstrum jest odrębnym kosmitą powstałym z toksycznego połączenia i przetworzenia ich ciał, nie ich ocaleniem ani wskrzeszeniem. Pełny obowiązujący kanon: note:pipomonstrum-kanon; anatomia i boczna referencja: note:pipomonstrum-anatomia.",
-      "imageCount": 0,
-      "thumbnailUrl": null,
-      "detailUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/mf-creators/data/resources/notes/music-battle.json",
-      "updatedAt": "2026-09-30T09:59:42.346Z",
-      "images": [],
-      "imageUrl": null,
-      "description": "WYŁĄCZONE. KANON NADRZĘDNY 2026-12-03: LAIdy Pipa (Lady Pipa) i ZDZIROVERSUM nie żyją definitywnie. Są WYŁĄCZONE z generowania i używania jako referencje, także w retrospekcjach, wariantach, klonach, duchach i kadrach grupowych. Dawny timeline nie uchyla tego zakazu. Pipomonstrum jest odrębnym kosmitą powstałym z toksycznego połączenia i przetworzenia ich ciał, nie ich ocaleniem ani wskrzeszeniem. Pełny obowiązujący kanon: note:pipomonstrum-kanon; anatomia i boczna referencja: note:pipomonstrum-anatomia.",
-      "generationPolicy": {
-        "allowed": false,
-        "referenceImagesAllowed": false,
-        "reason": "KANON NADRZĘDNY 2026-12-03: LAIdy Pipa (Lady Pipa) i ZDZIROVERSUM nie żyją definitywnie. Są WYŁĄCZONE z generowania i używania jako referencje, także w retrospekcjach, wariantach, klonach, duchach i kadrach grupowych. Dawny timeline nie uchyla tego zakazu. Pipomonstrum jest odrębnym kosmitą powstałym z toksycznego połączenia i przetworzenia ich ciał, nie ich ocaleniem ani wskrzeszeniem. Pełny obowiązujący kanon: note:pipomonstrum-kanon; anatomia i boczna referencja: note:pipomonstrum-anatomia."
-      }
-    },
-    {
       "key": "note:pipomonstrum-anatomia",
       "kind": "resource",
       "type": "notes",
       "id": "pipomonstrum-anatomia",
       "name": "Pipomonstrum — anatomia, palce i pięty — widok boczny",
-      "summary": "POCHODZENIE — KANON AUTORA Pipomonstrum pochodzi z planety Diron 7. To kanoniczna planeta pochodzenia tej kosmicznej istoty. Dokładne miejsce procesu połączenia i toksycznego przetworzenia ciał poprzedniczek pozostaje nieustalone. KANON WIĄŻĄCY — DECYZJA AUTORA 2026-12-03 LAIdy Pipa (Lady Pipa) i ZDZIROVERSUM nie żyj",
+      "summary": "POCHODZENIE — KANON AUTORA Pipomonstrum pochodzi z planety Diron 7. To kanoniczna planeta pochodzenia tej kosmicznej istoty. Dokładne miejsce procesu połączenia i toksycznego przetworzenia ciał poprzedniczek pozostaje nieustalone. KANON WIĄŻĄCY — DECYZJA AUTORA 2026-12-03 LAIdy Pipa (Lady Pipa) i ZDZIROVERSUM nie żyją.",
       "imageCount": 1,
       "thumbnailUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/mf-creators/assets/resources/notes/pipomonstrum-anatomia/image-001-thumb.webp",
       "detailUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/mf-creators/data/resources/notes/pipomonstrum-anatomia.json",
-      "updatedAt": "2026-12-03T03:52:17.185046+00:00"
+      "updatedAt": "2026-12-04T12:47:50.682333+00:00"
     },
     {
       "key": "note:pipomonstrum-kanon",
@@ -139,11 +59,11 @@
       "type": "notes",
       "id": "pipomonstrum-kanon",
       "name": "Pipomonstrum — powstanie, jad i definitywna śmierć poprzedniczek",
-      "summary": "POCHODZENIE — KANON AUTORA Pipomonstrum pochodzi z planety Diron 7. To kanoniczna planeta pochodzenia tej kosmicznej istoty. Dokładne miejsce procesu połączenia i toksycznego przetworzenia ciał poprzedniczek pozostaje nieustalone. KANON WIĄŻĄCY — DECYZJA AUTORA 2026-12-03 LAIdy Pipa (Lady Pipa) i ZDZIROVERSUM nie żyj",
+      "summary": "POCHODZENIE — KANON AUTORA Pipomonstrum pochodzi z planety Diron 7. To kanoniczna planeta pochodzenia tej kosmicznej istoty. Dokładne miejsce procesu połączenia i toksycznego przetworzenia ciał poprzedniczek pozostaje nieustalone. KANON WIĄŻĄCY — DECYZJA AUTORA 2026-12-03 LAIdy Pipa (Lady Pipa) i ZDZIROVERSUM nie żyją.",
       "imageCount": 0,
       "thumbnailUrl": null,
       "detailUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/mf-creators/data/resources/notes/pipomonstrum-kanon.json",
-      "updatedAt": "2026-12-03T03:52:17.185046+00:00"
+      "updatedAt": "2026-12-04T12:47:50.713660+00:00"
     }
   ]
 }

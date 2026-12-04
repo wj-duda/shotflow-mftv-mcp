@@ -162,64 +162,6 @@
       "updatedAt": "2026-11-06T20:32:24.300Z"
     },
     {
-      "key": "character:laidy-pipa",
-      "kind": "resource",
-      "type": "characters",
-      "id": "laidy-pipa",
-      "name": "LAIdy Pipa",
-      "summary": "WYŁĄCZONE Z GENEROWANIA I REFERENCJI. KANON NADRZĘDNY 2026-12-03: LAIdy Pipa (Lady Pipa) i ZDZIROVERSUM nie żyją definitywnie. Są WYŁĄCZONE z generowania i używania jako referencje, także w retrospekcjach, wariantach, klonach, duchach i kadrach grupowych. Dawny timeline nie uchyla tego zakazu. Pipomonstrum jest odrębny",
-      "imageCount": 0,
-      "thumbnailUrl": null,
-      "detailUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/data/resources/characters/laidy-pipa.json",
-      "updatedAt": "2026-12-03T03:12:35.728941+00:00",
-      "generationPolicy": {
-        "allowed": false,
-        "referenceImagesAllowed": false,
-        "reason": "KANON NADRZĘDNY 2026-12-03: LAIdy Pipa (Lady Pipa) i ZDZIROVERSUM nie żyją definitywnie. Są WYŁĄCZONE z generowania i używania jako referencje, także w retrospekcjach, wariantach, klonach, duchach i kadrach grupowych. Dawny timeline nie uchyla tego zakazu. Pipomonstrum jest odrębnym kosmitą powstałym z toksycznego połączenia i przetworzenia ich ciał, nie ich ocaleniem ani wskrzeszeniem. Pełny obowiązujący kanon: note:pipomonstrum-kanon; anatomia i boczna referencja: note:pipomonstrum-anatomia."
-      }
-    },
-    {
-      "key": "character:laidy-pipa-v2",
-      "kind": "resource",
-      "type": "characters",
-      "id": "laidy-pipa-v2",
-      "name": "LAIdy Pipa v2",
-      "summary": "WYŁĄCZONE Z GENEROWANIA I REFERENCJI. KANON NADRZĘDNY 2026-12-03: LAIdy Pipa (Lady Pipa) i ZDZIROVERSUM nie żyją definitywnie. Są WYŁĄCZONE z generowania i używania jako referencje, także w retrospekcjach, wariantach, klonach, duchach i kadrach grupowych. Dawny timeline nie uchyla tego zakazu. Pipomonstrum jest odrębny",
-      "imageCount": 0,
-      "thumbnailUrl": null,
-      "detailUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/data/resources/characters/laidy-pipa-v2.json",
-      "updatedAt": "2026-12-03T03:12:35.728941+00:00",
-      "generationPolicy": {
-        "allowed": false,
-        "referenceImagesAllowed": false,
-        "reason": "KANON NADRZĘDNY 2026-12-03: LAIdy Pipa (Lady Pipa) i ZDZIROVERSUM nie żyją definitywnie. Są WYŁĄCZONE z generowania i używania jako referencje, także w retrospekcjach, wariantach, klonach, duchach i kadrach grupowych. Dawny timeline nie uchyla tego zakazu. Pipomonstrum jest odrębnym kosmitą powstałym z toksycznego połączenia i przetworzenia ich ciał, nie ich ocaleniem ani wskrzeszeniem. Pełny obowiązujący kanon: note:pipomonstrum-kanon; anatomia i boczna referencja: note:pipomonstrum-anatomia."
-      }
-    },
-    {
-      "key": "character:maia-melodies",
-      "kind": "resource",
-      "type": "characters",
-      "id": "maia-melodies",
-      "name": "Maia Melodies",
-      "summary": "CHARACTER [age=24-25; presentation=feminine; height=average; build=slim; body=hourglass; chest=medium; skin=fair; face=heart; eyes=green; hair-color=dyed; hair-length=short; hair-texture=straight] Publiczna persona kanału Maia Melodies: wirtualna DJ-ka, producentka i pogodna gos…",
-      "imageCount": 2,
-      "thumbnailUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/assets/resources/characters/maia-melodies/image-001-thumb.webp",
-      "detailUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/data/resources/characters/maia-melodies.json",
-      "updatedAt": "2026-11-06T20:32:24.300Z"
-    },
-    {
-      "key": "character:maia-melodies-v2",
-      "kind": "resource",
-      "type": "characters",
-      "id": "maia-melodies-v2",
-      "name": "Maia Melodies v2",
-      "summary": "CHARACTER [age=24-25; presentation=feminine; height=average; build=slim; body=hourglass; chest=medium; skin=fair; face=heart; eyes=green-hazel; hair-color=platinum-lavender; hair-length=short; hair-texture=straight] Maia Melodies v2 — wariant postaci przygotowany dla Złotego Emo…",
-      "imageCount": 2,
-      "thumbnailUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/assets/resources/characters/maia-melodies-v2/image-001-thumb.webp",
-      "detailUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/data/resources/characters/maia-melodies-v2.json",
-      "updatedAt": "2026-11-06T20:32:24.300Z"
-    },
-    {
       "key": "character:marcel",
       "kind": "resource",
       "type": "characters",
@@ -465,11 +407,11 @@
       "type": "characters",
       "id": "pipomonstrum",
       "name": "Pipomonstrum",
-      "summary": "POCHODZENIE — KANON AUTORA Pipomonstrum pochodzi z planety Diron 7. To kanoniczna planeta pochodzenia tej kosmicznej istoty. Dokładne miejsce procesu połączenia i toksycznego przetworzenia ciał poprzedniczek pozostaje nieustalone. Pipomonstrum — aktywna, odrębna kosmiczna istota. Jedno lodowoniebieskie oko, pionowa p",
+      "summary": "POCHODZENIE — KANON AUTORA Pipomonstrum pochodzi z planety Diron 7. To kanoniczna planeta pochodzenia tej kosmicznej istoty. Dokładne miejsce procesu połączenia i toksycznego przetworzenia ciał poprzedniczek pozostaje nieustalone. Pipomonstrum — aktywna, odrębna kosmiczna istota. Jedno lodowoniebieskie oko, pionowa pas",
       "imageCount": 2,
       "thumbnailUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/assets/resources/characters/pipomonstrum/image-001-thumb.webp",
       "detailUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/data/resources/characters/pipomonstrum.json",
-      "updatedAt": "2026-12-03T03:52:17.185046+00:00",
+      "updatedAt": "2026-12-04T12:47:47.941484+00:00",
       "generationPolicy": {
         "allowed": true,
         "referenceImagesAllowed": true,
@@ -477,23 +419,6 @@
           "note:pipomonstrum-kanon",
           "note:pipomonstrum-anatomia"
         ]
-      }
-    },
-    {
-      "key": "character:zdziroversum",
-      "kind": "resource",
-      "type": "characters",
-      "id": "zdziroversum",
-      "name": "ZDZIROVERSUM",
-      "summary": "WYŁĄCZONE Z GENEROWANIA I REFERENCJI. KANON NADRZĘDNY 2026-12-03: LAIdy Pipa (Lady Pipa) i ZDZIROVERSUM nie żyją definitywnie. Są WYŁĄCZONE z generowania i używania jako referencje, także w retrospekcjach, wariantach, klonach, duchach i kadrach grupowych. Dawny timeline nie uchyla tego zakazu. Pipomonstrum jest odrębny",
-      "imageCount": 0,
-      "thumbnailUrl": null,
-      "detailUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/data/resources/characters/zdziroversum.json",
-      "updatedAt": "2026-12-03T03:12:35.728941+00:00",
-      "generationPolicy": {
-        "allowed": false,
-        "referenceImagesAllowed": false,
-        "reason": "KANON NADRZĘDNY 2026-12-03: LAIdy Pipa (Lady Pipa) i ZDZIROVERSUM nie żyją definitywnie. Są WYŁĄCZONE z generowania i używania jako referencje, także w retrospekcjach, wariantach, klonach, duchach i kadrach grupowych. Dawny timeline nie uchyla tego zakazu. Pipomonstrum jest odrębnym kosmitą powstałym z toksycznego połączenia i przetworzenia ich ciał, nie ich ocaleniem ani wskrzeszeniem. Pełny obowiązujący kanon: note:pipomonstrum-kanon; anatomia i boczna referencja: note:pipomonstrum-anatomia."
       }
     }
   ]
