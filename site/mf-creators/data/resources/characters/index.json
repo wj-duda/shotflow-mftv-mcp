@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-08T10:47:21.827Z",
+  "generatedAt": "2026-12-08T15:44:23.403Z",
   "worldId": "mf-creators",
   "type": "characters",
   "label": "Postacie",
@@ -11,11 +11,11 @@
       "type": "characters",
       "id": "admin",
       "name": "Admin",
-      "summary": "CHARACTER [age=30-44; presentation=masculine; height=average; build=average; body=rectangle; chest=medium; skin=light-medium; face=oval; eyes=brown; hair-color=dark-brown; hair-length=medium; hair-texture=wavy] Admin, znany też jako Szef Wszystkich Szefów, to dojrzały mężczyzna o falowanych ciemnob…",
+      "summary": "CHARACTER [age=30-44; presentation=masculine; height=average; build=average; body=rectangle; chest=medium; skin=light-medium; face=oval; eyes=brown; hair-color=dark-brown; hair-length=medium; hair-texture=wavy] Admin ma 174 cm wzrostu. Admin, znany też jako Szef Wszystkich Szefów, to dojrzały mężcz…",
       "imageCount": 2,
       "thumbnailUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/mf-creators/assets/resources/characters/admin/image-001-r1796726794862-thumb.webp",
       "detailUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/mf-creators/data/resources/characters/admin.json",
-      "updatedAt": "2026-12-08T10:46:34.862899+00:00"
+      "updatedAt": "2026-12-08T15:44:23.403Z"
     },
     {
       "key": "character:baju-the-aigorhythms",
@@ -47,11 +47,11 @@
       "type": "characters",
       "id": "dziewczyna-admina",
       "name": "Dziewczyna Admina (Andżela)",
-      "summary": "Andżela ma 36 lat, jest spod znaku Ryb. W świecie MF Creators i na karcie jest znana jako Dziewczyna Admina. Zawsze nosi w torebce talię tarota. Ma w sobie anielskie ciepło. Przy ludziach chłonie tyle emocji i bodźców, że często potrzebuje pobyć sama w ciszy. Szybko się nudzi. Ceni szczerość, a kła…",
+      "summary": "Andżela ma 170 cm wzrostu. Andżela ma 36 lat, jest spod znaku Ryb. W świecie MF Creators i na karcie jest znana jako Dziewczyna Admina. Zawsze nosi w torebce talię tarota. Ma w sobie anielskie ciepło. Przy ludziach chłonie tyle emocji i bodźców, że często potrzebuje pobyć sama w ciszy. Szybko się n…",
       "imageCount": 2,
       "thumbnailUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/mf-creators/assets/resources/characters/dziewczyna-admina/image-001-r1796726794894-thumb.webp",
       "detailUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/mf-creators/data/resources/characters/dziewczyna-admina.json",
-      "updatedAt": "2026-12-08T10:46:34.894941+00:00"
+      "updatedAt": "2026-12-08T15:44:23.403Z"
     },
     {
       "key": "character:livaihen",
