@@ -1,19 +1,19 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-27T17:45:00.079Z",
+  "generatedAt": "2026-12-08T10:47:21.827Z",
   "worldId": "mf-creators",
   "kind": "resource",
   "key": "character:dziewczyna-admina",
   "type": "characters",
   "id": "dziewczyna-admina",
   "name": "Dziewczyna Admina (Andżela)",
-  "description": "Andżela ma 36 lat, jest spod znaku Ryb. W świecie MF Creators i na karcie jest znana jako Dziewczyna Admina. Zawsze nosi w torebce talię tarota.\n\nMa w sobie anielskie ciepło. Przy ludziach chłonie tyle emocji i bodźców, że często potrzebuje pobyć sama w ciszy. Szybko się nudzi. Ceni szczerość, a kłamstwo potrafi ją w jednej chwili rozpalić. Wtedy jej jasne oczy ciemnieją aż do granatu i samo spojrzenie potrafi przestraszyć. W jej ognistym temperamencie pobrzmiewa góralska i bałkańska żywiołowość. Według Andżeli wszechświatem powinna rządzić karma. Chce widzieć konsekwencje czynów szybko i na tyle wyraźnie, by było wiadomo, za co wracają.\n\nJej anielską stronę wyrażają błękit, biel i złoto. Na ilustracjach ma luźno upięte blond włosy, złote kolczyki w kształcie skrzydeł i wisiorek ankh. Jasne futro narzuca na czarny top z koronką i dopasowane, połyskujące spodnie. Z czarnej torebki wystaje talia z motywem księżyca.\n\nWzorem jej klasycznych szpilek jest Christian Louboutin So Kate 120 mm w czarnej lakierowanej skórze, nr 3130694BK01. Długi szpic, smukły obcas i czerwona podeszwa nadają sylwetce oldschoolowy seksapil. Referencja producenta do kolejnych ilustracji: https://eu.christianlouboutin.com/pl_en/so-kate-black-3130694bk01.html",
+  "description": "Andżela ma 36 lat, jest spod znaku Ryb. W świecie MF Creators i na karcie jest znana jako Dziewczyna Admina. Zawsze nosi w torebce talię tarota.\n\nMa w sobie anielskie ciepło. Przy ludziach chłonie tyle emocji i bodźców, że często potrzebuje pobyć sama w ciszy. Szybko się nudzi. Ceni szczerość, a kłamstwo potrafi ją w jednej chwili rozpalić. Wtedy jej jasne oczy ciemnieją aż do granatu i samo spojrzenie potrafi przestraszyć. W jej ognistym temperamencie pobrzmiewa góralska i bałkańska żywiołowość. Według Andżeli wszechświatem powinna rządzić karma. Chce widzieć konsekwencje czynów szybko i na tyle wyraźnie, by było wiadomo, za co wracają.\n\nJej anielską stronę wyrażają błękit, biel i złoto. Na ilustracjach ma luźno upięte blond włosy, złote kolczyki w kształcie skrzydeł i wisiorek ankh. Jasne futro narzuca na czarny top z koronką i dopasowane, połyskujące spodnie. Z czarnej torebki wystaje talia z motywem księżyca.\n\nWzorem jej klasycznych szpilek jest Christian Louboutin So Kate 120 mm w czarnej lakierowanej skórze, nr 3130694BK01. Długi szpic, smukły obcas i czerwona podeszwa nadają sylwetce oldschoolowy seksapil. Referencja producenta do kolejnych ilustracji: https://eu.christianlouboutin.com/pl_en/so-kate-black-3130694bk01.html\n\nKANON STROJU — DECYZJA AUTORA 2026-12-08: dopasowane, połyskujące CZARNE SPODNIE z dwiema oddzielnymi nogawkami i poprawną anatomią bioder/ud. Nigdy spódnica, suknia, szeroka płachta materiału ani złoty haft zamiast spodni. Zachowuj czarny top z koronką, jasne futro i złotą biżuterię. Przy każdej poprawce obrazu ponownie dołącz portret i sylwetkę.",
   "images": [
     {
       "id": "image-001",
       "role": "portrait",
-      "imageUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/mf-creators/assets/resources/characters/dziewczyna-admina/image-001.webp",
-      "thumbnailUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/mf-creators/assets/resources/characters/dziewczyna-admina/image-001-thumb.webp",
+      "imageUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/mf-creators/assets/resources/characters/dziewczyna-admina/image-001-r1796726794894.webp",
+      "thumbnailUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/mf-creators/assets/resources/characters/dziewczyna-admina/image-001-r1796726794894-thumb.webp",
       "width": 1122,
       "height": 1402,
       "contentType": "image/webp"
@@ -21,12 +21,12 @@
     {
       "id": "image-002",
       "role": "silhouette",
-      "imageUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/mf-creators/assets/resources/characters/dziewczyna-admina/image-002.webp",
-      "thumbnailUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/mf-creators/assets/resources/characters/dziewczyna-admina/image-002-thumb.webp",
+      "imageUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/mf-creators/assets/resources/characters/dziewczyna-admina/image-002-r1796726794894.webp",
+      "thumbnailUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/mf-creators/assets/resources/characters/dziewczyna-admina/image-002-r1796726794894-thumb.webp",
       "width": 1024,
       "height": 1536,
       "contentType": "image/webp"
     }
   ],
-  "updatedAt": "2026-11-27T17:44:57.275143+00:00"
+  "updatedAt": "2026-12-08T10:46:34.894941+00:00"
 }

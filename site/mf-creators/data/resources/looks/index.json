@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-20T20:15:29.171Z",
+  "generatedAt": "2026-12-08T10:47:21.827Z",
   "worldId": "mf-creators",
   "type": "looks",
   "label": "Style",
@@ -11,11 +11,11 @@
       "type": "looks",
       "id": "rock-comic",
       "name": "MF Creators — heroiczny rock-comic",
-      "summary": "NADRZĘDNY KANON WIZUALNY MF CREATORS Styl łączy współczesny amerykański komiks, rockowy plakat i uliczny mural. Ma być półrealistyczny, filmowy i wyraźnie ręcznie tuszowany. Image-001 określa atmosferę, energię grupy i nasycenie światła. Image-002 jest głównym wzorcem kreski, an…",
+      "summary": "NADRZĘDNY KANON WIZUALNY MF CREATORS Styl łączy współczesny amerykański komiks, rockowy plakat i uliczny mural. Ma być półrealistyczny, filmowy i wyraźnie ręcznie tuszowany. Image-001 określa atmosferę, energię grupy i nasycenie światła. Image-002 jest głównym wzorcem kreski, anatomii, pełnych sylw…",
       "imageCount": 0,
       "thumbnailUrl": null,
       "detailUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/mf-creators/data/resources/looks/rock-comic.json",
-      "updatedAt": "2026-09-29T10:08:00+02:00",
+      "updatedAt": "2026-12-08T10:46:34.950980+00:00",
       "images": [],
       "imageUrl": null
     }

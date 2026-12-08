@@ -6,6 +6,18 @@ Repozytorium zawiera wybrane opisy, indeksy i zoptymalizowane obrazy. Nie zawier
 
 ## Budowanie katalogu
 
+Aktualizacja stroju Admina i Andżeli oraz zasad referencji bez eksportowania
+projektów testowych ani zmiany timeline'u:
+
+```bash
+node scripts/publish-creators-wardrobe.mjs /sciezka/do/ShotFlow
+```
+
+Decyzja autora 2026-12-08: Admin nosi białe luźne chinosy, hawajkę
+wypuszczoną na spodnie i czarne japonki. Andżela ma dopasowane czarne
+spodnie z dwiema oddzielnymi nogawkami. Przy każdej poprawce obrazu
+ponownie dołącz aktualne kanoniczne portrety i sylwetki postaci.
+
 Świat jest wymagany przez `--world` albo zmienną `SHOTFLOW_WORLD`. Eksporter sam wybiera bezpieczny katalog wyjściowy: `aimftv` buduje do `site`, a pozostałe światy do `site/<universeId>`. Opcjonalne `--output` służy wyłącznie do świadomego nadpisania tego wyboru; eksport `mf-creators` bezpośrednio do głównego `site` jest blokowany, aby nie usunąć danych MF TV.
 
 Eksporter domyślnie przetwarza tylko nowe lub zmienione obrazy. Istniejące, aktualne pliki wykorzystuje ponownie:

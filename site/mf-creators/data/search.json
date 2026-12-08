@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T21:51:15.393Z",
+  "generatedAt": "2026-12-08T10:47:21.827Z",
   "worldId": "mf-creators",
   "entries": [
     {
@@ -82,11 +82,11 @@
       "type": "characters",
       "id": "dziewczyna-admina",
       "name": "Dziewczyna Admina (Andżela)",
-      "summary": "Andżela ma 36 lat, jest spod znaku Ryb. W świecie MF Creators i na karcie jest znana jako Dziewczyna Admina. Zawsze nosi w torebce talię tarota. Ma w sobie anielskie ciepło. Przy ludziach chłonie tyle emocji i bodźców, że często potrzebuje pobyć sama w ciszy. Szybko się nudzi. C…",
+      "summary": "Andżela ma 36 lat, jest spod znaku Ryb. W świecie MF Creators i na karcie jest znana jako Dziewczyna Admina. Zawsze nosi w torebce talię tarota. Ma w sobie anielskie ciepło. Przy ludziach chłonie tyle emocji i bodźców, że często potrzebuje pobyć sama w ciszy. Szybko się nudzi. Ceni szczerość, a kła…",
       "imageCount": 2,
-      "thumbnailUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/mf-creators/assets/resources/characters/dziewczyna-admina/image-001-thumb.webp",
+      "thumbnailUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/mf-creators/assets/resources/characters/dziewczyna-admina/image-001-r1796726794894-thumb.webp",
       "detailUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/mf-creators/data/resources/characters/dziewczyna-admina.json",
-      "updatedAt": "2026-11-27T17:44:57.275143+00:00"
+      "updatedAt": "2026-12-08T10:46:34.894941+00:00"
     },
     {
       "key": "character:pan-introwertyk",
@@ -238,11 +238,11 @@
       "type": "characters",
       "id": "admin",
       "name": "Admin",
-      "summary": "CHARACTER [age=30-44; presentation=masculine; height=average; build=average; body=rectangle; chest=medium; skin=light-medium; face=oval; eyes=brown; hair-color=dark-brown; hair-length=medium; hair-texture=wavy] Admin, znany też jako Szef Wszystkich Szefów, to dojrzały mężczyzna…",
+      "summary": "CHARACTER [age=30-44; presentation=masculine; height=average; build=average; body=rectangle; chest=medium; skin=light-medium; face=oval; eyes=brown; hair-color=dark-brown; hair-length=medium; hair-texture=wavy] Admin, znany też jako Szef Wszystkich Szefów, to dojrzały mężczyzna o falowanych ciemnob…",
       "imageCount": 2,
-      "thumbnailUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/mf-creators/assets/resources/characters/admin/image-001-thumb.webp",
+      "thumbnailUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/mf-creators/assets/resources/characters/admin/image-001-r1796726794862-thumb.webp",
       "detailUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/mf-creators/data/resources/characters/admin.json",
-      "updatedAt": "2026-09-30T09:27:42.503Z"
+      "updatedAt": "2026-12-08T10:46:34.862899+00:00"
     },
     {
       "key": "character:livaihen",
@@ -274,11 +274,11 @@
       "type": "looks",
       "id": "rock-comic",
       "name": "MF Creators — heroiczny rock-comic",
-      "summary": "NADRZĘDNY KANON WIZUALNY MF CREATORS Styl łączy współczesny amerykański komiks, rockowy plakat i uliczny mural. Ma być półrealistyczny, filmowy i wyraźnie ręcznie tuszowany. Image-001 określa atmosferę, energię grupy i nasycenie światła. Image-002 jest głównym wzorcem kreski, an…",
+      "summary": "NADRZĘDNY KANON WIZUALNY MF CREATORS Styl łączy współczesny amerykański komiks, rockowy plakat i uliczny mural. Ma być półrealistyczny, filmowy i wyraźnie ręcznie tuszowany. Image-001 określa atmosferę, energię grupy i nasycenie światła. Image-002 jest głównym wzorcem kreski, anatomii, pełnych sylw…",
       "imageCount": 0,
       "thumbnailUrl": null,
       "detailUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/mf-creators/data/resources/looks/rock-comic.json",
-      "updatedAt": "2026-09-29T10:08:00+02:00",
+      "updatedAt": "2026-12-08T10:46:34.950980+00:00",
       "images": [],
       "imageUrl": null
     },

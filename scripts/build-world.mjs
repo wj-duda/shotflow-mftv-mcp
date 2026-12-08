@@ -30,6 +30,8 @@ const generationProfile = universeId === 'mf-creators'
   ? {
       requiredLookKey: 'look:rock-comic',
       rule: 'Każda generacja obrazu w MF Creators musi stosować nadrzędny look rockowo-komiksowy oraz indywidualny wariant zapisany przy wybranych postaciach.',
+      referencePolicy: { requiredOnEveryEdit: true, includePortraitAndSilhouette: true, previousFrameReplacesCanonicalReferences: false },
+      wardrobeAuthority: 'Latest author decision and active resource silhouette override older outfit images.',
     }
   : null;
 const brandShows = hasMftvBrand ? [
@@ -442,6 +444,7 @@ const index = {
       'Stan obecny ustalaj z najpóźniejszego pasującego wydarzenia; starszy obraz jest historyczny i nie może zastąpić późniejszej transformacji, stroju ani stanu miejsca.',
       'Następnie pobierz detailUrl wybranych rekordów; nie pobieraj całej biblioteki obrazów.',
       'W promptach odwołuj się do stabilnego pola key, a obraz przekazuj z imageUrl wskazanego w szczegółach.',
+      ...(sharesMftvBrand ? ['Przy KAŻDEJ generacji i KAŻDEJ poprawce obrazu ponownie dołącz aktualne kanoniczne portrety i sylwetki występujących postaci. Poprzedni kadr jest dodatkową referencją ciągłości, nie zamiennikiem tożsamości i stroju. Najnowsza decyzja autora ma pierwszeństwo przed starym obrazem.'] : []),
     ],
   },
   counts: {
