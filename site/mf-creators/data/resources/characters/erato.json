@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-11T17:26:57.230Z",
+  "worldId": "mf-creators",
+  "kind": "resource",
+  "key": "character:erato",
+  "type": "characters",
+  "id": "erato",
+  "name": "Erato",
+  "description": "Erato — męska postać o szczupłej sylwetce, ciemnych falowanych włosach zaczesanych swobodnie na bok, wyrazistych brwiach oraz krótkim zaroście. Nosi ciemny garnitur o lekko fioletowym odcieniu, jasną koszulę z rozpiętym kołnierzem i podwiniętymi mankietami, czarny pasek, delikatny naszyjnik z małym wisiorkiem oraz ciemne dodatki na nadgarstkach. Dłonie swobodnie wsunięte w kieszenie spodni. Obuwie widoczne na sylwetce: czarne, skórzane, sznurowane półbuty z zaokrąglonym noskiem i niskim obcasem. Portret EP.png i pełna sylwetka ES.png są referencjami tożsamości i stroju. Styl heroic rock-comic, mocny tusz, fioletowo-czarne tło i ciepłe kontrowe światło. Charakterystyka osobowości nie została jeszcze ustalona przez autora.\n\nKANON OBUWIA: Clarks Tilden Plain, kolor Black Leather, model 26110350 — wzorzec wybrany do kolejnych ilustracji na podstawie butów widocznych na ES.png. Czarne, gładkie skórzane derby z otwartym sznurowaniem, zaokrąglonym noskiem, czarnymi sznurówkami i niskim obcasem. Zachowuj smukłą linię półbuta oraz elegancki charakter pasujący do ciemnego garnituru. Referencja modelu: https://www.clarks.com/en-de/tilden-plain/26110350-p",
+  "images": [
+    {
+      "id": "image-001",
+      "role": "portrait",
+      "imageUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/mf-creators/assets/resources/characters/erato/image-001.webp",
+      "thumbnailUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/mf-creators/assets/resources/characters/erato/image-001-thumb.webp",
+      "width": 1671,
+      "height": 941,
+      "contentType": "image/webp"
+    },
+    {
+      "id": "image-002",
+      "role": "silhouette",
+      "imageUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/mf-creators/assets/resources/characters/erato/image-002.webp",
+      "thumbnailUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/mf-creators/assets/resources/characters/erato/image-002-thumb.webp",
+      "width": 941,
+      "height": 1672,
+      "contentType": "image/webp"
+    }
+  ],
+  "updatedAt": "2026-12-11T17:26:54.757871+00:00"
+}
