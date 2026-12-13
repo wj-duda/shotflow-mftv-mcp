@@ -6,7 +6,7 @@
     "generatedAt": "2026-10-29T11:52:07.127Z",
     "usage": "Wspólna migawka MF TV i MF Creators. To nie są dane na żywo. Odświeżana wyłącznie przez --live-data."
   },
-  "generatedAt": "2026-12-13T18:22:35.768Z",
+  "generatedAt": "2026-12-13T18:36:37.333655+00:00",
   "universe": {
     "id": "mf-creators",
     "name": "MF Creators"
@@ -40,10 +40,10 @@
     ]
   },
   "counts": {
-    "resources": 22,
+    "resources": 23,
     "projects": 1,
     "shots": 55,
-    "images": 35
+    "images": 36
   },
   "brand": {
     "key": "brand:aimftv",
@@ -720,7 +720,7 @@
       {
         "type": "notes",
         "label": "Notatki",
-        "count": 5,
+        "count": 6,
         "url": "https://wj-duda.github.io/shotflow-mftv-mcp/mf-creators/data/resources/notes/index.json"
       },
       {

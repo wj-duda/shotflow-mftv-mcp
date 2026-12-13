@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-13T18:22:35.768Z",
+  "generatedAt": "2026-12-13T18:36:37.333655+00:00",
   "worldId": "mf-creators",
   "entries": [
     {
@@ -349,6 +349,18 @@
       "thumbnailUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/mf-creators/assets/resources/characters/erato/portrait-crystal-v2-thumb.webp",
       "detailUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/mf-creators/data/resources/characters/erato.json",
       "updatedAt": "2026-12-13T18:22:35.768Z"
+    },
+    {
+      "key": "note:erato-karta-kkn",
+      "kind": "resource",
+      "type": "notes",
+      "id": "erato-karta-kkn",
+      "name": "Erato — legendarna karta KKN",
+      "summary": "Erato dotyka oszlifowanego fioletowego kryształu z Diron 7 w gładkiej srebrnej oprawie. Legenda Wolnych Piątków ma znak Księżyca, boki S–6–6–2 (góra, lewo, prawo, dół), Power 24 i zdolności Same, Chain i Peek. Dwie szóstki dają okazję do Same, a Peek oddaje spostrzegawczość Erato. Pełny opis postac…",
+      "imageCount": 1,
+      "thumbnailUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/mf-creators/assets/resources/notes/erato-karta-kkn/awers-thumb.webp",
+      "detailUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/mf-creators/data/resources/notes/erato-karta-kkn.json",
+      "updatedAt": "2026-12-13T18:36:37.333655+00:00"
     }
   ]
 }
