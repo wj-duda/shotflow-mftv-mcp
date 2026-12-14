@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T21:51:12.183Z",
+  "generatedAt": "2026-12-14T10:46:44.098Z",
   "worldId": "aimftv",
   "entries": [
     {
@@ -9980,6 +9980,18 @@
       "thumbnailUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/assets/resources/characters/diaxi/image-001-thumb.webp",
       "detailUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/data/resources/characters/diaxi.json",
       "updatedAt": "2026-11-13T14:56:27.095503+00:00"
+    },
+    {
+      "kind": "resource",
+      "key": "character:krzysztof-bis",
+      "type": "characters",
+      "id": "krzysztof-bis",
+      "name": "Krzysztof Bis",
+      "summary": "Krzysztof Bis, 59-letni patron Lekkich Poniedziałków. Dawny wodzirej, który lubi być w świetle reflektorów i pamięta, ile odwagi potrzeba debiutantom. Halinka zaprasza go do przeglądu.",
+      "imageCount": 2,
+      "thumbnailUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/assets/resources/characters/krzysztof-bis/image-003-thumb.webp",
+      "detailUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/data/resources/characters/krzysztof-bis.json",
+      "updatedAt": "2026-12-14T10:03:53.225758+00:00"
     },
     {
       "key": "character:szamanka-rodu-diaxi",

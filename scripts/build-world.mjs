@@ -39,7 +39,7 @@ const brandShows = hasMftvBrand ? [
     id: 'lekkie-poniedzialki', key: 'show:lekkie-poniedzialki', name: 'Lekkie Poniedziałki', shortName: 'LP',
     schedule: { day: 'poniedziałek', time: '20:15', timezone: 'Europe/Warsaw', recurrence: 'co tydzień' },
     summary: 'Lżejszy start tygodnia z melodyjnymi, przystępnymi i radiowymi utworami AI.',
-    description: 'Lekkie Poniedziałki to audycja MFTV z utworami AI o lżejszej energii: pop, soft rock, elektronika, ballady i melodyjne eksperymenty. Odcinki pomagają odkrywać nowe numery bez ciężkiego wejścia w tydzień.',
+    description: 'Lekkie Poniedziałki to audycja MFTV z utworami AI o lżejszej energii: pop, soft rock, elektronika, ballady i melodyjne eksperymenty. Patronem przeglądu jest Krzysztof Bis. Odcinki pomagają odkrywać nowe numery bez ciężkiego wejścia w tydzień.',
     audience: 'Dla widzów, którzy chcą zacząć tydzień od przystępnych piosenek AI i spokojniejszego głosowania emoji.',
     rules: ['Pierwszeństwo mają utwory lekkie, melodyjne i przystępne.', 'Dopuszczalne są gatunkowe wycieczki, o ile nie dominują ciężkie, agresywne brzmienia.', 'Widzowie oceniają utwory reakcjami emoji podczas emisji.'],
   },

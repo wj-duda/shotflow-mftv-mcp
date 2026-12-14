@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-13T15:07:31.302Z",
+  "generatedAt": "2026-12-14T10:46:44.098Z",
   "worldId": "aimftv",
   "type": "characters",
   "label": "Postacie",
@@ -160,6 +160,18 @@
       "thumbnailUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/assets/resources/characters/kkn-przewodniczaca/image-001-thumb.webp",
       "detailUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/data/resources/characters/kkn-przewodniczaca.json",
       "updatedAt": "2026-11-06T20:32:24.300Z"
+    },
+    {
+      "kind": "resource",
+      "key": "character:krzysztof-bis",
+      "type": "characters",
+      "id": "krzysztof-bis",
+      "name": "Krzysztof Bis",
+      "summary": "Krzysztof Bis, 59-letni patron Lekkich Poniedziałków. Dawny wodzirej, który lubi być w świetle reflektorów i pamięta, ile odwagi potrzeba debiutantom. Halinka zaprasza go do przeglądu.",
+      "imageCount": 2,
+      "thumbnailUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/assets/resources/characters/krzysztof-bis/image-003-thumb.webp",
+      "detailUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/data/resources/characters/krzysztof-bis.json",
+      "updatedAt": "2026-12-14T10:03:53.225758+00:00"
     },
     {
       "key": "character:marcel",

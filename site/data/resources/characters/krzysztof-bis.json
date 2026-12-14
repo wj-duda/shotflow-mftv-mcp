@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-14T10:46:44.098Z",
+  "worldId": "aimftv",
+  "kind": "resource",
+  "key": "character:krzysztof-bis",
+  "type": "characters",
+  "id": "krzysztof-bis",
+  "name": "Krzysztof Bis",
+  "description": "Patron Lekkich Poniedziałków. Wiek: 59 lat. Wzrost około 180 cm. Długie nogi, dość szerokie ramiona i lekko zarysowany brzuch. Stoi z ciężarem na jednej nodze, drugą wysuwa o pół buta do przodu.\n\nPortret: wydłużona twarz, wyraźne kości policzkowe, nieco dłuższy nos o łagodnie wypukłym grzbiecie, smukłe policzki pod wyraźnymi kośćmi jarzmowymi, krótka i lekko cofnięta broda, brwi podbarwione na ciepły brąz. Lewy kącik ust unosi się pierwszy. Oczy piwne z oliwkową obwódką i bursztynowymi plamkami przy źrenicy, lekko opadające górne powieki, przy uśmiechu kurze łapki. Jasna skóra o beżowo-oliwkowym odcieniu, lekka opalenizna, gładkie czoło, drobne przebarwienia na dłoniach. Włosy: ciemny blond u nasady, miodowe pasma, popielatoszare skronie, bardzo równa linia nad czołem. Gęste fale zaczesane do tyłu, jedno pasmo nad prawą brwią. Krótki zarost ze srebrem pod dolną wargą. Oryginalna fizjonomia. Portret do połowy klatki piersiowej: ciało lekko bokiem, bezpośrednie spojrzenie spod lekko uniesionej brwi, półuśmiech, ciepłe światło na twarzy.\n\nStrój: kremowy garnitur (#EFE2CC), szerokie klapy, podciągnięte rękawy, spodnie z zakładkami i wyższym stanem, turkusowa koszula (#298D8A) z dwoma rozpiętymi guzikami, białe mokasyny. Cienki złoty łańcuszek, prostokątny zegarek na złotej bransolecie (#C49A54). Bis występuje bez okularów. Miodowy blond #A97946. Halinka przyszyła kiedyś guzik turkusową nitką; do dziś spod mankietu widać dwa ściegi. Styl estradowego eurodisco lat osiemdziesiątych.\n\nCharakter: uroczy, próżny, wieczny chłopak. Traktuje siebie jak młodego, obiecującego artystę i wierzy, że największy występ wciąż przed nim. Na „prawie sześćdziesiąt” odpowiada „pięćdziesiąt dziewięć”. Zna swój lepszy profil. Regularnie korzysta z tureckiej medycyny estetycznej; poprawę wyglądu po wizycie w Stambule przypisuje odpoczynkowi nad Bosforem. Bliscy dyskretnie podtrzymują tę wersję. Pamięta pseudonimy i ich wymowę, wyczuwa tremę i potrafi oddać debiutantowi mikrofon dokładnie wtedy, gdy jest gotowy.\n\nOś postaci: egocentryzm i serdeczność. Bis odruchowo sprawdza, jakie zrobił wrażenie. Potrafi szczerze cieszyć się sukcesem debiutanta i w tej samej chwili zatęsknić za oklaskami dla siebie. Od dziecka podziw kojarzy mu się z bliskością. Chce błyszczeć na scenie, a po występie zależy mu na tym, żeby ktoś przysunął mu krzesło i został pogadać.\n\nNa afiszach i w zapowiedziach występuje jako Krzysztof Bis. „Krzysio” to imię z domu. Tak nazywała go babcia, a dziś mówi tak do niego Halinka, kiedy są wśród swoich. Gdy obcy konferansjer zapowie „Krzysia Bisa”, po występie Krzysztof dyskretnie poprosi go o pełne imię. Kiedy Halinka woła z zaplecza „Krzysiu, herbaty?”, odpowiada odruchowo. Przy niej czuje się u siebie.\n\nHistoria: W dzieciństwie babcia często poprawiała mu kołnierzyk i mówiła: „No popatrzcie, jaki piękny chłopak!”. Mały Krzyś prostował wtedy plecy i jeszcze chwilę stał obok niej, żeby usłyszeć to drugi raz. Do dziś przed wejściem na scenę odruchowo wygładza kołnierzyk i zerka, czy ktoś patrzy. Od babci nauczył się też, ile odwagi potrafi dodać kilka ciepłych słów. Dlatego przed pierwszym występem zawsze znajduje chwilę dla debiutanta. dawny wodzirej poniedziałkowych potańcówek w Domu Kultury. Z najmniej chodliwego wieczoru tygodnia zrobił spotkanie stałej publiczności. Później wyjeżdżał na chałtury. Halinka zna go od tamtych lat i proponuje mu patronat nad przeglądem, pamiętając, jak pomagał debiutantom. Bis widzi w tym szansę na telewizyjny powrót. Wita wykonawców i oddaje im antenę; o wyniku przeglądu decydują głosy widzów. Kierunek przyszłego wątku: przed sześćdziesiątymi urodzinami planuje własny jubileusz, ale odkrywa, jak wiele dla młodych wykonawców znaczy jego obecność przed ich wejściem na scenę.\n\nWizerunek kanoniczny zatwierdzony 14.12.2026: portret image-003 i sylwetka image-004. Obowiązuje wersja bez okularów, z nieco dłuższym nosem o łagodnie wypukłym grzbiecie i krótszą, lekko cofniętą brodą.",
+  "images": [
+    {
+      "id": "image-003",
+      "role": "portrait",
+      "imageUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/assets/resources/characters/krzysztof-bis/image-003.webp",
+      "thumbnailUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/assets/resources/characters/krzysztof-bis/image-003-thumb.webp",
+      "width": 1024,
+      "height": 1536,
+      "contentType": "image/webp"
+    },
+    {
+      "id": "image-004",
+      "role": "silhouette",
+      "imageUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/assets/resources/characters/krzysztof-bis/image-004.webp",
+      "thumbnailUrl": "https://wj-duda.github.io/shotflow-mftv-mcp/assets/resources/characters/krzysztof-bis/image-004-thumb.webp",
+      "width": 1024,
+      "height": 1536,
+      "contentType": "image/webp"
+    }
+  ],
+  "updatedAt": "2026-12-14T10:03:53.225758+00:00"
+}

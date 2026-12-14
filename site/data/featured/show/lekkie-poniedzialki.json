@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-13T15:07:31.302Z",
+  "generatedAt": "2026-12-14T10:46:44.098Z",
   "worldId": "aimftv",
   "kind": "show",
   "key": "show:lekkie-poniedzialki",
   "type": "brand",
   "id": "lekkie-poniedzialki",
   "name": "Lekkie Poniedziałki",
-  "description": "Lekkie Poniedziałki to audycja MFTV z utworami AI o lżejszej energii: pop, soft rock, elektronika, ballady i melodyjne eksperymenty.",
+  "description": "Lekkie Poniedziałki to audycja MFTV z utworami AI o lżejszej energii: pop, soft rock, elektronika, ballady i melodyjne eksperymenty. Patronem przeglądu jest Krzysztof Bis.",
   "images": [
     {
       "id": "image-001",
